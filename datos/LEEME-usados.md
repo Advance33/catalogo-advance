@@ -27,7 +27,7 @@ nada (Pedro eligió la G, 05/10).
    valor, "Para confirmarlo, mandanos fotos y los detalles por WhatsApp o
    Instagram", y el mensaje termina en "Te paso fotos y los detalles:".
    Instagram no deja escribir un mensaje por link: su botón copia el mensaje
-   y abre el chat de @advancetecno (`INSTAGRAM_TECNO` en `index.html`).
+   y abre el chat de @advance.tecno (`INSTAGRAM_TECNO` en `index.html`).
 4. Si el usado vale más que lo que compra, la web dice **"Te queda a favor
    USD X"** y se coordina por WhatsApp.
 5. **Lo que Pedro toma pero todavía no tiene lista** (05/10: "lo de Apple,

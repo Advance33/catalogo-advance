@@ -21,7 +21,7 @@
 //  [D13] el pedido dice solo la cuota, sin el total en cuotas.
 //  [D14] la pregunta "¿Los productos son nuevos?".
 //  [D15] lo agotado no muestra precio.
-//  [D16] Instagram @advancetecno en el pie y en la ayuda.
+//  [D16] Instagram @advance.tecno en el pie y en la ayuda.
 //  [D17] "+ N baterias" no es regalo y va en el nombre de la version.
 const R = []; let fallas = 0;
 const ok = (c,t,x) => { R.push((c?'  OK  ':'FALLA ')+t+(x!==undefined?('  ['+x+']'):'')); if(!c) fallas++; };
@@ -506,14 +506,14 @@ function textos(){
   ok(!!n && n.r.join(' ') === d14,
      '[D14] "¿Los productos son nuevos?" dice lo que eligio Benja', n && n.r.join(' '));
   const pie = document.getElementById('pie-id');
-  // Desde el 19/10 (4C) el pie va en columnas: "Instagram", "@advancetecno" y el link "Ver Instagram"
-  const ig = pie && [...pie.querySelectorAll('a')].find(a => /instagram\.com\/advancetecno/.test(a.href));
+  // Desde el 19/10 (4C) el pie va en columnas: "Instagram", "@advance.tecno" y el link "Ver Instagram"
+  const ig = pie && [...pie.querySelectorAll('a')].find(a => /instagram\.com\/advance\.tecno\//.test(a.href));
   const colIg = ig && ig.closest('.pie-col');
-  ok(!!ig && ig.textContent === 'Ver Instagram' && !!colIg && /@advancetecno/.test(colIg.textContent) && ig.target === '_blank' && /noopener/.test(ig.rel),
-     '[D16] el pie dice "@advancetecno" con el link al perfil', ig && ig.href);
+  ok(!!ig && ig.textContent === 'Ver Instagram' && !!colIg && /@advance\.tecno/.test(colIg.textContent) && ig.target === '_blank' && /noopener/.test(ig.rel),
+     '[D16] el pie dice "@advance.tecno" con el link al perfil', ig && ig.href);
   const ay = document.querySelector('#ayuda .ay-otra');
-  const ig2 = ay && ay.querySelector('a[href="https://ig.me/m/advancetecno"]');
-  ok(!!ig2 && /Instagram @advancetecno/.test(ig2.textContent), '[D16] y la ayuda ofrece escribir por Instagram ademas de WhatsApp', ay && ay.textContent.replace(/\s+/g, ' ').trim());
+  const ig2 = ay && ay.querySelector('a[href="https://ig.me/m/advance.tecno"]');
+  ok(!!ig2 && /Instagram @advance\.tecno/.test(ig2.textContent), '[D16] y la ayuda ofrece escribir por Instagram ademas de WhatsApp', ay && ay.textContent.replace(/\s+/g, ' ').trim());
 }
 
 /* ---- [DW-09] El Redmi Note 15 Pro 4G / 5G ----

@@ -330,7 +330,7 @@ si alguna falta).
                   el total, la barra, las cuotas y el mensaje, la pregunta
                   frecuente con "Cotizar mi usado", el pedido de fotos con
                   "Enviar por WhatsApp" y "Enviar por Instagram" (copia el
-                  mensaje y abre @advancetecno), y que tocar una opcion no
+                  mensaje y abre @advance.tecno), y que tocar una opcion no
                   repita la entrada de la ventana. Tambien a 360 y 390 px.
   nombres-sku.js  Que cada producto este escrito como corresponde (Benja,
                   26/10/2026): [1] el nombre dice lo que dice el ultimo

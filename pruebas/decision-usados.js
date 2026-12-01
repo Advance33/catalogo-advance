@@ -23,7 +23,7 @@
 //   det    lo que no cumple trae "¿Qué tiene?", que va en el mensaje.
 //   ig     para confirmar, "mandanos fotos y los detalles por WhatsApp o
 //          Instagram" y los dos botones: WhatsApp con el mensaje escrito e
-//          Instagram, que copia el mensaje y abre el chat de @advancetecno
+//          Instagram, que copia el mensaje y abre el chat de @advance.tecno
 //          (Pedro, 06/10; antes decia "Lo confirmamos al verlo").
 //   anim.  tocar una opcion no repite la entrada de la ventana (el
 //          "pestañazo negro" que vio Pedro el 05/10).
@@ -263,8 +263,8 @@ async function probarLaPregunta(){
        '[otro] completo: el WhatsApp sale con todo lo que escribió', mf.replace(/\n/g, ' / '));
     ok(!uzTxt(uzCot().querySelector('#us-falta')), '[otro] y ya no dice que falta nada');
     const envIg = uzCot().querySelector('#us-enviar-ig');
-    ok(envIg && uzTxt(envIg) === 'Enviar por Instagram' && envIg.getAttribute('href') === 'https://ig.me/m/advancetecno',
-       '[ig] «Otro equipo» completo: «Enviar por Instagram» abre el chat de @advancetecno', envIg && envIg.getAttribute('href'));
+    ok(envIg && uzTxt(envIg) === 'Enviar por Instagram' && envIg.getAttribute('href') === 'https://ig.me/m/advance.tecno',
+       '[ig] «Otro equipo» completo: «Enviar por Instagram» abre el chat de @advance.tecno', envIg && envIg.getAttribute('href'));
     const copiaOtro = await uzTocarIG(envIg);
     ok(copiaOtro.length === 1 && copiaOtro[0] === mf && /Copiamos el mensaje/.test(uzTxt(uzCot().querySelector('.us-ig-nota'))),
        '[ig] y copia el mismo mensaje que WhatsApp, y avisa que lo pegue', (copiaOtro[0] || '').slice(0, 60));
@@ -387,9 +387,9 @@ async function probarLaFicha(){
      uzTxt(uzCot().querySelector('.us-confirmar')));
   ok(msj.endsWith('\n\nTe paso fotos y los detalles:'), '[ig] y el mensaje de WhatsApp termina pidiéndolas', msj.split('\n').pop());
   const ig = uzCot().querySelector('#us-ig');
-  ok(ig && uzTxt(ig) === 'Enviar por Instagram' && ig.getAttribute('href') === 'https://ig.me/m/advancetecno' && ig.target === '_blank' &&
+  ok(ig && uzTxt(ig) === 'Enviar por Instagram' && ig.getAttribute('href') === 'https://ig.me/m/advance.tecno' && ig.target === '_blank' &&
      ig.compareDocumentPosition(a) & Node.DOCUMENT_POSITION_PRECEDING,
-     '[ig] «Enviar por Instagram», debajo de WhatsApp, abre el chat de @advancetecno', ig && ig.getAttribute('href'));
+     '[ig] «Enviar por Instagram», debajo de WhatsApp, abre el chat de @advance.tecno', ig && ig.getAttribute('href'));
   const copiado = await uzTocarIG(ig);
   ok(copiado.length === 1 && copiado[0] === msj && /Copiamos el mensaje: pegalo en el chat de Instagram/.test(uzTxt(uzCot().querySelector('.us-ig-nota'))),
      '[ig] tocarlo copia el mismo mensaje que WhatsApp y avisa que lo pegue', uzTxt(uzCot().querySelector('.us-ig-nota')));

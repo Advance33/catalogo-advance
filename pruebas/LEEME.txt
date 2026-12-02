@@ -54,6 +54,8 @@ si alguna falta).
                   que otra respuesta la confirme (decision 4 A, 21/10).
   analitica.js    La medicion: que mida lo que tiene que medir y que no mande
                   nada si esta apagada o el navegador pide no ser seguido.
+  pixel-meta.js   El pixel de Meta: que la portada lo cargue una vez y que
+                  fuera del sitio publicado (esta prueba) no corra.
   ayuda.js        La ayuda del final de la portada: las preguntas, la
                   respuesta y el pedido por WhatsApp.
   ficha.js        La ficha de producto tal como la eligio Pedro el 21/09.

@@ -17,6 +17,8 @@ le mandan eventos a ADVAPP desde localhost, esté encendida o no.
 Se eligió que los datos queden en ADVAPP y no en un servicio de terceros:
 así se pueden cruzar con el catálogo (qué SKU se mira contra cuál se vende) y
 no hay cookies ni cartel de consentimiento.
+(Desde el 02/12/2026 la web tiene además el pixel de Meta, que sí es de un
+tercero y usa cookies: assets/pixel-meta.js. No toca esta medición.)
 
 
 1) EL ENDPOINT

@@ -3953,6 +3953,11 @@ window.ADVAPP_TEMPRANO = (() => {
      siempre: una foto sin fondo nunca necesita la mezcla. */
   img[src*="/sinfondo/"]{mix-blend-mode:normal !important}
 </style>
+<!-- El pixel de Meta (Benja, 02/12/2026, para la pauta). El código está en
+     assets/pixel-meta.js, que también cargan las páginas de producto/. La
+     imagen es la que da Meta para el que no tiene JavaScript. -->
+<script src="assets/pixel-meta.js" defer></script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1232784785019124&amp;ev=PageView&amp;noscript=1"></noscript>
 </head>
 <body class="primera-carga">
 
@@ -18155,8 +18160,9 @@ $('saltar').addEventListener('click', e => {
 /* ==========================================================================
    MEDICIÓN — qué busca, qué mira y qué toca el cliente
 
-   Sirve para saber qué productos empujar y dónde se van los clientes. No hay
-   nada de terceros: los eventos van a un endpoint de ADVAPP y quedan en su
+   Sirve para saber qué productos empujar y dónde se van los clientes. Esta
+   medición no usa nada de terceros (el pixel de Meta, desde el 02/12/2026, va
+   aparte: assets/pixel-meta.js): los eventos van a un endpoint de ADVAPP y quedan en su
    base, así se pueden cruzar con el catálogo (qué se mira contra qué se
    vende). Tampoco hay cookies: la visita se identifica con un número al azar
    que vive en sessionStorage y se pierde al cerrar la pestaña.

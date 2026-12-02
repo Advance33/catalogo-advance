@@ -822,6 +822,7 @@ def armar_pagina(m, s, publica, general, otros=None):
 <script type="application/ld+json">{ld0}</script>
 <script type="application/ld+json">{ld1}</script>
 <style>{css}</style>
+<script src="../../assets/pixel-meta.js" defer></script>
 </head>
 <body>
 <header class="barra"><div class="in">
@@ -1324,6 +1325,7 @@ def armar_indice(entradas, publica, general, sello=None):
 <link rel="apple-touch-icon" href="../assets/icono-180.png">
 <script type="application/ld+json">{migas}</script>
 <style>{css}</style>
+<script src="../assets/pixel-meta.js" defer></script>
 </head>
 <body>
 <header class="barra"><div class="in">
@@ -1712,6 +1714,7 @@ def armar_preguntas(general, publica):
 <link rel="icon" type="image/png" sizes="16x16" href="../assets/icono-16.png">
 <link rel="apple-touch-icon" href="../assets/icono-180.png">
 {ld}<style>{css}</style>
+<script src="../assets/pixel-meta.js" defer></script>
 </head>
 <body>
 <header class="barra"><div class="in">
@@ -1934,7 +1937,8 @@ def probar():
     ok('<meta name="description" content="Apple iPhone 17 Pro: precio del día en dólares o en pesos, hasta 12 cuotas, de regalo Cargador 20W + Funda + Templado.' in h
        and 'Desde u$' not in h, 'W3-06: la descripcion corta dice el nombre, las cuotas y el regalo, sin precio')
     ok('fotos/AT-0072-03.jpg' in h and 'og:image' in h, 'la foto para compartir es el jpg')
-    ok(h.count('</script>') == 4, 'un texto con </script> no rompe la pagina (ld+json, datos y script)')
+    ok(h.count('</script>') == 5, 'un texto con </script> no rompe la pagina (ld+json, datos, script y pixel)')
+    ok(h.count('<script src="../../assets/pixel-meta.js" defer></script>') == 1, 'el pixel de Meta, una vez')
     ok('<td>256GB · E-Sim</td><td>Orange</td><td class="num">Consultar</td><td>—</td>' in h,
        'W3-06: la tabla trae las versiones y los colores, sin precio ni stock')
     ok('<b>Consultá el precio</b>' in h and 'Hoy sin stock</b><i>Escribinos' not in h.split('<script>')[0],

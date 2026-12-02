@@ -3,12 +3,11 @@
    - sólo corre en el sitio publicado (ni en una copia local ni en las pruebas) y no corre si el navegador
      pide no ser seguido, la misma regla que la medición propia (MEDICIÓN, en index.html);
    - una visita por carga (disablePushState): la portada cambia la dirección con cada filtro, búsqueda y
-     ficha, y Meta contaría cada cambio como otra visita, con lo que se buscó adentro;
-   - el fbclid del aviso sale de la dirección después de que Meta lo leyó: si no, el link de la barra
-     mandado a un amigo contaría como otro clic del aviso (lo mismo que CLAVES_DE_PAUTA con los demás);
-   - sin la imagen para el que no tiene JavaScript: la web no muestra productos sin él, y esa imagen no
-     mira ni la dirección ni el «no ser seguido».
-   Meta además anota solo los clics en botones, con su texto (es su configuración de siempre).
+     ficha, y Meta contaría cada cambio como otra visita;
+   - sin la imagen para el que no tiene JavaScript: no mira ni la dirección ni el «no ser seguido».
+   Meta además anota solo los clics en botones, con su texto y la dirección de ese momento (es su
+   configuración de siempre). Los utm_* de un aviso la web los saca de la dirección al cargar
+   (CLAVES_DE_PAUTA, en index.html), así que Meta no los ve; el fbclid, que es con lo que atribuye, sí.
    Lo cargan la portada y las páginas que arma herramientas/paginas-producto.py. Para apagarlo, vaciar
    este archivo y publicar. */
 (function () {
@@ -25,14 +24,4 @@
   fbq.disablePushState = true;
   fbq('init', '1232784785019124');
   fbq('track', 'PageView');
-  window.addEventListener('load', function () {
-    setTimeout(function () {
-      try {
-        var u = new URL(location.href);
-        if (!u.searchParams.has('fbclid')) return;
-        u.searchParams.delete('fbclid');
-        history.replaceState(history.state, '', u.pathname + u.search + u.hash);
-      } catch (e) {}
-    }, 5000);
-  });
 })();

@@ -30,9 +30,13 @@
   // el evento de Meta para «quiere hablar con la tienda», con de dónde vino y el producto si está a la
   // vista. Nada de lo que escribe el cliente. Lo mismo que la medición propia anota como «whatsapp» y
   // «pedilo» (MEDICIÓN, en index.html), contado aparte.
-  function texto(raiz, sel) {
+  // `primero`: sólo el texto antes de la primera etiqueta (la marca lleva pegados «Usado» o «Destacado»).
+  function texto(raiz, sel, primero) {
     var el = raiz && raiz.querySelector && raiz.querySelector(sel);
-    return el ? String(el.textContent || '').replace(/\s+/g, ' ').trim() : '';
+    if (!el) return '';
+    var n = primero && el.childNodes && el.childNodes[0];
+    var t = n && n.nodeType === 3 ? n.nodeValue : el.textContent;
+    return String(t || '').replace(/\s+/g, ' ').trim();
   }
   function junto(marca, nombre) { return (marca && nombre.indexOf(marca) !== 0 ? marca + ' ' : '') + nombre; }
   function consulta(a) {
@@ -40,29 +44,35 @@
     if (a.id === 'pedilo-btn' || a.id === 'pedilo-q' || a.hasAttribute('data-pedilo')) return { desde: 'pedilo' };
     if (a.id === 'wa-flotante') return { desde: 'flotante' };
     if (a.id === 'bp-enviar' || a.closest('#barra-pedido, #pedido')) return { desde: 'pedido' };
-    if ((f = a.closest('#ficha'))) return { desde: 'ficha', content_name: junto(texto(f, '.fi-marca'), texto(f, '.fi-nombre')) };
-    if ((c = a.closest('.card'))) return { desde: 'tarjeta', content_name: junto(texto(c, '.marca'), texto(c, '.nombre')) };
+    if ((f = a.closest('#ficha'))) return { desde: 'ficha', content_name: junto(texto(f, '.fi-marca', true), texto(f, '.fi-nombre')) };
+    if ((c = a.closest('.card'))) return { desde: 'tarjeta', content_name: junto(texto(c, '.marca', true), texto(c, '.nombre')) };
     if (a.closest('.nv-tarj')) return { desde: 'nuevos' };
     if (a.closest('#usado')) return { desde: 'usado' };
     if (a.closest('#encargo')) return { desde: 'encargo' };
     if (a.closest('#ayuda')) return { desde: 'preguntas' };
     if (a.classList && a.classList.contains('wa') && document.querySelector('h1')) {
-      return { desde: 'producto', content_name: junto(texto(document, '.marca'), texto(document, 'h1')) };
+      return { desde: 'producto', content_name: junto(texto(document, '.marca', true), texto(document, 'h1')) };
     }
     return { desde: a.closest('footer, #pie-id') ? 'pie' : 'otro' };
   }
   function avisar(a) {
     try {
+      // «Avisame cuando entre» (un agotado) no es una consulta para comprar: no va.
+      // En la tarjeta el botón es sólo el ícono: lo dice su title.
+      if (/avisame/i.test([a.textContent, a.getAttribute && a.getAttribute('title'), a.getAttribute && a.getAttribute('aria-label')].join(' '))) return;
       var d = consulta(a);
       if (!d.content_name) delete d.content_name;
       fbq('track', 'Contact', d);
     } catch (e) {}
   }
-  document.addEventListener('click', function (e) {
+  function alTocar(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return; // el botón del medio abre WhatsApp en otra pestaña
     var a = e.target && e.target.closest && e.target.closest('a[href*="wa.me/"], #pedilo-btn');
     if (a) avisar(a);
-  }, true);
+  }
+  document.addEventListener('click', alTocar, true);
+  document.addEventListener('auxclick', alTocar, true);
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter' && e.target && e.target.id === 'pedilo-q' && String(e.target.value || '').trim().length >= 3) avisar(e.target);
+    if (e.key === 'Enter' && !e.repeat && !e.isComposing && e.target && e.target.id === 'pedilo-q' && String(e.target.value || '').trim().length >= 3) avisar(e.target);
   }, true);
 })();

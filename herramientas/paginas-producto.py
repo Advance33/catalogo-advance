@@ -822,6 +822,7 @@ def armar_pagina(m, s, publica, general, otros=None):
 <script type="application/ld+json">{ld0}</script>
 <script type="application/ld+json">{ld1}</script>
 <style>{css}</style>
+<script src="../../assets/pixel-meta.js" defer></script>
 </head>
 <body>
 <header class="barra"><div class="in">
@@ -1004,8 +1005,21 @@ def sin_stock_en_pagina(ruta):
     except OSError:
         return False
     nuevo = t.replace('"availability": "https://schema.org/InStock"', '"availability": "https://schema.org/OutOfStock"')
-    nuevo = con_aviso_congelado(con_lang_ar(sin_precio_viejo(nuevo)))
+    nuevo = con_pixel(con_aviso_congelado(con_lang_ar(sin_precio_viejo(nuevo))))
     return escribir_si_cambio(ruta, nuevo) if nuevo != t else False
+
+
+PIXEL_HTML = '<script src="../../assets/pixel-meta.js" defer></script>\n'
+
+
+def con_pixel(t):
+    """El pixel de Meta (02/12/2026) en una pagina que no se rearma (la de un
+    modelo que hoy no esta), en el mismo lugar en que lo pone armar_pagina. Lo
+    que ya lo tiene, un desvio o lo que no reconoce, queda como esta."""
+    t = t or ''
+    if 'assets/pixel-meta.js' in t or desvio_de(t) or t.count('</style>\n</head>') != 1:
+        return t
+    return t.replace('</style>\n</head>', '</style>\n' + PIXEL_HTML + '</head>', 1)
 
 
 def con_lang_ar(t):
@@ -1324,6 +1338,7 @@ def armar_indice(entradas, publica, general, sello=None):
 <link rel="apple-touch-icon" href="../assets/icono-180.png">
 <script type="application/ld+json">{migas}</script>
 <style>{css}</style>
+<script src="../assets/pixel-meta.js" defer></script>
 </head>
 <body>
 <header class="barra"><div class="in">
@@ -1712,6 +1727,7 @@ def armar_preguntas(general, publica):
 <link rel="icon" type="image/png" sizes="16x16" href="../assets/icono-16.png">
 <link rel="apple-touch-icon" href="../assets/icono-180.png">
 {ld}<style>{css}</style>
+<script src="../assets/pixel-meta.js" defer></script>
 </head>
 <body>
 <header class="barra"><div class="in">
@@ -1934,7 +1950,13 @@ def probar():
     ok('<meta name="description" content="Apple iPhone 17 Pro: precio del día en dólares o en pesos, hasta 12 cuotas, de regalo Cargador 20W + Funda + Templado.' in h
        and 'Desde u$' not in h, 'W3-06: la descripcion corta dice el nombre, las cuotas y el regalo, sin precio')
     ok('fotos/AT-0072-03.jpg' in h and 'og:image' in h, 'la foto para compartir es el jpg')
-    ok(h.count('</script>') == 4, 'un texto con </script> no rompe la pagina (ld+json, datos y script)')
+    ok(h.count('</script>') == 5, 'un texto con </script> no rompe la pagina (ld+json, datos, script y pixel)')
+    ok(h.count('<script src="../../assets/pixel-meta.js" defer></script>') == 1, 'el pixel de Meta, una vez')
+    sin_pixel = h.replace(PIXEL_HTML, '')
+    ok('pixel-meta' not in sin_pixel and con_pixel(sin_pixel) == h and con_pixel(h) == h,
+       'una pagina de antes del 02/12 queda con el pixel igual que una rearmada, y una segunda pasada no la toca')
+    ok(con_pixel('<p>otra cosa</p>') == '<p>otra cosa</p>' and 'pixel-meta' not in con_pixel(h.replace('</title>', '</title>\n<meta name="advance-desvio" content="otro">').replace(PIXEL_HTML, '')),
+       'un desvio o lo que no reconoce queda como esta')
     ok('<td>256GB · E-Sim</td><td>Orange</td><td class="num">Consultar</td><td>—</td>' in h,
        'W3-06: la tabla trae las versiones y los colores, sin precio ni stock')
     ok('<b>Consultá el precio</b>' in h and 'Hoy sin stock</b><i>Escribinos' not in h.split('<script>')[0],

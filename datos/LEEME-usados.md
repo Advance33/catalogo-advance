@@ -45,6 +45,11 @@ nada (Pedro eligió la G, 05/10).
    Lentes, cámaras y drones no se toman. Va en `USADOS_OTROS` y en
    `USADOS_NO_SE_TOMAN` de `index.html` (la pregunta frecuente y «Otro
    equipo»), y es lo mismo que dice el bot (chatsell-propio, ADR-145).
+8. **El iPhone 11 y el 12 ya no se toman** (Benja, 03/12/2026: «del 11 al
+   12 ya no tomamos más»). Ningún modelo, tampoco Pro o Pro Max: salen de la
+   lista y `USADOS_NO_SE_TOMAN` lo dice. El bot dice lo mismo
+   (`CANJE_NO_SE_TOMA` en chatsell-propio): si no, como no están en la
+   lista, juntaría los datos y pasaría la charla esperando un valor.
 
 ## Cómo lo usa la web
 

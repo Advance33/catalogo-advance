@@ -24,7 +24,7 @@
           { "id": "iphone-17-pro", "nombre": "iPhone 17 Pro", "opciones": [
             { "nombre": "256GB", "usd": 840 }, { "nombre": "512GB", "usd": 880 }, { "nombre": "1TB", "usd": 920 } ] },
           { "id": "iphone-17-pro-max", "nombre": "iPhone 17 Pro Max", "opciones": [
-            { "nombre": "256GB", "usd": 940 }, { "nombre": "512GB", "usd": 990 }, { "nombre": "1TB", "usd": 1030 }, { "nombre": "2TB", "usd": 1100 } ] }
+            { "nombre": "256GB", "usd": 900 }, { "nombre": "512GB", "usd": 990 }, { "nombre": "1TB", "usd": 1030 }, { "nombre": "2TB", "usd": 1100 } ] }
         ] },
         { "nombre": "iPhone 16", "modelos": [
           { "id": "iphone-16e", "nombre": "iPhone 16e", "opciones": [
@@ -67,20 +67,6 @@
             { "nombre": "128GB", "usd": 260 }, { "nombre": "256GB", "usd": 290 }, { "nombre": "512GB", "usd": 310 }, { "nombre": "1TB", "usd": 330 } ] },
           { "id": "iphone-13-pro-max", "nombre": "iPhone 13 Pro Max", "opciones": [
             { "nombre": "128GB", "usd": 300 }, { "nombre": "256GB", "usd": 320 }, { "nombre": "512GB", "usd": 350 }, { "nombre": "1TB", "usd": 350 } ] }
-        ] },
-        { "nombre": "iPhone 12", "modelos": [
-          { "id": "iphone-12-pro", "nombre": "iPhone 12 Pro", "opciones": [
-            { "nombre": "128GB", "usd": 180 }, { "nombre": "256GB", "usd": 200 }, { "nombre": "512GB", "usd": 215 } ] },
-          { "id": "iphone-12-pro-max", "nombre": "iPhone 12 Pro Max", "opciones": [
-            { "nombre": "128GB", "usd": 200 }, { "nombre": "256GB", "usd": 220 }, { "nombre": "512GB", "usd": 230 } ] }
-        ] },
-        { "nombre": "iPhone 11", "modelos": [
-          { "id": "iphone-11", "nombre": "iPhone 11", "opciones": [
-            { "nombre": "64GB", "usd": 90 }, { "nombre": "128GB", "usd": 110 }, { "nombre": "256GB", "usd": 120 } ] },
-          { "id": "iphone-11-pro", "nombre": "iPhone 11 Pro", "opciones": [
-            { "nombre": "64GB", "usd": 130 }, { "nombre": "256GB", "usd": 160 }, { "nombre": "512GB", "usd": 180 } ] },
-          { "id": "iphone-11-pro-max", "nombre": "iPhone 11 Pro Max", "opciones": [
-            { "nombre": "64GB", "usd": 150 }, { "nombre": "256GB", "usd": 170 }, { "nombre": "512GB", "usd": 180 } ] }
         ] }
       ]
     },

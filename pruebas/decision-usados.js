@@ -199,6 +199,8 @@ function probarLosDatos(j){
   // "Modelos que no figuren en lo escrito" no se toman: el 12 y el 12 mini no estan
   const nombres = leidos.map(m => m.nombre);
   ok(!nombres.includes('iPhone 12') && !nombres.includes('iPhone 12 mini'), 'lo que no esta en la lista no se ofrece (iPhone 12 y 12 mini)');
+  // Benja, 03/12: «del 11 al 12 ya no tomamos más» (ningún 11 ni 12, tampoco Pro o Pro Max)
+  ok(!nombres.some(n => /^iPhone 1[12]\b/.test(n)), 'el iPhone 11 y el 12 ya no se toman (Benja, 03/12)', nombres.filter(n => /^iPhone 1[12]\b/.test(n)).join(', ') || 'ninguno');
   // indiceUsados descarta lo que no sirve, sin romper
   const prueba = indiceUsados({ formato: 'usados/1', equipos: [{ id: 'x', nombre: 'X', grupos: [{ nombre: '', modelos: [
     { id: 'a', nombre: 'A', opciones: [{ nombre: '1', usd: '90' }, { nombre: '2', usd: 50 }] }, { id: 'b', nombre: 'B', opciones: [{ nombre: '1', usd: -3 }] }] }] }] });
@@ -223,8 +225,8 @@ async function probarLaPregunta(){
   // cámaras y drones no. Lo mismo que el bot (chatsell-propio, ADR-145).
   ok(/Samsung Galaxy S25 Ultra o S26 Ultra, con caja y cable USB-C a USB-C$/.test(USADOS_OTROS) && !/cargador/.test(USADOS_OTROS),
      '[06/11] de Samsung solo el S25 Ultra y el S26 Ultra, con caja y cable USB-C a USB-C (el cargador no hace falta)', USADOS_OTROS);
-  ok(uzTxt(r).includes('No tomamos otros modelos de Samsung, ni lentes, cámaras ni drones.'),
-     '[06/11] la FAQ dice que no tomamos otros Samsung, ni lentes, cámaras ni drones', uzTxt(r.querySelector('.ay-usados p')));
+  ok(uzTxt(r).includes('No tomamos iPhone 11 ni 12, ni otros modelos de Samsung, ni lentes, cámaras ni drones.'),
+     '[06/11 · 03/12] la FAQ dice que no tomamos iPhone 11 ni 12, otros Samsung, ni lentes, cámaras ni drones', uzTxt(r.querySelector('.ay-usados p')));
   ok((USADOS_OTROS_TIPOS.find(([t]) => t === 'Samsung') || [])[1] === 'Galaxy S25 Ultra',
      '[06/11] el ejemplo del modelo Samsung es uno que se toma (antes Galaxy S24 Ultra)');
   const b = r.querySelector('.ay-cotizar');
@@ -248,8 +250,8 @@ async function probarLaPregunta(){
        '[otro] un formulario sin valor: hasta completarlo el WhatsApp no se puede tocar y dice qué falta', uzTxt(uzCot().querySelector('#us-falta')));
     ok([...uzCot().querySelectorAll('.pd-chip[data-tipo]')].map(uzTxt).join(',') === USADOS_OTROS_TIPOS.map(t => t[0]).join(','),
        '[otro] «¿Qué es?» con los botones de la lista', USADOS_OTROS_TIPOS.map(t => t[0]).join(','));
-    ok(uzTxt(uzCot().querySelector('.us-intro')).endsWith('No tomamos otros modelos de Samsung, ni lentes, cámaras ni drones.'),
-       '[06/11] «Otro equipo» avisa que no tomamos otros Samsung, ni lentes, cámaras ni drones', uzTxt(uzCot().querySelector('.us-intro')));
+    ok(uzTxt(uzCot().querySelector('.us-intro')).endsWith('No tomamos iPhone 11 ni 12, ni otros modelos de Samsung, ni lentes, cámaras ni drones.'),
+       '[06/11 · 03/12] «Otro equipo» avisa que no tomamos iPhone 11 ni 12, otros Samsung, ni lentes, cámaras ni drones', uzTxt(uzCot().querySelector('.us-intro')));
     uzTocar('.pd-chip[data-tipo="MacBook"]');
     ok(uzCot().querySelector('#us-modelo').placeholder === 'Por ejemplo: MacBook Air M2 13"' &&
        document.activeElement === uzCot().querySelector('.pd-chip[data-tipo="MacBook"]'),
@@ -335,7 +337,7 @@ async function probarLaFicha(){
      '[anim.] tocar una opcion no repite la entrada de la ventana (sin «pestañazo negro»)', anim(uzCot().querySelector('.caja')));
   ok(uzPreg() === '¿Qué modelo es?' && uzPaso() === 'Paso 2 de 6', '[2A] tocar avanza solo: el modelo', uzPaso());
   const grupos = [...uzCot().querySelectorAll('.us-grupo-rot')].map(uzTxt);
-  ok(grupos[0] === 'iPhone 17' && grupos[grupos.length - 1] === 'iPhone 11', '[2A] los modelos por generacion, del 17 al 11', grupos.join(','));
+  ok(grupos[0] === 'iPhone 17' && grupos[grupos.length - 1] === 'iPhone 13', '[2A] los modelos por generacion, del 17 al 13 (el 11 y el 12 ya no: Benja, 03/12)', grupos.join(','));
   const b13 = uzCot().querySelector('.us-op[data-m="iphone-13-pro"]');
   ok(b13 && uzTxt(b13) === '13 Pro' && b13.getAttribute('aria-label') === 'iPhone 13 Pro', '[2A] adentro del grupo, «13 Pro» (el lector lee «iPhone 13 Pro»)');
   ok(/tomamos solo estos modelos/.test(uzTxt(uzCot())), '[2A] dice que lo que no esta no se toma');

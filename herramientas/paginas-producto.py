@@ -367,6 +367,14 @@ def oferta_sin_precio(m, url):
     }
 
 
+def url_foto_google(m, publica):
+    """La foto para og:image y los datos para Google, con su direccion entera.
+    La propia es una ruta del sitio; la de ADVAPP ya viene entera (14/12/2026,
+    ppFotoGoogle en paginas-producto.js). Sin foto, vacio."""
+    f = m.get('foto_og') or ''
+    return f if not f or f.startswith('https://') else publica + f
+
+
 def datos_para_google(m, url, publica):
     # Sin "offers": el precio y el stock los pone el script al abrir (W3-06)
     producto = {
@@ -376,7 +384,7 @@ def datos_para_google(m, url, publica):
         'description': ' '.join((m.get('descripcion') or {}).get('venta') or []) or m['titulo'],
     }
     if m.get('foto_og'):
-        producto['image'] = [publica + m['foto_og']]
+        producto['image'] = [url_foto_google(m, publica)]
     migas = {
         '@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Catálogo', 'item': publica},
@@ -755,7 +763,7 @@ def armar_pagina(m, s, publica, general, otros=None):
     titulo_pag = '%s | Advance Tecno' % m['titulo']
     foto = m.get('foto') or ''
     src_foto = foto if foto.startswith('http') else ('../../' + foto if foto else '../../assets/preview.png')
-    og = publica + (m.get('foto_og') or 'assets/preview.png')
+    og = url_foto_google(m, publica) or publica + 'assets/preview.png'
     # La foto ilustrativa de un usado (Benja, 14/10/2026): la del mismo modelo
     # nuevo y del mismo color. En la pagina, con el cartel "Foto ilustrativa"
     # sobre la foto y en el texto alternativo, como en el catalogo. En og:image
@@ -1283,6 +1291,22 @@ def desde_del_dia(x):
     if x.get('stock') and isinstance(x.get('desde'), (int, float)) and x['desde'] > 0:
         return 'desde USD %s' % plata(x['desde'])
     return 'hoy sin stock'
+
+
+def anclas_del_pie_sin_rubro():
+    """Los rubros del pie de la portada (producto/#celulares, 14/12/2026) estan
+    fijos en index.html; producto/index.html se arma con los rubros del dia.
+    Devuelve los del pie que hoy no tienen su parte: si un rubro cambia de
+    nombre, el link deja al cliente arriba de todo."""
+    try:
+        with io.open(os.path.join(RAIZ, 'index.html'), encoding='utf-8') as fh:
+            m = re.search(r'<footer>.*?</footer>', fh.read(), re.S)
+        pie = m.group(0) if m else ''
+        with io.open(os.path.join(CARPETA, 'index.html'), encoding='utf-8') as fh:
+            todos = fh.read()
+    except (IOError, OSError):
+        return []
+    return [a for a in re.findall(r'href="producto/#([a-z0-9-]+)"', pie) if 'id="%s"' % a not in todos]
 
 
 def armar_indice(entradas, publica, general, sello=None):
@@ -1862,6 +1886,10 @@ def main(argv):
               % (res['desvios'], res['desvios_nuevos']))
     print('  %d paginas con "Otros modelos"; producto/index.html (Todos los modelos) %s.'
           % (res['con_otros'], 'actualizado' if res['indice'] else 'sin cambios'))
+    faltan = anclas_del_pie_sin_rubro()
+    if faltan:
+        print('  AVISO: el pie de la portada lleva a rubros que hoy no estan en producto/: %s.'
+              ' Cambiar el link en index.html (pie-enlaces).' % ', '.join(faltan))
     print('  preguntas/index.html %s; llms.txt %s.' % (
         'actualizada' if res['preguntas'] else ('sin cambios' if datos.get('preguntas') else 'NO SE ARMO (la portada no dio preguntas)'),
         'actualizado' if res['llms'] else 'sin cambios'))
@@ -1986,6 +2014,14 @@ def probar():
        'la foto ilustrativa de un usado lo dice en la pagina: el cartel y el texto alternativo')
     ok('fotos/AT-0072-03.jpg' not in h5 and '"image"' not in h5 and 'og:image" content="https://catalogo.advancetecno.com.ar/assets/preview.png"' in h5,
        'y no va en og:image ni en los datos para Google (ahi viaja sola, sin el cartel)')
+    # La foto que manda ADVAPP (14/12/2026): va entera, sin la direccion del sitio adelante
+    f6 = 'https://advapp-blond.vercel.app/assets/productos/NBK-X-000.jpg'
+    h6 = armar_pagina(dict(m, foto=f6, foto_og=f6), 'x', 'https://catalogo.advancetecno.com.ar/', {'cuotas': 12})
+    ok('og:image" content="%s"' % f6 in h6 and '"image": ["%s"]' % f6 in h6 and 'ar/https://' not in h6,
+       'la foto de ADVAPP va en og:image y en los datos para Google con su direccion entera')
+    h7 = armar_pagina(dict(m, foto='', foto_og=''), 'x', 'https://catalogo.advancetecno.com.ar/', {'cuotas': 12})
+    ok('"image"' not in h7 and 'og:image" content="https://catalogo.advancetecno.com.ar/assets/preview.png"' in h7,
+       'sin foto, la imagen general al compartir y nada en los datos para Google')
     ok('ilustrativa' not in h.lower() and '<div class="foto"><img id="foto" src="../../fotos/sinfondo/AT-0072-03.webp" alt="Apple iPhone 17 Pro"></div>' in h
        and '"image": ["https://catalogo.advancetecno.com.ar/fotos/AT-0072-03.jpg"]' in h,
        'lo nuevo, como antes: sin cartel, con su foto en og:image y en los datos para Google')

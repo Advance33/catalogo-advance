@@ -54,6 +54,21 @@ async function correrPruebas(){
   ok(!!a && new URL(a.href).pathname.endsWith('/producto/') && new URL(a.href).origin === location.origin,
      'TG-05: lleva a producto/ del mismo sitio', a && a.href);
 
+  // 14/12/2026: los rubros y las otras webs, también fijos en el HTML
+  const pieLimpio = pie.replace(/<!--[\s\S]*?-->/g, '');
+  const rubros = [...pieLimpio.matchAll(/<a href="producto\/#([a-z0-9-]+)">/g)].map(m => m[1]);
+  const todos = await gpLeer('producto/index.html');
+  const sinParte = rubros.filter(r => !String(todos || '').includes('id="' + r + '"'));
+  ok(rubros.length >= 8 && !sinParte.length,
+     'el pie trae los rubros en el HTML y cada uno existe en producto/', rubros.length + ' · sin parte: ' + gpEj(sinParte));
+  const OTRAS = ['https://advancegrouparg.com/', 'https://advancefitness.com.ar/', 'https://maquinariaxpress.com.ar/'];
+  ok(OTRAS.every(u => pieLimpio.includes('<a href="' + u + '" target="_blank" rel="noopener">')),
+     'y los enlaces a las otras tres webs, en otra pestaña');
+  const tienda = [...document.querySelectorAll('script[type="application/ld+json"]')]
+    .map(s => { try{ return JSON.parse(s.textContent); }catch(e){ return null; } }).find(j => j && j['@type'] === 'Store');
+  ok(!!tienda && !OTRAS.some(u => (tienda.sameAs || []).some(s => s.startsWith(u.slice(0, -1)))),
+     'las otras webs no van en el sameAs: son otras empresas', tienda && (tienda.sameAs || []).join(' '));
+
   /* ---- 2. El nombre de cada tarjeta ---- */
   const sitemap = await gpLeer('sitemap.xml');
   const enSitemap = new Set([...String(sitemap || '').matchAll(/\/producto\/([a-z0-9-]+)\/<\/loc>/g)].map(m => m[1]));

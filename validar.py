@@ -469,6 +469,16 @@ def pagina_lo_toma_como_usado(f):
                 (not cond and RE_USADO_PAGINA.search(norm(limpio(f.get('Categoría')) or ''))))
 
 
+def usados_en_la_web():
+    """La llave USADOS_EN_LA_WEB de index.html (Benja, 15/12/2026: «quitá la
+    sección de usados de momento»). En false la página no carga ningún usado,
+    así que acá tampoco se revisan: un color sin puntito o un chip sin plural
+    de algo que el cliente no ve es una falsa alarma. Sin la llave, true."""
+    src = io.open(INDEX, encoding='utf-8').read()
+    m = re.search(r'\blet USADOS_EN_LA_WEB = (true|false);', src)
+    return not m or m.group(1) == 'true'
+
+
 def regla_categorias(filas, ctx):
     _, plurales, orden, renombre = ctx[:4]
     fallas = []
@@ -479,7 +489,7 @@ def regla_categorias(filas, ctx):
     # página nunca arma.
     cats = set(CAT_USADO if pagina_lo_toma_como_usado(f)
                else renombre.get(norm(f['Categoría'].strip()), f['Categoría'].strip())
-               for f in filas if limpio(f['Categoría']))
+               for f in filas if limpio(f['Categoría']) or pagina_lo_toma_como_usado(f))
 
     def plural_automatico(cat):
         """La misma regla que aplica el catálogo cuando la categoría no está
@@ -1442,6 +1452,11 @@ def main():
             print('Suele ser falta de internet.')
         return 2
     print('Filas: %d\n' % len(filas))
+    if not usados_en_la_web():
+        usados = [f for f in filas if pagina_lo_toma_como_usado(f)]
+        if usados:
+            print('Usados apagados en la web (USADOS_EN_LA_WEB = false): %d fila(s) de usados no se revisan\n' % len(usados))
+            filas = [f for f in filas if not pagina_lo_toma_como_usado(f)]
 
     graves, avisos = [], []
     for nombre, regla, donde in REGLAS:

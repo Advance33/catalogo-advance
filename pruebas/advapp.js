@@ -40,6 +40,10 @@ async function conAdvapp(responder, hacer){
 }
 const respuesta = obj => Promise.resolve(new Response(JSON.stringify(obj), { status: 200 }));
 const cantidad = d => d.filas.length - 1;
+// Lo que la pagina muestra de lo que manda ADVAPP: sin los usados mientras
+// USADOS_EN_LA_WEB este apagado (15/12/2026, #123). Misma regla que la pagina
+// para una fila tal cual viene (pareceUsado: la Condicion o, vacia, la categoria).
+const seMuestra = r => USADOS_EN_LA_WEB || !pareceUsado(r['Condición'], r['Categoría']);
 
 async function correrPruebas(){
   ok(typeof ADVAPP_URL === 'string' && ADVAPP_URL.startsWith('https://'), 'ADVAPP es la fuente configurada', ADVAPP_URL);
@@ -50,10 +54,12 @@ async function correrPruebas(){
   const filasMeta = Number(meta && meta.filas) || 0;
   ok(FUENTE && FUENTE.fuente === 'advapp', 'la pagina cargo desde ADVAPP',
      FUENTE && (FUENTE.fuente + (FUENTE.motivo ? ' · ' + FUENTE.motivo : '')));
-  ok(PRODUCTOS.length === real.productos.length, 'con todos sus productos', PRODUCTOS.length + ' de ' + real.productos.length);
+  const enLaWeb = real.productos.filter(seMuestra);
+  ok(PRODUCTOS.length === enLaWeb.length, 'con todos sus productos' + (USADOS_EN_LA_WEB ? '' : ' (sin los usados, apagados)'),
+     PRODUCTOS.length + ' de ' + enLaWeb.length);
 
   /* ---- 2. Las claves siguen siendo los IDs de la planilla ---- */
-  const idsJson = real.productos.map(p => p.ID).sort().join('|');
+  const idsJson = enLaWeb.map(p => p.ID).sort().join('|');
   const idsWeb = PRODUCTOS.map(p => clave(p)).sort().join('|');
   ok(idsJson === idsWeb, 'la clave de cada producto es su ID de siempre (links #p=, pedido, vistos)');
 
@@ -253,7 +259,7 @@ async function correrPruebas(){
 
           await conAdvapp(() => corto(g2, n - 3), () => actualizar(false));
           const c2 = leerCopia();
-          ok(FUENTE.fuente === 'advapp' && !FUENTE.motivo && PRODUCTOS.length === n - 3 && sello() === 'Actualizado hoy' && !franja(),
+          ok(FUENTE.fuente === 'advapp' && !FUENTE.motivo && PRODUCTOS.length === real.productos.slice(0, n - 3).filter(seMuestra).length && sello() === 'Actualizado hoy' && !franja(),
              '[4 A] la segunda respuesta, con otro generado_en, confirma la baja: se ve la lista nueva, de hoy y sin franja',
              FUENTE.fuente + ' · ' + PRODUCTOS.length + ' productos · ' + sello() + (franja() ? ' · con franja' : ''));
           ok(!!c2 && c2.filas.length - 1 === n - 3,

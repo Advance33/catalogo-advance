@@ -1021,32 +1021,42 @@ def sin_stock_en_pagina(ruta, sin_usados=False):
     return escribir_si_cambio(ruta, nuevo) if nuevo != t else False
 
 
+FUERA_DE_LA_WEB = 'fuera-de-la-web:'
+
+
 def sin_buscar_el_usado(t):
     """La pagina de un usado mientras la web no muestra usados (Benja,
     15/12/2026: «quita la seccion de usados de momento»; USADOS_EN_LA_WEB en
     false en index.html). El usado no esta en el catalogo, pero su pagina
     quedo publicada, y al abrirla el script lo buscaba en ADVAPP por su ID y
     su SKU: ADVAPP lo sigue mandando, asi que mostraba el precio y "con stock"
-    (el iPhone 16 Pro usado, a USD 1.000). Sin el ID ni el SKU en sus datos no
-    encuentra nada y dice "Hoy sin stock", como la de un modelo que ya no esta.
-    Solo las de un usado (UsedCondition); las demas, como estan. El dia que la
-    web vuelva a mostrarlos, la de un usado que siga en ADVAPP se rearma entera
-    (armar_pagina), con su ID."""
+    (el iPhone 16 Pro usado, a USD 1.000). Con FUERA_DE_LA_WEB adelante del ID
+    y del SKU de sus datos no encuentra ninguna fila (tampoco una sin ID) y
+    dice "Hoy sin stock", como la de un modelo que ya no esta; su "Ver en el
+    catalogo" lleva a un equipo que no esta, como el de un usado vendido. Los
+    ID siguen ahi para ids_de_la_pagina, que les saca la marca (desvios).
+    Solo las de un usado (UsedCondition en la pagina; lo nuevo dice
+    NewCondition). El dia que la web vuelva a mostrarlos, la de un usado que
+    siga en ADVAPP se rearma entera (armar_pagina), sin la marca."""
+    if 'schema.org/UsedCondition' not in (t or ''):
+        return t
     def cambiar(x):
         try:
             d = json.loads(x.group(2).replace('<\\/', '</'))
         except ValueError:
             return x.group(0)
-        if not isinstance(d, dict) or (d.get('oferta') or {}).get('itemCondition') != 'https://schema.org/UsedCondition':
+        if not isinstance(d, dict):
             return x.group(0)
-        vs = [v for v in (d.get('versiones') or []) if isinstance(v, dict) and (v.get('clave') or v.get('sku'))]
-        if not vs:
+        cambio = False
+        for v in d.get('versiones') or []:
+            for k in ('clave', 'sku'):
+                if isinstance(v, dict) and v.get(k) and not str(v[k]).startswith(FUERA_DE_LA_WEB):
+                    v[k] = FUERA_DE_LA_WEB + str(v[k])
+                    cambio = True
+        if not cambio:
             return x.group(0)
-        for v in vs:
-            v['clave'] = ''
-            v['sku'] = ''
         return x.group(1) + json.dumps(d, ensure_ascii=False).replace('</', '<\\/') + x.group(3)
-    return re.sub(r'(<script id="datos" type="application/json">)(.*?)(</script>)', cambiar, t or '', flags=re.S)
+    return re.sub(r'(<script id="datos" type="application/json">)(.*?)(</script>)', cambiar, t, flags=re.S)
 
 
 PIXEL_HTML = '<script src="../../assets/pixel-meta.js" defer></script>\n'
@@ -1105,6 +1115,9 @@ def ids_de_la_pagina(texto):
     for v in (d.get('versiones') or []) if isinstance(d, dict) else []:
         for k in ('clave', 'sku'):
             x = str((v or {}).get(k) or '').strip().upper()
+            # La de un usado con la web sin usados (sin_buscar_el_usado): el ID de verdad
+            if x.startswith(FUERA_DE_LA_WEB.upper()):
+                x = x[len(FUERA_DE_LA_WEB):]
             if x:
                 ids.add(x)
     return ids
@@ -2043,22 +2056,26 @@ def probar():
     # La web sin usados (15/12/2026): la pagina de un usado que quedo publicada no lo busca en ADVAPP
     hu = armar_pagina(dict(m, usado=True), 'x', 'https://catalogo.advancetecno.com.ar/', {'cuotas': 12, 'advapp': 'https://a/x'})
     tu = sin_buscar_el_usado(hu)
-    ok(ids_de_la_pagina(hu) == {'CEL-APP-068', 'CEL-APL-17P-256-ORG-ESIM'} and ids_de_la_pagina(tu) == set()
+    _ids = {'CEL-APP-068', 'CEL-APL-17P-256-ORG-ESIM'}
+    ok(ids_de_la_pagina(hu) == _ids and '"clave": "fuera-de-la-web:CEL-APP-068"' in tu
+       and '"sku": "fuera-de-la-web:CEL-APL-17P-256-ORG-ESIM"' in tu and '"clave": ""' not in tu
        and '"advapp": "https://a/x"' in tu and sin_buscar_el_usado(tu) == tu,
-       'web sin usados: la pagina de un usado ya no lo busca en ADVAPP (sin ID ni SKU), y otra pasada no la cambia')
+       'web sin usados: la pagina de un usado ya no encuentra su ID ni su SKU en ADVAPP (ni una fila sin ID), y otra pasada no la cambia')
+    ok(ids_de_la_pagina(tu) == _ids, 'web sin usados: para los desvios, la pagina sigue diciendo sus ID de verdad')
     ok(sin_buscar_el_usado(h) == h, 'web sin usados: la de lo nuevo queda igual')
     import tempfile as _tf
     _d = _tf.mkdtemp(prefix='pp-usado-')
     try:
         _r = os.path.join(_d, 'index.html')
-        for _sin, _esperado in ((True, set()), (False, {'CEL-APP-068', 'CEL-APL-17P-256-ORG-ESIM'})):
+        for _sin, _esperado in ((True, True), (False, False)):
             with io.open(_r, 'w', encoding='utf-8') as fh:
                 fh.write(hu)
             sin_stock_en_pagina(_r, sin_usados=_sin)
             with io.open(_r, encoding='utf-8') as fh:
                 _t = fh.read()
-            ok(ids_de_la_pagina(_t) == _esperado and '"availability": "https://schema.org/InStock"' not in _t.split('<script id="datos"')[0],
-               'web sin usados: sin_stock_en_pagina %s el ID del usado' % ('le saca' if _sin else 'con la web mostrando usados, le deja'))
+            ok((FUERA_DE_LA_WEB in _t) == _esperado and ids_de_la_pagina(_t) == _ids
+               and '"availability": "https://schema.org/InStock"' not in _t.split('<script id="datos"')[0],
+               'web sin usados: sin_stock_en_pagina %s' % ('marca el ID del usado' if _sin else 'con la web mostrando usados, no lo marca'))
     finally:
         import shutil as _sh
         _sh.rmtree(_d, ignore_errors=True)

@@ -1024,6 +1024,12 @@ def sin_stock_en_pagina(ruta, sin_usados=False):
 FUERA_DE_LA_WEB = 'fuera-de-la-web:'
 
 
+def es_pagina_de_usado(t):
+    """La pagina de un usado: sus datos para Google dicen UsedCondition (lo
+    nuevo dice NewCondition, W3-10). Un desvio no lo es."""
+    return 'schema.org/UsedCondition' in (t or '') and not desvio_de(t)
+
+
 def sin_buscar_el_usado(t):
     """La pagina de un usado mientras la web no muestra usados (Benja,
     15/12/2026: «quita la seccion de usados de momento»; USADOS_EN_LA_WEB en
@@ -1031,14 +1037,15 @@ def sin_buscar_el_usado(t):
     quedo publicada, y al abrirla el script lo buscaba en ADVAPP por su ID y
     su SKU: ADVAPP lo sigue mandando, asi que mostraba el precio y "con stock"
     (el iPhone 16 Pro usado, a USD 1.000). Con FUERA_DE_LA_WEB adelante del ID
-    y del SKU de sus datos no encuentra ninguna fila (tampoco una sin ID) y
+    y del SKU de sus datos (tambien si venian vacios) no encuentra ninguna
+    fila, tampoco una sin ID, y
     dice "Hoy sin stock", como la de un modelo que ya no esta; su "Ver en el
     catalogo" lleva a un equipo que no esta, como el de un usado vendido. Los
     ID siguen ahi para ids_de_la_pagina, que les saca la marca (desvios).
     Solo las de un usado (UsedCondition en la pagina; lo nuevo dice
     NewCondition). El dia que la web vuelva a mostrarlos, la de un usado que
     siga en ADVAPP se rearma entera (armar_pagina), sin la marca."""
-    if 'schema.org/UsedCondition' not in (t or ''):
+    if not es_pagina_de_usado(t):
         return t
     def cambiar(x):
         try:
@@ -1050,8 +1057,9 @@ def sin_buscar_el_usado(t):
         cambio = False
         for v in d.get('versiones') or []:
             for k in ('clave', 'sku'):
-                if isinstance(v, dict) and v.get(k) and not str(v[k]).startswith(FUERA_DE_LA_WEB):
-                    v[k] = FUERA_DE_LA_WEB + str(v[k])
+                # Tambien la vacia: sola, la marca no es el ID de ninguna fila
+                if isinstance(v, dict) and not str(v.get(k) or '').startswith(FUERA_DE_LA_WEB):
+                    v[k] = FUERA_DE_LA_WEB + str(v.get(k) or '')
                     cambio = True
         if not cambio:
             return x.group(0)
@@ -1478,6 +1486,7 @@ def aplicar(datos, publica, carpeta=CARPETA, raiz=RAIZ, sello=None):
             res['iguales'] += 1
     fuera = set()
     viejas = []
+    sin_usados = datos.get('usados_en_la_web') is False
     for f, s in slugs.items():
         if s in presentes:
             continue
@@ -1490,6 +1499,19 @@ def aplicar(datos, publica, carpeta=CARPETA, raiz=RAIZ, sello=None):
             fuera.add(s)
             res['desvios'] += 1
             continue
+        # La web sin usados (Benja, 15/12/2026; USADOS_EN_LA_WEB en false): la
+        # de un usado no busca destino (no pasa a desvio a la del modelo
+        # nuevo, que seria para siempre), queda sin stock y sin encontrar su
+        # equipo en ADVAPP (sin_buscar_el_usado), y sale del sitemap, de
+        # "Todos los modelos" y de llms.txt: de momento, para la web no esta.
+        # Su direccion sigue andando. Si la web vuelve a mostrarlos, la de un
+        # usado que siga en ADVAPP se rearma en el for de arriba.
+        if sin_usados and es_pagina_de_usado(texto):
+            if sin_stock_en_pagina(ruta, sin_usados=True):
+                res['sin_stock'] += 1
+                indice['lastmod'][s] = hoy
+            fuera.add(s)
+            continue
         destino = destino_de_la_vieja(texto, modelos, slugs)
         # La que se corrigio por el "+" (G-08) sabe a donde va: a la de hoy
         # de su familia, sin adivinar por las versiones
@@ -1501,7 +1523,7 @@ def aplicar(datos, publica, carpeta=CARPETA, raiz=RAIZ, sello=None):
             res['desvios'] += 1
             res['desvios_nuevos'] += 1
             indice['lastmod'][s] = hoy
-        elif sin_stock_en_pagina(ruta, sin_usados=datos.get('usados_en_la_web') is False):
+        elif sin_stock_en_pagina(ruta):
             res['sin_stock'] += 1
             indice['lastmod'][s] = hoy
         if s not in fuera and texto is not None:
@@ -2342,6 +2364,34 @@ def probar():
         ok(r2['desvios'] == 1 and r2['desvios_nuevos'] == 0 and r2['nuevas'] == 0 and r2['cambiadas'] == 0
            and leer(car, 'samsung-galaxy-tab-a11', 'index.html') == vieja,
            'G-08: y en la pasada siguiente no se mueve nada')
+        # La web sin usados (15/12/2026), de punta a punta: la pagina publicada
+        # de un 17 Pro usado, con el 17 Pro nuevo en el catalogo (su SKU empieza
+        # con la madre del nuevo: sin la regla, pasaria a desvio al nuevo)
+        for _sin in (True, False):
+            shutil.rmtree(car)
+            os.makedirs(os.path.join(car, 'apple-iphone-17-pro-usado'))
+            mu = dict(m, familia='M:CEL-APL-17PU0001', titulo='Apple iPhone 17 Pro usado', usado=True,
+                      versiones=[dict(m['versiones'][0], clave='CEL-APL-17P-128-000-ESIM', sku='CEL-APL-17P-128-000-ESIM')])
+            with io.open(os.path.join(car, 'apple-iphone-17-pro-usado', 'index.html'), 'w', encoding='utf-8') as fh:
+                fh.write(armar_pagina(mu, 'apple-iphone-17-pro-usado', 'https://catalogo.advancetecno.com.ar/', {'cuotas': 12, 'advapp': 'https://a/x'}))
+            with io.open(INDICE, 'w', encoding='utf-8') as fh:
+                fh.write(json.dumps({'slugs': {'M:CEL-APL-17PU0001': 'apple-iphone-17-pro-usado'}, 'lastmod': {}}))
+            dat = {'modelos': [m], 'cuotas': 12}
+            if _sin:
+                dat['usados_en_la_web'] = False
+            ru = aplicar(dat, 'https://catalogo.advancetecno.com.ar/', carpeta=car, raiz=tmp)
+            tu2, smu, tiu = leer(car, 'apple-iphone-17-pro-usado', 'index.html'), leer(tmp, 'sitemap.xml'), leer(car, 'index.html')
+            if _sin:
+                ok(not desvio_de(tu2) and FUERA_DE_LA_WEB in tu2 and '<b>Hoy sin stock</b>' in tu2 and ru['desvios'] == 0
+                   and '/producto/apple-iphone-17-pro-usado/' not in smu and 'apple-iphone-17-pro-usado/' not in tiu
+                   and 'iPhone 17 Pro usado' not in leer(tmp, 'llms.txt') and '/producto/apple-iphone-17-pro/' in smu,
+                   'web sin usados, de punta a punta: la del usado no pasa a desvio, queda sin stock y marcada, y sale del sitemap, de "Todos los modelos" y de llms.txt')
+                r3 = aplicar(dat, 'https://catalogo.advancetecno.com.ar/', carpeta=car, raiz=tmp)
+                ok(r3['sin_stock'] == 0 and leer(car, 'apple-iphone-17-pro-usado', 'index.html') == tu2,
+                   'web sin usados: y en la pasada siguiente queda igual')
+            else:
+                ok(desvio_de(tu2) == 'apple-iphone-17-pro' and FUERA_DE_LA_WEB not in tu2,
+                   'con la web mostrando usados, la del usado que ya no esta sigue como siempre (aca, desvio al nuevo)')
     finally:
         INDICE = antes
         shutil.rmtree(tmp, ignore_errors=True)

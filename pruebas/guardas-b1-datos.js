@@ -153,7 +153,8 @@ async function correrPruebas(){
     const mal = casos.filter(([v, e]) => siNo(v) !== e).map(([v, e]) => JSON.stringify(v) + '->' + siNo(v));
     ok(!mal.length, 'siNo entiende las formas de decir si y no, y "Sin stock" es no', mal.join(' | ') || casos.length + ' casos');
 
-    const conSi = hoy.productos.filter(p => siNo(p.Stock) === true).length;
+    // Sin los usados mientras USADOS_EN_LA_WEB este apagado (15/12/2026, #123): la pagina no los carga.
+    const conSi = hoy.productos.filter(p => siNo(p.Stock) === true && (USADOS_EN_LA_WEB || !pareceUsado(p['Condición'], p['Categoría']))).length;
     const bool = await b1Fetch((u, o, f) => esAdvapp(u)
       ? b1Json({ ...hoy, productos: hoy.productos.map(p => ({ ...p, Stock: siNo(p.Stock) === true, Activo: true })) })
       : f(u, o), () => cargar());

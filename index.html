@@ -6099,6 +6099,8 @@ function armarCarga(datos){
     // Los usados, a su rubro (14/10/2026, ver rubroDelUsado). Después de la
     // foto, que se verifica con la categoría y la marca tal cual vinieron.
     .map(rubroDelUsado)
+    // Los usados, fuera de la web de momento (15/12/2026, ver USADOS_EN_LA_WEB)
+    .filter(p => USADOS_EN_LA_WEB || !esUsado(p))
     /* La montura, primero la del SKU de ADVAPP y si no la del nombre (29/09),
        como la Sim y el teclado: el SKU es el dato y el nombre lo escribe el
        proveedor ("III NIKON" sin decir Z). */
@@ -6294,6 +6296,16 @@ const esUsadoModelo = m => !!m && (m.variantes || [m]).some(esUsado);
    Sin ningún usado en ADVAPP no hay rubro, ni chip, ni mundo: todo sale de
    lo que llega. */
 const CAT_USADO = 'Usado';
+/* Usados fuera de la web, de momento (Benja, 15/12/2026: «quita la seccion
+   de usados de momento»). En false, ningún usado que mande ADVAPP entra a la
+   página: sin chip, sin mundo, sin rubro, sin ficha, fuera de la búsqueda y
+   de las páginas de producto, y «¿Los productos son nuevos?» dice la de
+   D14 A. Es lo mismo que si ADVAPP no mandara ninguno. En ADVAPP no cambia
+   nada (las listas y el bot siguen igual), y «Cotizá tu usado» tampoco: eso
+   es tomarle el usado al cliente, otra cosa. Para volver a mostrarlos, true.
+   Es `let` para que pruebas/usados-web.js la prenda mientras prueba la
+   sección. */
+let USADOS_EN_LA_WEB = false;
 // Si una fila tal cual viene de ADVAPP es de un usado: su Condición o, vacía, su categoría
 const pareceUsado = (condicion, categoria) =>
   RE_USADO.test(norm(condicion || '')) || (!limpio(condicion) && RE_USADO.test(norm(categoria || '')));

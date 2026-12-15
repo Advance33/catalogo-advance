@@ -44,7 +44,9 @@
 //       seccion de usados de momento», USADOS_EN_LA_WEB en false): con los de
 //       ejemplo en la respuesta de ADVAPP no entra ninguno, ni chip, ni mundo,
 //       ni busqueda, y la pregunta queda como D14 A. Para probar [0]-[12] la
-//       tanda la prende y al final la deja como estaba
+//       tanda la prende y al final (tambien si algo revienta) la deja como
+//       estaba. El dia que se vuelvan a mostrar (true), [13] se prueba igual
+//       apagandola un momento
 const R = []; let fallas = 0;
 const ok = (c,t,x) => { R.push((c?'  OK  ':'FALLA ')+t+(x!==undefined?('  ['+x+']'):'')); if(!c) fallas++; };
 const info = t => R.push('  --  ' + t);
@@ -128,6 +130,8 @@ const UW_N = UW_FILAS.length;
 const UW_IDS = UW_FILAS.map(f => f['ID']);
 const UW_APROBADO = 'Sí, todo es nuevo y sellado, salvo los de la sección Usados, que lo dicen en su tarjeta y en su ficha. Los de caja blanca vienen sin la caja original y también lo dice la ficha.';
 const UW_D14 = 'Sí, nuevos. Los de caja blanca vienen sin la caja original y lo dice la ficha.';
+// La llave de la web (15/12/2026) como estaba al empezar: se vuelve a ella al final
+const UW_LLAVE = USADOS_EN_LA_WEB;
 const uwEsUsadoCrudo = p => RE_USADO.test(norm(p['Condición'] || '')) || RE_USADO.test(norm(p['Categoría'] || ''));
 
 /* Carga otra vez la pagina con la respuesta de ADVAPP cambiada: sin los
@@ -223,6 +227,7 @@ const esperaUW = setInterval(() => {
     .catch(e => { R.push('EXCEPCION: '+(e&&e.stack||e)); fallas++; })
     .finally(() => {
       try{ frenarReintentos(); }catch(e){}
+      USADOS_EN_LA_WEB = UW_LLAVE;
       try{ pararPaseos(); pararOfertas(); pararNuevos(); pararMarcas(); pararMundos(); }catch(e){}
       for(let i=1;i<5000;i++) clearInterval(i);
       const pre=document.createElement('pre'); pre.id='RESULTADO';
@@ -240,8 +245,7 @@ async function correrUW(){
               : 'hoy ADVAPP no manda ningun usado');
 
   /* ---- [13] Los usados, fuera de la web de momento (15/12/2026) ---- */
-  const uwComoEstaba = USADOS_EN_LA_WEB;
-  ok(USADOS_EN_LA_WEB === false, '[13] de momento la web no muestra usados (USADOS_EN_LA_WEB en false)', USADOS_EN_LA_WEB);
+  info('USADOS_EN_LA_WEB esta en ' + UW_LLAVE + (UW_LLAVE ? ': [13] se prueba apagandola un momento' : ' (Benja, 15/12: de momento sin usados)'));
   USADOS_EN_LA_WEB = false;
   await uwCargar(UW_FILAS);
   irAlInicio();
@@ -681,7 +685,7 @@ async function correrUW(){
   }
 
   /* ---- Y sin los de ejemplo, todo como estaba ---- */
-  USADOS_EN_LA_WEB = uwComoEstaba;
+  USADOS_EN_LA_WEB = UW_LLAVE;
   await uwCargar(null);
   irAlInicio();
   pintarExtras();

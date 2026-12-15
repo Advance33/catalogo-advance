@@ -606,6 +606,14 @@ async function correrUW(){
     ok(!pp.some(x => 'ilustrativa' in x && !UW_IDS.includes(x.clave)) && !!ppDe('UW-USADO-3') && !('ilustrativa' in ppDe('UW-USADO-3'))
        && !!ppDe('UW-USADO-3').foto_og, '[12] lo nuevo y el usado con foto suya, sin la marca y con su foto para Google',
        ppDe('UW-USADO-3') && ppDe('UW-USADO-3').foto_og);
+    // La foto para Google (14/12/2026): la de ADVAPP va entera; la de otro sitio, no
+    const adv = new URL(ADVAPP_URL).origin, fAdv = adv + '/assets/productos/UW-X-000.jpg';
+    const fPropia = CARPETA_FOTOS + 'AT-0065-02' + EXT_FOTOS;
+    ok(ppFotoGoogle(fAdv) === fAdv && ppFotoGoogle(fPropia) === fPropia && ppFotoGoogle('') === ''
+       && ppFotoGoogle('https://drive.google.com/uc?id=1.jpg') === '' && ppFotoGoogle(adv + '/api/catalog?x=1') === ''
+       && ppFotoGoogle(adv.replace('https:', 'http:') + '/assets/productos/UW-X-000.jpg') === '',
+       '[12] a Google va la foto propia y la de ADVAPP; la de otro sitio o sin https, no',
+       [ppFotoGoogle(fAdv), ppFotoGoogle(fPropia), ppFotoGoogle('https://drive.google.com/uc?id=1.jpg')].join(' · '));
   }catch(e){ ok(false, '[12] se cargan herramientas/vista-previa.js y paginas-producto.js', e && e.message); }
 
   // A 390 px (el celular): en un iframe, con los mismos usados de ejemplo

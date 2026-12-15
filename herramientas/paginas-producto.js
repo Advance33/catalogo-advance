@@ -39,6 +39,22 @@ function ppRuta(u){
   }catch(e){ return ''; }
 }
 
+/* La foto para og:image y los datos para Google. La propia va como siempre (el
+   jpg de fotos/). Desde el 14/12/2026 también la que manda ADVAPP
+   (/assets/productos/): vpFotoPropia() la deja vacía, y 79 modelos con stock
+   (casi todas las notebooks) mostraban su foto en la página pero a Google y al
+   compartir el link les llegaba la imagen general. La de cualquier otro sitio
+   sigue sin ir. vpFotoPropia() no se toca: la usa la tarjeta de WhatsApp (p/). */
+function ppFotoGoogle(u){
+  const propia = vpFotoPropia(u);
+  if(propia || !u) return propia;
+  try{
+    const x = new URL(u, document.baseURI);
+    return x.protocol === 'https:' && x.origin === new URL(ADVAPP_URL).origin
+      && /^\/assets\/productos\/[^/]+\.(jpe?g|png|webp)$/i.test(x.pathname) ? x.href : '';
+  }catch(e){ return ''; }
+}
+
 // La descripción de la ficha, con los textos de la versión ya elegidos. Lo que
 // cambia con la versión y no se sabe cuál es, no va (como en la ficha).
 function ppDescripcion(v){
@@ -149,7 +165,7 @@ async function paginasDeProducto(){
       incluye: textoIncluye(rep.incluye || ''),
       regalo: esRegalo(rep.incluye || ''),
       foto: ppRuta(foto),
-      foto_og: ilustrativa ? '' : vpFotoPropia(foto),
+      foto_og: ilustrativa ? '' : ppFotoGoogle(foto),
       ...(ilustrativa ? { ilustrativa: true } : {}),
       // El botón del HTML, antes de que llegue ADVAPP: sin precio
       wa: ppMensaje(mensajeWA, rep).link,

@@ -3892,6 +3892,10 @@ window.ADVAPP_TEMPRANO = (() => {
   .pie-legal .pie-todos{color:rgba(255,255,255,.78);text-decoration:underline;text-decoration-color:rgba(196,166,255,.6);
                         text-underline-offset:3px}
   .pie-legal .pie-todos:hover{color:#E3D3FF}
+  .pie-enlaces{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:4px 16px;margin-top:8px}
+  .pie-enlaces a{color:rgba(255,255,255,.78);text-decoration:none;padding:3px 0}
+  .pie-enlaces a:hover{color:#E3D3FF;text-decoration:underline;text-underline-offset:3px}
+  .pie-enlaces a:focus-visible{outline:2px solid #A78BFA;outline-offset:3px;border-radius:4px}
   .pie-legal .pie-todos:focus-visible{outline:2px solid #A78BFA;outline-offset:3px;border-radius:4px}
   @media (max-width:860px){
     .pie-id{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
@@ -3941,6 +3945,8 @@ window.ADVAPP_TEMPRANO = (() => {
        botón crecía a 40 pero el texto quedaba pegado arriba (5 px arriba y
        20 abajo). En la compu no cambia: ahí el alto lo da el texto. */
     .rubro{min-height:40px;align-items:center}
+    /* Los rubros y las otras webs del pie (14/12/2026): como los rubros de arriba */
+    .pie-enlaces a{min-height:40px;display:inline-flex;align-items:center}
   }
 
   /* Las fotos propias vienen SIN FONDO desde el 05/10/2026, la chica y la
@@ -4188,7 +4194,29 @@ window.ADVAPP_TEMPRANO = (() => {
        auditoria TG-05). Fijo en el HTML, no lo arma el script: asi Google lo
        ve sin correr JavaScript y llega por un link a cada pagina de
        producto/ (antes las conocia solo por el sitemap). -->
-  <br><a class="pie-todos" href="producto/">Todos los modelos</a></div>
+  <br><a class="pie-todos" href="producto/">Todos los modelos</a>
+  <!-- Por rubro y las otras webs (14/12/2026, la lista de Pedro para las 4
+       webs). También fijo en el HTML. Los rubros van a su parte de producto/
+       (los id los arma paginas-producto.py con el nombre del rubro). Las otras
+       webs son otras empresas: van acá como enlace común y NO en el sameAs de
+       arriba, que es solo para lo propio de Tecno. -->
+  <nav class="pie-enlaces" aria-label="Modelos por rubro">
+    <a href="producto/#celulares">Celulares</a>
+    <a href="producto/#macbooks">MacBooks</a>
+    <a href="producto/#notebooks">Notebooks</a>
+    <a href="producto/#ipads">iPads</a>
+    <a href="producto/#apple-watch">Apple Watch</a>
+    <a href="producto/#auriculares">Auriculares</a>
+    <a href="producto/#consolas">Consolas</a>
+    <a href="producto/#camaras">Cámaras</a>
+    <a href="producto/#objetivos">Objetivos</a>
+    <a href="producto/#drones">Drones</a>
+  </nav>
+  <nav class="pie-enlaces" aria-label="Otras webs de Advance"><span>Otras webs:</span>
+    <a href="https://advancegrouparg.com/" target="_blank" rel="noopener">Advance Group</a>
+    <a href="https://advancefitness.com.ar/" target="_blank" rel="noopener">Advance Fitness</a>
+    <a href="https://maquinariaxpress.com.ar/" target="_blank" rel="noopener">Maquinaria Xpress</a>
+  </nav></div>
 </footer>
 
 <script>

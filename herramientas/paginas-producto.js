@@ -182,6 +182,10 @@ async function paginasDeProducto(){
     mapa: MAPA || '',
     cuotas: maxCuotas(),
     advapp: ADVAPP_URL,
+    // Si la web muestra usados (USADOS_EN_LA_WEB, 15/12/2026). En false,
+    // paginas-producto.py hace que la página de un usado que quedó publicada
+    // no busque su equipo en ADVAPP (sin_buscar_el_usado)
+    usados_en_la_web: typeof USADOS_EN_LA_WEB === 'boolean' ? USADOS_EN_LA_WEB : true,
     // El orden de los rubros de la barra del catálogo, para "Todos los
     // modelos" (producto/index.html, 05/11/2026, auditoría TG-05)
     rubros: (typeof ORDEN_CATS !== 'undefined' && Array.isArray(ORDEN_CATS) ? ORDEN_CATS : []).map(c => plural(c)),

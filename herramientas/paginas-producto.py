@@ -1003,10 +1003,12 @@ def sin_precio_viejo(t):
     return t
 
 
-def sin_stock_en_pagina(ruta):
+def sin_stock_en_pagina(ruta, sin_usados=False):
     """La pagina de un modelo que hoy no esta: para Google pasa a sin stock y
     sin el precio viejo (sin_precio_viejo, W3-06). El script de la pagina, al
-    abrirla, ya lo dice solo con lo de ADVAPP."""
+    abrirla, ya lo dice solo con lo de ADVAPP. Con sin_usados (la web sin
+    usados, 15/12/2026), la de un usado deja de buscarlo en ADVAPP
+    (sin_buscar_el_usado)."""
     try:
         with io.open(ruta, encoding='utf-8') as fh:
             t = fh.read()
@@ -1014,7 +1016,37 @@ def sin_stock_en_pagina(ruta):
         return False
     nuevo = t.replace('"availability": "https://schema.org/InStock"', '"availability": "https://schema.org/OutOfStock"')
     nuevo = con_pixel(con_aviso_congelado(con_lang_ar(sin_precio_viejo(nuevo))))
+    if sin_usados:
+        nuevo = sin_buscar_el_usado(nuevo)
     return escribir_si_cambio(ruta, nuevo) if nuevo != t else False
+
+
+def sin_buscar_el_usado(t):
+    """La pagina de un usado mientras la web no muestra usados (Benja,
+    15/12/2026: «quita la seccion de usados de momento»; USADOS_EN_LA_WEB en
+    false en index.html). El usado no esta en el catalogo, pero su pagina
+    quedo publicada, y al abrirla el script lo buscaba en ADVAPP por su ID y
+    su SKU: ADVAPP lo sigue mandando, asi que mostraba el precio y "con stock"
+    (el iPhone 16 Pro usado, a USD 1.000). Sin el ID ni el SKU en sus datos no
+    encuentra nada y dice "Hoy sin stock", como la de un modelo que ya no esta.
+    Solo las de un usado (UsedCondition); las demas, como estan. El dia que la
+    web vuelva a mostrarlos, la de un usado que siga en ADVAPP se rearma entera
+    (armar_pagina), con su ID."""
+    def cambiar(x):
+        try:
+            d = json.loads(x.group(2).replace('<\\/', '</'))
+        except ValueError:
+            return x.group(0)
+        if not isinstance(d, dict) or (d.get('oferta') or {}).get('itemCondition') != 'https://schema.org/UsedCondition':
+            return x.group(0)
+        vs = [v for v in (d.get('versiones') or []) if isinstance(v, dict) and (v.get('clave') or v.get('sku'))]
+        if not vs:
+            return x.group(0)
+        for v in vs:
+            v['clave'] = ''
+            v['sku'] = ''
+        return x.group(1) + json.dumps(d, ensure_ascii=False).replace('</', '<\\/') + x.group(3)
+    return re.sub(r'(<script id="datos" type="application/json">)(.*?)(</script>)', cambiar, t or '', flags=re.S)
 
 
 PIXEL_HTML = '<script src="../../assets/pixel-meta.js" defer></script>\n'
@@ -1456,7 +1488,7 @@ def aplicar(datos, publica, carpeta=CARPETA, raiz=RAIZ, sello=None):
             res['desvios'] += 1
             res['desvios_nuevos'] += 1
             indice['lastmod'][s] = hoy
-        elif sin_stock_en_pagina(ruta):
+        elif sin_stock_en_pagina(ruta, sin_usados=datos.get('usados_en_la_web') is False):
             res['sin_stock'] += 1
             indice['lastmod'][s] = hoy
         if s not in fuera and texto is not None:
@@ -2008,6 +2040,28 @@ def probar():
        'los datos de la pagina no traen un precio adentro del mensaje')
     h4 = armar_pagina(dict(m, usado=True), 'x', 'https://catalogo.advancetecno.com.ar/', {'cuotas': 12})
     ok('UsedCondition' in h4 and 'NewCondition' not in h4, 'W3-10: un usado es UsedCondition para Google')
+    # La web sin usados (15/12/2026): la pagina de un usado que quedo publicada no lo busca en ADVAPP
+    hu = armar_pagina(dict(m, usado=True), 'x', 'https://catalogo.advancetecno.com.ar/', {'cuotas': 12, 'advapp': 'https://a/x'})
+    tu = sin_buscar_el_usado(hu)
+    ok(ids_de_la_pagina(hu) == {'CEL-APP-068', 'CEL-APL-17P-256-ORG-ESIM'} and ids_de_la_pagina(tu) == set()
+       and '"advapp": "https://a/x"' in tu and sin_buscar_el_usado(tu) == tu,
+       'web sin usados: la pagina de un usado ya no lo busca en ADVAPP (sin ID ni SKU), y otra pasada no la cambia')
+    ok(sin_buscar_el_usado(h) == h, 'web sin usados: la de lo nuevo queda igual')
+    import tempfile as _tf
+    _d = _tf.mkdtemp(prefix='pp-usado-')
+    try:
+        _r = os.path.join(_d, 'index.html')
+        for _sin, _esperado in ((True, set()), (False, {'CEL-APP-068', 'CEL-APL-17P-256-ORG-ESIM'})):
+            with io.open(_r, 'w', encoding='utf-8') as fh:
+                fh.write(hu)
+            sin_stock_en_pagina(_r, sin_usados=_sin)
+            with io.open(_r, encoding='utf-8') as fh:
+                _t = fh.read()
+            ok(ids_de_la_pagina(_t) == _esperado and '"availability": "https://schema.org/InStock"' not in _t.split('<script id="datos"')[0],
+               'web sin usados: sin_stock_en_pagina %s el ID del usado' % ('le saca' if _sin else 'con la web mostrando usados, le deja'))
+    finally:
+        import shutil as _sh
+        _sh.rmtree(_d, ignore_errors=True)
     # La foto ilustrativa de un usado (Benja, 14/10/2026): asi la manda paginas-producto.js
     h5 = armar_pagina(dict(m, usado=True, ilustrativa=True, foto_og=''), 'x', 'https://catalogo.advancetecno.com.ar/', {'cuotas': 12})
     ok('alt="Apple iPhone 17 Pro (foto ilustrativa)"' in h5 and '>Foto ilustrativa</span>' in h5,

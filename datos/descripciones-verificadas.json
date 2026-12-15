@@ -3399,17 +3399,22 @@
     "https://www.meta.com/ai-glasses/ray-ban-meta-blayzer-optics-gen-2/"
    ]
   },
-  "b3b93cc10ae29fcf8a26255071d9b40fc5837ba4b521a5a6cc4544d5b5380f37": {
+  "a0e8eba7288381dbb6e6db39318dcac7963e4654c3819a20e777b1157ad154a0": {
    "modelo": "Ray-Ban Meta Headliner (Gen 2)",
-   "fecha": "2026-10-21",
+   "fecha": "2026-12-15",
    "por": "verificador-descripciones",
-   "informe": "informe-D16b-r2.json",
+   "informe": "informe-01.json",
    "fuentes": [
     "https://www.meta.com/mx/ai-glasses/ray-ban-meta-headliner-gen-2/",
     "https://www.meta.com/mx/ai-glasses/ray-ban-meta-gen-2/",
     "https://www.meta.com/mx/ai-glasses/ray-ban-meta-headliner-shiny-black-green-transitions-gen-2/",
     "https://www.meta.com/mx/ai-glasses/ray-ban-meta-headliner-shiny-black-sapphire-transitions-gen-2/",
-    "https://www.meta.com/mx/ai-glasses/compare/ (contraste, no está en fuentes)"
+    "https://www.meta.com/ai-glasses/ray-ban-meta-headliner-gen-2/",
+    "https://www.meta.com/ai-glasses/ray-ban-meta-headliner-shiny-black-green-transitions-gen-2/ (control, no está en fuentes)",
+    "https://www.meta.com/jp/ai-glasses/ray-ban-meta-headliner-gen-2/ (control del puente bajo, no está en fuentes)",
+    "https://www.meta.com/gb/ai-glasses/ray-ban-meta-headliner-gen-2/ (control, no está en fuentes)",
+    "https://www.meta.com/es/ai-glasses/ray-ban-meta-headliner-gen-2/ (control, no está en fuentes)",
+    "https://www.meta.com/au/ai-glasses/ray-ban-meta-headliner-gen-2/ (control, no está en fuentes)"
    ]
   },
   "cc8498ce4a34039fce346a1e48496968d40640bc67e7d3f9235c8c27fde02471": {
@@ -3428,23 +3433,20 @@
     "https://www.meta.com/mx/ai-glasses/compare/ (contraste, no está en fuentes)"
    ]
   },
-  "7f87a2198728a797f6a80ddfebf7433cd0ed6fc7b78917901772330b71404a60": {
+  "c512c70e5598d42bd33c1a0237b253896ddd2add17831f6d289ccf81852599ae": {
    "modelo": "Ray-Ban Meta Wayfarer (Gen 2)",
-   "fecha": "2026-10-26",
+   "fecha": "2026-12-15",
    "por": "verificador-descripciones",
-   "informe": "informe-R4.json",
+   "informe": "informe-01.json",
    "fuentes": [
-    "copia del verificador R3: https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-gen-2/ (trabajo-v-R3/meta-wayfarer-gen2-b.html y meta-wayfarer-gen2.html)",
-    "copia del verificador R3: https://www.meta.com/mx/ai-glasses/ray-ban-meta-gen-2/ (trabajo-v-R3/meta-gen2-general.html)",
-    "copia del verificador R3: https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-matte-black-grey-transitions-gen-2/ (trabajo-v-R3/meta-mb-grey-trans.html)",
-    "copia del verificador R3: https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-matte-black-polarized-graphite-gradient-gen-2/ (trabajo-v-R3/meta-mb-polarized.html)",
-    "copia del verificador R3: https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-shiny-black-green-gen-2/ (trabajo-v-R3/meta-sb-green.html)",
-    "copia del verificador R3: https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-shiny-black-green-transitions-gen-2/ (trabajo-v-R3/meta-sb-green-trans.html)",
-    "copia del verificador R3: https://www.ray-ban.com/usa/electronics/RW4012ray-ban%20meta%20wayfarer%20-%20gen%202-black/8056262721377 (trabajo-v-R3/rayban-601S1Z-50-22.html)",
-    "copia del verificador R3: https://www.ray-ban.com/usa/electronics/RW4012ray-ban%20meta%20wayfarer%20-%20gen%202-black/8056262721292 (trabajo-v-R3/rayban-601-1M-50-22.html; para la identidad de AT-0416, no está en fuentes)",
-    "copia del verificador R3: https://www.ray-ban.com/usa/electronics/RW4012ray-ban%20meta%20wayfarer%20-%20gen%202-black/8056262721414 (trabajo-v-R3/rayban-601ST3-50-22.html; para la identidad de AT-0418, no está en fuentes)",
-    "~/catalogo-advance-trabajo/desc-26-10/lote-R3.json (comparación entrada por entrada)",
-    "~/catalogo-advance-trabajo/desc-26-10/salida-W9-monitores-rayban.json (la entrada es idéntica a la del lote R4)"
+    "https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-gen-2/",
+    "https://www.meta.com/mx/ai-glasses/ray-ban-meta-gen-2/",
+    "https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-matte-black-grey-transitions-gen-2/",
+    "https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-matte-black-polarized-graphite-gradient-gen-2/",
+    "https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-shiny-black-green-gen-2/",
+    "https://www.meta.com/mx/ai-glasses/ray-ban-meta-wayfarer-shiny-black-green-transitions-gen-2/",
+    "https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-gen-2/",
+    "https://www.ray-ban.com/usa/electronics/RW4012ray-ban%20meta%20wayfarer%20-%20gen%202-black/8056262721377 (Access Denied, no se pudo leer)"
    ]
   },
   "c5d7d31861d663415c7bb9986d124e0e7cb6ed75d429dc25a2bf893521317dee": {

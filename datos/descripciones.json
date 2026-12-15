@@ -71173,6 +71173,10 @@
         {
           "titulo": "Se pueden graduar",
           "texto": "El armazón admite lentes graduadas de −12,00 a +6,00 de potencia total."
+        },
+        {
+          "titulo": "Dos talles",
+          "texto": "Meta lo hace en talle estándar (lente de 50 mm) y en talle grande (53 mm). Antes de comprar, consultanos cuál tenemos."
         }
       ],
       "ficha": [
@@ -71307,35 +71311,15 @@
             ],
             [
               "Tamaño",
-              {
-                "proveedor": {
-                  "Transitions": "Estándar",
-                  "Polarizadas": "Estándar"
-                },
-                "segun": {
-                  "De sol": "Estándar o grande (Meta lo vende en los dos)"
-                }
-              }
+              "Estándar o grande (Meta lo vende en los dos)"
             ],
             [
               "Medidas",
-              {
-                "segun": {
-                  "Transitions": "Lente de 50 x 41 mm, puente de 22 mm y patillas de 150 mm (131 mm de bisagra a bisagra)",
-                  "Polarizadas": "Lente de 50 x 41 mm, puente de 22 mm y patillas de 150 mm (131 mm de bisagra a bisagra)",
-                  "De sol": "Tamaño estándar: lente de 50 x 41 mm, puente de 22 mm y patillas de 150 mm (131 mm de bisagra a bisagra). Grande: 53 x 44, 22 y 155 mm (137 mm)"
-                }
-              }
+              "Tamaño estándar: lente de 50 x 41 mm, puente de 22 mm y patillas de 150 mm (131 mm de bisagra a bisagra). Grande: 53 x 44, 22 y 155 mm (137 mm)"
             ],
             [
               "Peso",
-              {
-                "segun": {
-                  "Transitions": "51 g; el estuche, 133 g",
-                  "Polarizadas": "51 g; el estuche, 133 g",
-                  "De sol": "51 g en tamaño estándar o 53 g en grande; el estuche, 133 g"
-                }
-              }
+              "51 g en tamaño estándar o 53 g en grande; el estuche, 133 g"
             ],
             [
               "Edad",
@@ -71376,14 +71360,14 @@
         {
           "texto": "ray-ban.com/usa (RW4012 601S1Z 50-22)",
           "url": "https://www.ray-ban.com/usa/electronics/RW4012ray-ban%20meta%20wayfarer%20-%20gen%202-black/8056262721377"
+        },
+        {
+          "texto": "meta.com/ai-glasses/ray-ban-meta-wayfarer-gen-2 (EE. UU.)",
+          "url": "https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-gen-2/"
         }
       ],
       "verificado": "2026-10-26",
-      "notas": "Fuente: meta.com/mx (Meta México); las páginas de modelo y de cada color se arman con JavaScript (abrirlas con Chrome headless). Las cuatro filas dicen GEN2 y las cuatro combinaciones existen en Gen 2 en meta.com/mx: Matte Black + Grey Transitions, Matte Black + Polarized Gradient Graphite (la fila dice sólo «Black»), Shiny Black + G15 Green (Meta: «micas de sol verdes») y Shiny Black + Graphite Green Transitions (Meta: «Transitions® verde G15»). Ojo: ya existe el Wayfarer (Gen 3); las filas dicen Gen 2. Versiones por el tipo de lente (texto de la fila). Tamaño: Meta lo vende en estándar y grande (y ajuste de puente alto). Las Transitions y las polarizadas son del tamaño estándar: lo decide el código Ray-Ban con el tamaño que traían los nombres con que el proveedor cargó esas filas (601S1Z50, 601/1M50 y 601ST350; revisión del 26/10). El «50» es el ancho de la mica del estándar (Meta: 50 mm el estándar, 53 mm el grande), y ray-ban.com/usa vende esas tres combinaciones como «RW4012 601S1Z 50-22», «RW4012 601/1M 50-22» y «RW4012 601ST3 50-22» (talle M). Como la fila de hoy no lo dice, el tamaño va como dato del proveedor; medidas y peso, con el valor del estándar. La de sol (G15, AT-0527) no trae código: sigue con los dos tamaños. Si vuelve, mirar la patilla por dentro (50□22 o 53□22). Meta AI y la traducción, sólo en la ficha y con «(según el país)»: la página general Gen 2 de Meta México dice «Algunas funciones de Meta AI solo están disponibles en determinados países e idiomas» y «Meta AI solo está disponible en algunos países». Batería de audio (5 h), carga en 75 min, estuche en 3,5 h, video de 3 min y luz LED: de las preguntas frecuentes de esa página general (Gen 2).\nCorregida el 21/10/2026 con la propuesta del verificador (informe-D16b): sin «algunas funciones requieren WhatsApp…», que sólo lo dice la página del Blayzer Optics.\nAmpliada el 26/10/2026: tamaño estándar (dato del proveedor) en Transitions y polarizadas, y medidas y peso con el valor del estándar en esas dos versiones (meta.com/mx); la de sol queda con los dos tamaños, como antes. Nada más cambió.\nRetocada el 26/10/2026 por avisos del verificador (informe-L7): la memoria va con el valor prudente, «más de 500 fotos», porque Meta México dice «más de 1.000» y ray-ban.com/usa «500+ Photos» (se sumó esa página a fuentes); el % va pegado al número (formato de la casa).\nCorregida el 26/10/2026 con las propuestas del verificador (informe-R2b): ray-ban.com/usa da para las tres combinaciones «Up to 8 hours on single charge plus up to additional 40 hours» y «500+ Photos Or 100+ 30s Videos», y Meta México 48 h y más de 1.000 fotos: van los valores prudentes (40 h, con la aclaración de Meta en la ficha; 500 fotos o 100 videos). «Mensajes» salió de Por qué elegirlo (los comandos de voz dependen del país, según Ray-Ban).\nCorregida el 26/10/2026 con la propuesta del verificador (informe-R3): ray-ban.com dice que los comandos de voz con que se hacen llamadas y mensajes manos libres están «available only in selected countries and languages».",
-      "proveedor": {
-        "fuente": "Nombres de las filas en ADVAPP (proveedor), vistos antes del 26/10/2026: «Ray-Ban Meta WAYFARER 601S1Z50 (Matte Black · Grey Transitions)», «Ray-Ban Meta WAYFARER 601/1M50 (Shiny Black · Graphite Green Transitions)» y «Ray-Ban Meta WAYFARER 601ST350 (Black · Polarized Gradient Graphite)».",
-        "aviso": "el tamaño de las Transitions y las polarizadas es dato del proveedor"
-      }
+      "notas": "Fuente: meta.com/mx (Meta México); las páginas de modelo y de cada color se arman con JavaScript (abrirlas con Chrome headless). Las cuatro filas dicen GEN2 y las cuatro combinaciones existen en Gen 2 en meta.com/mx: Matte Black + Grey Transitions, Matte Black + Polarized Gradient Graphite (la fila dice sólo «Black»), Shiny Black + G15 Green (Meta: «micas de sol verdes») y Shiny Black + Graphite Green Transitions (Meta: «Transitions® verde G15»). Ojo: ya existe el Wayfarer (Gen 3); las filas dicen Gen 2. Versiones por el tipo de lente (texto de la fila). Tamaño: Meta lo vende en estándar y grande (y ajuste de puente alto). Las Transitions y las polarizadas son del tamaño estándar: lo decide el código Ray-Ban con el tamaño que traían los nombres con que el proveedor cargó esas filas (601S1Z50, 601/1M50 y 601ST350; revisión del 26/10). El «50» es el ancho de la mica del estándar (Meta: 50 mm el estándar, 53 mm el grande), y ray-ban.com/usa vende esas tres combinaciones como «RW4012 601S1Z 50-22», «RW4012 601/1M 50-22» y «RW4012 601ST3 50-22» (talle M). Como la fila de hoy no lo dice, el tamaño va como dato del proveedor; medidas y peso, con el valor del estándar. La de sol (G15, AT-0527) no trae código: sigue con los dos tamaños. Si vuelve, mirar la patilla por dentro (50□22 o 53□22). Meta AI y la traducción, sólo en la ficha y con «(según el país)»: la página general Gen 2 de Meta México dice «Algunas funciones de Meta AI solo están disponibles en determinados países e idiomas» y «Meta AI solo está disponible en algunos países». Batería de audio (5 h), carga en 75 min, estuche en 3,5 h, video de 3 min y luz LED: de las preguntas frecuentes de esa página general (Gen 2).\nCorregida el 21/10/2026 con la propuesta del verificador (informe-D16b): sin «algunas funciones requieren WhatsApp…», que sólo lo dice la página del Blayzer Optics.\nAmpliada el 26/10/2026: tamaño estándar (dato del proveedor) en Transitions y polarizadas, y medidas y peso con el valor del estándar en esas dos versiones (meta.com/mx); la de sol queda con los dos tamaños, como antes. Nada más cambió.\nRetocada el 26/10/2026 por avisos del verificador (informe-L7): la memoria va con el valor prudente, «más de 500 fotos», porque Meta México dice «más de 1.000» y ray-ban.com/usa «500+ Photos» (se sumó esa página a fuentes); el % va pegado al número (formato de la casa).\nCorregida el 26/10/2026 con las propuestas del verificador (informe-R2b): ray-ban.com/usa da para las tres combinaciones «Up to 8 hours on single charge plus up to additional 40 hours» y «500+ Photos Or 100+ 30s Videos», y Meta México 48 h y más de 1.000 fotos: van los valores prudentes (40 h, con la aclaración de Meta en la ficha; 500 fotos o 100 videos). «Mensajes» salió de Por qué elegirlo (los comandos de voz dependen del país, según Ray-Ban).\nCorregida el 26/10/2026 con la propuesta del verificador (informe-R3): ray-ban.com dice que los comandos de voz con que se hacen llamadas y mensajes manos libres están «available only in selected countries and languages».\nCorregida el 15/12/2026 (ADVAPP #648, informe del verificador del 11/12): las filas de hoy no dicen el talle (el «50» de 601S1Z50, 601/1M50 y 601ST350 venía de los nombres de antes del 26/10, y el 11/12 a un cliente se le entregó el talle grande de unos Blayzer que se le habían confirmado estándar). Tamaño, medidas y peso pasan a los dos talles en todas las versiones, sin el dato del proveedor; se suma el punto «Dos talles», como en el Blayzer Optics, y la página de meta.com de EE. UU. (graduación de −12,00 a +6,00), que las de México ya no dicen."
     },
     {
       "modelo": "Ray-Ban Meta Skyler (Gen 2)",
@@ -71638,6 +71622,30 @@
         "AT-0507",
         "AT-0528"
       ],
+      "versiones": [
+        {
+          "nombre": "Verde grafito",
+          "codigos": [
+            "AT-0507"
+          ],
+          "si": {
+            "texto": [
+              "graph green"
+            ]
+          }
+        },
+        {
+          "nombre": "Zafiro",
+          "codigos": [
+            "AT-0528"
+          ],
+          "si": {
+            "texto": [
+              "sapphire"
+            ]
+          }
+        }
+      ],
       "venta": [
         "Los Ray-Ban Meta Headliner de segunda generación, con armazón redondo y lentes Transitions®: una cámara de 12 MP que saca fotos y graba video en 3K Ultra HD.",
         "Hasta 8 horas de batería y 48 más con el estuche. Llamadas, mensajes y música sin sacar el celular, con parlantes que no te tapan los oídos."
@@ -71662,6 +71670,20 @@
         {
           "titulo": "Se pueden graduar",
           "texto": "El armazón admite lentes graduadas de −12,00 a +6,00 de potencia total."
+        },
+        {
+          "titulo": {
+            "segun": {
+              "Verde grafito": "Ajuste de puente alto",
+              "Zafiro": "Dos ajustes de puente"
+            }
+          },
+          "texto": {
+            "segun": {
+              "Verde grafito": "Meta lo hace sólo con ajuste de puente alto en este color.",
+              "Zafiro": "Meta lo hace con puente alto y con puente bajo. Antes de comprar, consultanos cuál tenemos."
+            }
+          }
         }
       ],
       "ficha": [
@@ -71790,11 +71812,21 @@
             ],
             [
               "Medidas",
-              "Ajuste de puente alto: lente de 50 x 43 mm, puente de 23 mm y patillas de 150 mm (132 mm de bisagra a bisagra). Puente bajo: 51 x 44, 23 y 150 mm (134 mm)"
+              {
+                "segun": {
+                  "Verde grafito": "Lente de 50 x 43 mm, puente de 23 mm y patillas de 150 mm (132 mm de bisagra a bisagra)",
+                  "Zafiro": "Ajuste de puente alto: lente de 50 x 43 mm, puente de 23 mm y patillas de 150 mm (132 mm de bisagra a bisagra). Puente bajo: 51 x 44, 23 y 150 mm (134 mm)"
+                }
+              }
             ],
             [
               "Peso",
-              "51 g con ajuste de puente alto o 53 g con puente bajo; el estuche, 133 g"
+              {
+                "segun": {
+                  "Verde grafito": "51 g; el estuche, 133 g",
+                  "Zafiro": "51 g con ajuste de puente alto o 53 g con puente bajo; el estuche, 133 g"
+                }
+              }
             ],
             [
               "Edad",
@@ -71823,10 +71855,14 @@
         {
           "texto": "meta.com/mx/ai-glasses/ray-ban-meta-headliner-shiny-black-sapphire-transitions-gen-2",
           "url": "https://www.meta.com/mx/ai-glasses/ray-ban-meta-headliner-shiny-black-sapphire-transitions-gen-2/"
+        },
+        {
+          "texto": "meta.com/ai-glasses/ray-ban-meta-headliner-gen-2 (EE. UU.)",
+          "url": "https://www.meta.com/ai-glasses/ray-ban-meta-headliner-gen-2/"
         }
       ],
       "verificado": "2026-10-21",
-      "notas": "Fuente: meta.com/mx (Meta México), con Chrome headless. Las dos filas dicen GEN2 y son Transitions: Shiny Black + Transitions Graph Green (Meta: «Transitions® verde G15») y Shiny Black + Transitions Sapphire. Como las dos llevan Transitions, no hacen falta versiones. Meta vende el Headliner con ajuste de puente alto y de puente bajo (la Sapphire existe en los dos) y la fila no dice cuál: medidas y peso con los dos. Meta AI y traducción, sólo en la ficha con «(según el país)».\nCorregida el 21/10/2026 con la propuesta del verificador (informe-D16b): sin «algunas funciones requieren WhatsApp…», que sólo lo dice la página del Blayzer Optics."
+      "notas": "Fuente: meta.com/mx (Meta México), con Chrome headless. Las dos filas dicen GEN2 y son Transitions: Shiny Black + Transitions Graph Green (Meta: «Transitions® verde G15») y Shiny Black + Transitions Sapphire. Como las dos llevan Transitions, no hacen falta versiones. Meta vende el Headliner con ajuste de puente alto y de puente bajo (la Sapphire existe en los dos) y la fila no dice cuál: medidas y peso con los dos. Meta AI y traducción, sólo en la ficha con «(según el país)».\nCorregida el 21/10/2026 con la propuesta del verificador (informe-D16b): sin «algunas funciones requieren WhatsApp…», que sólo lo dice la página del Blayzer Optics.\nCorregida el 15/12/2026 (ADVAPP #648, informe del verificador del 11/12): Meta hace el negro brillante con Transitions verde grafito sólo con ajuste de puente alto (SK-1001252, un solo SKU; la página de ese color en México y en EE. UU. ofrece sólo «Puente alto»), y el Zafiro con los dos (SK-1001248 alto, SK-1001245 bajo). Se separan las versiones por el color de la fila: el verde lleva las medidas y el peso del puente alto, el Zafiro los dos. Se suma la página de meta.com de EE. UU. (graduación de −12,00 a +6,00), que las de México ya no dicen."
     },
     {
       "modelo": "Ray-Ban Meta Blayzer Optics (Gen 2)",

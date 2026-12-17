@@ -118,6 +118,9 @@ async function correrOB(){
   ok(selladoDe({ variantes: [{ condicion: 'Usado', detalle: 'Batería 90 %. Sellado: USD 510' }] }) === null,
      '[7] un usado que no es open box: nada');
   ok(!esOpenBox({ condicion: 'Nuevo', detalle: 'Open Box' }), '[7] sin "Usado" de ADVAPP no es un equipo de vitrina');
+  ok(esOpenBox({ condicion: 'Usado', detalle: 'Open-Box' }) && esOpenBox({ condicion: 'Usado', detalle: 'openbox' }),
+     '[7] "Open-Box" y "openbox" tambien');
+  ok(!esOpenBox({ condicion: 'Usado', detalle: 'Batería 88 %. Caja original, no es open box' }), '[7] "no es open box" no lo es');
 
   USADOS_EN_LA_WEB = false;
   await obCargar([OB_FILA, OB_USADO]);
@@ -138,6 +141,11 @@ async function correrOB(){
   ok((m.variantes || [m]).length === 1 && m.variantes.every(v => v.id === 'OB-PRUEBA-1'), '[1] su propia tarjeta, sin el sellado');
   const rubro = obGrilla({ cat: m.cat });
   ok(obEs(rubro[0], 'OB-PRUEBA-1'), '[1] primero de su rubro', rubro.slice(0, 3).map(x => x.rep && x.rep.id).join(', '));
+  // Con "Menor precio", lo que tiene stock va de menor a mayor, open box incluido
+  const precios = obGrilla({ cat: m.cat, orden: 'asc' }).filter(x => x.stock).map(x => x.precio);
+  ok(precios.every((p, i) => i === 0 || precios[i - 1] <= p), '[1] con "Menor precio" manda el orden que eligio el cliente', precios.join(', '));
+  const todo = obGrilla({});
+  ok(!obEs(todo[0], 'OB-PRUEBA-1'), '[1] en todo el catalogo no encabeza');
   const busca = obGrilla({ q: 'wayfarer' });
   ok(!busca.length || !obEs(busca[0], 'OB-PRUEBA-1'), '[1] en una busqueda que no lo nombra, no va primero');
 

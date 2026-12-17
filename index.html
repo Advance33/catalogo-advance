@@ -6272,10 +6272,12 @@ function filtrar(){
   /* Los usados, siempre al final (13/10/2026, auditoría W3-10; regla del
      negocio): después de lo nuevo, también de lo nuevo agotado, en el rubro
      y en la búsqueda. Hoy ADVAPP no manda ninguno. */
-  /* El open box con stock, primero (Benja, 17/12/2026: «que salga de los
-     primeros a modo de oferta»), salvo en una búsqueda: ahí manda el parecido
-     con lo buscado. Sin stock, como lo nuevo agotado. */
-  const usado = p => esOpenBoxModelo(p) ? (V(p).stock && !q ? -1 : 0) : esUsadoModelo(p) ? 1 : 0;
+  /* El open box con stock, primero de su rubro (Benja, 17/12/2026: «que
+     salga de los primeros a modo de oferta»), con el orden de siempre. En una
+     búsqueda manda el parecido, y si el cliente eligió otro orden ("Menor
+     precio", "A-Z"), lo que pidió él. Sin stock, como lo nuevo agotado. */
+  const primeroOB = !q && filtros.cat && filtros.orden === ORDEN_DEF;
+  const usado = p => esOpenBoxModelo(p) ? (V(p).stock && primeroOB ? -1 : 0) : esUsadoModelo(p) ? 1 : 0;
   return out.sort((a,b) => (usado(a) - usado(b)) || (V(b).stock - V(a).stock) || porParecido(a,b)
                         || porDestacada(a,b) || orden(a,b));
 }
@@ -6306,8 +6308,11 @@ const esUsadoModelo = m => !!m && (m.variantes || [m]).some(esUsado);
    muestra al lado y cuánto se ahorra. Es el precio que da Benja para el mismo
    producto sellado, no un precio anterior de este equipo: por eso no va
    tachado, va con la palabra "Sellado" adelante. */
-const RE_OPEN_BOX = /\bopen ?box\b/;
-const esOpenBox = p => !!p && esUsado(p) && RE_OPEN_BOX.test(norm(`${p.condicion || ''} ${p.detalle || ''}`));
+// "Open Box", "open box", "Open-Box", "openbox". "No es open box" o "sin open box", no.
+const RE_OPEN_BOX = /\bopen[\s_-]?box\b/;
+const RE_NO_OPEN_BOX = /\b(?:no|sin)\s+(?:es\s+)?(?:un\s+)?open[\s_-]?box\b/;
+const diceOpenBox = t => { const x = norm(t || ''); return RE_OPEN_BOX.test(x) && !RE_NO_OPEN_BOX.test(x); };
+const esOpenBox = p => !!p && esUsado(p) && diceOpenBox(`${p.condicion || ''} ${p.detalle || ''}`);
 const esOpenBoxModelo = m => {
   const vs = (m && (m.variantes || [m])) || [];
   return vs.length > 0 && vs.every(esOpenBox);
@@ -6362,8 +6367,11 @@ const pareceUsado = (condicion, categoria) =>
 function rubroDelUsado(p){
   if(!limpio(p.condicion) && pareceUsado('', p.catPlanilla)) p.condicion = 'Usado';
   if(!esUsado(p)) return p;
-  // El open box se queda en su rubro (17/12/2026, ver esOpenBox)
+  /* El open box se queda en su rubro (17/12/2026, ver esOpenBox). Si la
+     categoría llegó con "Usado" ("Celular Usado", con la Condición vacía),
+     sin esa palabra: es la del nuevo. */
   if(!esOpenBox(p)) p.cat = CAT_USADO;
+  else if(RE_USADO.test(norm(p.cat || ''))) p.cat = String(p.cat).replace(new RegExp(RE_USADO.source, 'gi'), ' ').replace(/\s+/g, ' ').trim();
   if(norm(p.marca) === 'iphone'){ p.marcaPlanilla = p.marca; p.marca = 'Apple'; }
   return p;
 }
@@ -9922,9 +9930,10 @@ function htmlOferta(m){
         <span class="of-marca">${esc(m.marca)}</span>
         <h3>${esc(m.titulo || m.desc)}</h3>
         ${m.tecnica ? `<p class="of-tec">${esc(m.tecnica)}</p>` : ''}
-        <div class="of-tags"><span class="of-open">Open box · nuevo, con la caja abierta</span>${ahOB ? `<span class="of-off">Ahorrás USD ${plata(ahOB)}</span>` : ''}</div>
+        <div class="of-tags"><span class="of-open">Open box · nuevo, con la caja abierta</span>${ahOB ? `<span class="of-off">Ahorrás USD ${plata(ahOB)}</span>`
+          : hay ? `<span class="of-off">Ahorrás USD ${plata(ahorro(m))}</span>` : m.incluye ? `<span class="of-regalo">${esc(textoIncluye(m.incluye))}</span>` : ''}</div>
         <div class="of-precio">
-          ${ahOB ? `<span class="of-sellado">Sellado USD ${plata(selladoDe(m))}</span>` : ''}
+          ${ahOB ? `<span class="of-sellado">Sellado USD ${plata(selladoDe(m))}</span>` : hay ? `<s>USD ${plata(m.antes)}</s>` : ''}
           <b>USD ${plata(m.precio)}</b>
           ${ars ? `<i>${ars}</i>` : ''}
         </div>

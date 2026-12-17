@@ -460,6 +460,7 @@ def regla_color(filas, ctx):
 # (pareceUsado en index.html): la Condición o, si está vacía, la categoría.
 # Ese producto va al rubro CAT_USADO, no al de su categoría.
 RE_USADO_PAGINA = re.compile(r'\b(usad[oa]s?|semi ?nuev[oa]s?|reacondicionad[oa]s?|refurbished|refurb)\b')
+RE_USADO_PAGINA_TEXTO = re.compile(RE_USADO_PAGINA.pattern, re.I)
 CAT_USADO = 'Usado'
 
 
@@ -472,16 +473,27 @@ def pagina_lo_toma_como_usado(f):
 # El open box (Benja, 17/12/2026; esOpenBox en index.html): un usado de
 # vitrina cuyo Estado (Detalle) dice "Open Box". La página lo muestra aunque
 # los usados estén apagados, y en su categoría, no en el rubro Usado.
-RE_OPEN_BOX_PAGINA = re.compile(r'\bopen ?box\b')
+RE_OPEN_BOX_PAGINA = re.compile(r'\bopen[\s_-]?box\b')
+RE_NO_OPEN_BOX_PAGINA = re.compile(r'\b(?:no|sin)\s+(?:es\s+)?(?:un\s+)?open[\s_-]?box\b')
 
 
 def pagina_lo_toma_como_open_box(f):
-    texto = '%s %s' % (limpio(f.get('Condición')) or '', limpio(f.get('Detalle')) or '')
-    return pagina_lo_toma_como_usado(f) and bool(RE_OPEN_BOX_PAGINA.search(norm(texto)))
+    texto = norm('%s %s' % (limpio(f.get('Condición')) or '', limpio(f.get('Detalle')) or ''))
+    return (pagina_lo_toma_como_usado(f) and bool(RE_OPEN_BOX_PAGINA.search(texto))
+            and not RE_NO_OPEN_BOX_PAGINA.search(texto))
 
 
 def va_al_rubro_usado(f):
     return pagina_lo_toma_como_usado(f) and not pagina_lo_toma_como_open_box(f)
+
+
+def categoria_en_la_pagina(f):
+    """La categoría con la que la página arma el rubro. El open box que llega
+    con «Celular Usado» (la Condición vacía) va a «Celular» (rubroDelUsado)."""
+    cat = f['Categoría'].strip()
+    if pagina_lo_toma_como_open_box(f):
+        cat = re.sub(r'\s+', ' ', RE_USADO_PAGINA_TEXTO.sub(' ', cat)).strip()
+    return cat
 
 
 def usados_en_la_web():
@@ -503,7 +515,7 @@ def regla_categorias(filas, ctx):
     # aviso dio GRAVE «"Celular Usado" no está en CATS_PLURAL», un chip que la
     # página nunca arma.
     cats = set(CAT_USADO if va_al_rubro_usado(f)
-               else renombre.get(norm(f['Categoría'].strip()), f['Categoría'].strip())
+               else renombre.get(norm(categoria_en_la_pagina(f)), categoria_en_la_pagina(f))
                for f in filas if limpio(f['Categoría']) or pagina_lo_toma_como_usado(f))
 
     def plural_automatico(cat):

@@ -18,7 +18,10 @@
 //   [4] el WhatsApp dice "open box" (no "usado") y el ID del equipo
 //   [5] sin foto suya, la ilustrativa del sellado del mismo color
 //   [6] sin stock: fuera de la vidriera y sin el primer lugar
-//   [7] el precio del sellado: solo si el Estado lo dice claro
+//   [7] el precio del sellado: el que ADVAPP tiene hoy para el sellado del
+//       mismo color (primero el que tiene stock, si no el de referencia; Benja,
+//       17/12: «585 de ref (usa el actualizado)»); sin sellado cargado, el del
+//       Estado, solo si lo dice claro
 //   [8] la pagina suelta y la vista previa dicen "open box"
 const R = []; let fallas = 0;
 const ok = (c,t,x) => { R.push((c?'  OK  ':'FALLA ')+t+(x!==undefined?('  ['+x+']'):'')); if(!c) fallas++; };
@@ -47,14 +50,18 @@ const OB_D14 = 'Sí, nuevos. Los de caja blanca vienen sin la caja original y lo
 const OB_LLAVE = USADOS_EN_LA_WEB;
 const obEsUsadoCrudo = p => RE_USADO.test(norm(p['Condición'] || '')) || RE_USADO.test(norm(p['Categoría'] || ''));
 
-async function obCargar(agregar){
+// El sellado de verdad del mismo modelo y color (GAF-RAY-048): en la carga base
+// va sin precio, para que manden los 510 del Estado; [7] le pone el que quiera.
+const obSelladoReal = p => p['SKU_MADRE'] === 'LIN-RBN-METAG2BLAYZER' && norm(p['Color'] || '') === 'matte black';
+async function obCargar(agregar, sellado = { 'Precio USD': '', 'Stock': 'No' }){
   const antes = window.fetch;
   if(agregar){
     window.fetch = (url, opts) => {
       const u = String(url);
       if(!ADVAPP_URL || !u.startsWith(ADVAPP_URL)) return antes(url, opts);
       return antes(url, opts).then(r => r.json()).then(j => {
-        j.productos = j.productos.filter(p => !obEsUsadoCrudo(p)).concat(agregar);
+        j.productos = j.productos.filter(p => !obEsUsadoCrudo(p))
+          .map(p => obSelladoReal(p) && !obEsUsadoCrudo(p) ? Object.assign({}, p, sellado) : p).concat(agregar);
         j.filas = j.productos.length;
         if(Array.isArray(j.columnas) && !j.columnas.includes('Garantía')) j.columnas.push('Garantía');
         return new Response(JSON.stringify(j), { status: 200, headers: { 'Content-Type': 'application/json' } });
@@ -188,6 +195,29 @@ async function correrOB(){
   ok(!!conSellado && selladoDe(conSellado) === 465 && ahorroSellado(conSellado) === 0,
      '[7] el sellado de hoy (465) manda: sin ahorro falso', conSellado && selladoDe(conSellado));
   ok(!!conSellado && !/Ahorrás/.test(obTexto(htmlOferta(conSellado))), '[7] la vidriera no anuncia ahorro');
+
+  // [7] el sellado sin stock: manda su precio de referencia de ADVAPP, no el del Estado
+  await obCargar([OB_FILA, OB_USADO], { 'Precio USD': '585', 'Stock': 'No' });
+  const conRef = obModelo('OB-PRUEBA-1');
+  ok(!!conRef && selladoDe(conRef) === 585 && ahorroSellado(conRef) === 115,
+     '[7] el sellado sin stock (585 de referencia) manda: ahorra 115', conRef && selladoDe(conRef));
+  const piezaRef = conRef ? obTexto(htmlOferta(conRef)) : '';
+  ok(/Sellado USD 585/.test(piezaRef) && /Ahorrás USD 115/.test(piezaRef), '[7] la vidriera dice Sellado USD 585', piezaRef.slice(0, 160));
+  ok(!!conRef && /Sellado USD 585/.test(obTexto(htmlTecnicaTarjeta(conRef))), '[7] la tarjeta tambien');
+
+  // [7] con uno con stock y otro sin: manda el que tiene stock
+  await obCargar([OB_FILA, OB_USADO, obFila({ 'ID': 'OB-PRUEBA-3', 'Condición': 'Nuevo', 'Detalle': '',
+    'Precio USD': '540', 'SKU_MADRE': 'LIN-RBN-METAG2BLAYZER', 'SKU_VARIANTE': 'LIN-RBN-METAG2BLAYZER-000-MBK-000' })],
+    { 'Precio USD': '585', 'Stock': 'No' });
+  const ambos = obModelo('OB-PRUEBA-1');
+  ok(!!ambos && selladoDe(ambos) === 540 && ahorroSellado(ambos) === 70,
+     '[7] con stock (540) le gana al de referencia (585)', ambos && selladoDe(ambos));
+
+  // [7] el sellado de otro color no cuenta
+  await obCargar([OB_FILA, OB_USADO, obFila({ 'ID': 'OB-PRUEBA-3', 'Condición': 'Nuevo', 'Detalle': '', 'Color': 'Shiny Transparent Black',
+    'Precio USD': '700', 'SKU_MADRE': 'LIN-RBN-METAG2BLAYZER', 'SKU_VARIANTE': 'LIN-RBN-METAG2BLAYZER-000-STB-000' })]);
+  const otroColor = obModelo('OB-PRUEBA-1');
+  ok(!!otroColor && selladoDe(otroColor) === 510, '[7] el de otro color no cuenta: queda el del Estado', otroColor && selladoDe(otroColor));
 
   // [6]
   await obCargar([obFila({ 'ID': 'OB-PRUEBA-1', 'Stock': 'No' }), OB_USADO]);

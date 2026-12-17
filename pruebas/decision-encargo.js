@@ -302,8 +302,18 @@ async function probarLaPortada(){
   ok(w.length === 1 && w[0].desde === 'encargo' && w[0].id === 'ENC-0001' && w[0].marca === 'Sony' && w[0].precio === 470 && !w[0].codigo,
      'la medicion anota el WhatsApp con desde «encargo» y el codigo ENC-0001', JSON.stringify(w));
   const c = sec2.querySelector('.en-otro a.en-cotizar');
-  ok(getComputedStyle(sec2.querySelector('.en-otro')).justifyContent === 'flex-start',
-     '«Pedir cotización» va a la izquierda: abajo a la derecha estan Marian y el WhatsApp flotante (Benja 04/11)');
+  /* 17/12/2026: Chrome 159 devuelve "flow-start" para el flex-start del CSS
+     (la página no cambió, cambió cómo lo escribe el navegador). Se acepta
+     cualquier forma de "al principio" y además se mide: el párrafo arranca
+     en el borde izquierdo de la fila, no centrado ni corrido a la derecha. */
+  const otro = sec2.querySelector('.en-otro');
+  const primero = otro && otro.firstElementChild;
+  const jc = otro ? getComputedStyle(otro).justifyContent : '(no está .en-otro)';
+  const pIzq = primero ? primero.getBoundingClientRect().left - otro.getBoundingClientRect().left
+             - parseFloat(getComputedStyle(otro).paddingLeft || 0) : NaN;
+  ok(['flex-start', 'start', 'flow-start', 'normal'].includes(jc) && Math.abs(pIzq) < 2,
+     '«Pedir cotización» va a la izquierda: abajo a la derecha estan Marian y el WhatsApp flotante (Benja 04/11)',
+     jc + ' · ' + Math.round(pIzq) + ' px del borde');
   const msjC = c ? decodeURIComponent(c.href.split('text=')[1] || '') : '';
   ok(enTxt(sec2.querySelector('.en-otro p')) === '¿Buscás otro producto? Decinos cuál y te lo cotizamos.' &&
      msjC === 'Hola! Busco un producto que no está en la web. ¿Me lo cotizan por encargo?' && c.target === '_blank',

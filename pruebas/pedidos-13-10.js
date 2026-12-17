@@ -138,14 +138,18 @@ function correrPruebas(){
   }
 
   /* ---- [5] Los filtros propios de cada rubro ---- */
-  const tramo = p => String(p.skuVariante || '').toUpperCase().split('-').pop();
+  /* Sin SKU_VARIANTE (ADVAPP lo manda vacío cuando la fila tiene dos SKU, como
+     el Z6 II Body Español del 17/12) se mira el ID, que en las altas nuevas
+     tiene la forma del SKU (CAM-NIK-Z6II-000-000-BODY). Un ID viejo
+     (CAM-NIK-004) termina en número y no cumple ninguna regla, como antes. */
+  const tramo = p => String(p.skuVariante || p.id || '').toUpperCase().split('-').pop();
   const focal = p => { const m = /(\d+(?:\.\d+)?)(?:-(\d+(?:\.\d+)?))?mm/i.exec(p.desc || ''); return m ? [parseFloat(m[1]), parseFloat(m[2] || m[1])] : null; };
   // Lo que tiene que traer cada opcion, dicho por otro camino que rasgosDe
   const REGLA = {
     'Cámara|equipo|cuerpo': p => /^BODY/.test(tramo(p)),
     'Cámara|equipo|kit':    p => /^K\d/.test(tramo(p)),
     'Cámara|tipo|instantanea': p => /instax/i.test(p.desc),
-    'Cámara|tipo|compacta':    p => /powershot|rx100/i.test(p.desc),
+    'Cámara|tipo|compacta':    p => /powershot|cyber-?shot|\bdsc|rx100|zv-?1\b|coolpix/i.test(p.desc),
     'Cámara|tipo|reflex':      p => /\b(?:EOS \d+D|D\d{4})\b/i.test(p.desc),
     'Objetivo|optica|zoom': p => { const f = focal(p); return !!f && f[1] > f[0]; },
     'Objetivo|optica|fijo': p => { const f = focal(p); return !!f && f[1] === f[0]; },

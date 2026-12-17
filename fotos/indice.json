@@ -6,6 +6,7 @@
 "AT-0003-02.jpg",
 "AT-0004-01.jpg",
 "AT-0005-01.jpg",
+"AT-0005-02.jpg",
 "AT-0006-01.jpg",
 "AT-0006-02.jpg",
 "AT-0007-01.jpg",
@@ -183,10 +184,12 @@
 "AT-0098-03.jpg",
 "AT-0099-01.jpg",
 "AT-0099-02.jpg",
+"AT-0099-03.jpg",
 "AT-0100-01.jpg",
 "AT-0101-01.jpg",
 "AT-0101-02.jpg",
 "AT-0101-03.jpg",
+"AT-0101-04.jpg",
 "AT-0102-01.jpg",
 "AT-0102-02.jpg",
 "AT-0102-03.jpg",
@@ -203,6 +206,7 @@
 "AT-0106-03.jpg",
 "AT-0107-01.jpg",
 "AT-0107-02.jpg",
+"AT-0107-03.jpg",
 "AT-0108-01.jpg",
 "AT-0108-02.jpg",
 "AT-0108-03.jpg",
@@ -211,9 +215,18 @@
 "AT-0110-01.jpg",
 "AT-0111-01.jpg",
 "AT-0112-01.jpg",
+"AT-0112-02.jpg",
+"AT-0112-03.jpg",
+"AT-0112-04.jpg",
 "AT-0113-01.jpg",
+"AT-0113-02.jpg",
 "AT-0114-01.jpg",
+"AT-0114-02.jpg",
+"AT-0114-03.jpg",
+"AT-0114-04.jpg",
 "AT-0115-01.jpg",
+"AT-0115-02.jpg",
+"AT-0115-03.jpg",
 "AT-0116-01.jpg",
 "AT-0116-02.jpg",
 "AT-0117-01.jpg",
@@ -226,6 +239,7 @@
 "AT-0120-01.jpg",
 "AT-0121-01.jpg",
 "AT-0121-02.jpg",
+"AT-0121-03.jpg",
 "AT-0122-01.jpg",
 "AT-0122-02.jpg",
 "AT-0122-03.jpg",
@@ -283,7 +297,7 @@
 "AT-0170.jpg",
 "AT-0171.jpg",
 "AT-0172.jpg",
-"AT-0173.jpg",
+"AT-0173-01.jpg",
 "AT-0174-01.jpg",
 "AT-0175.jpg",
 "AT-0176.jpg",
@@ -650,6 +664,7 @@
 "AT-0472-01.jpg",
 "AT-0472-02.jpg",
 "AT-0472-03.jpg",
+"AT-0472-04.jpg",
 "AT-0473-01.jpg",
 "AT-0473-02.jpg",
 "AT-0473-03.jpg",
@@ -663,7 +678,7 @@
 "AT-0475-04.jpg",
 "AT-0476-01.jpg",
 "AT-0477-01.jpg",
-"AT-0478.jpg",
+"AT-0478-01.jpg",
 "AT-0479-01.jpg",
 "AT-0479-02.jpg",
 "AT-0480-01.jpg",
@@ -728,6 +743,7 @@
 "AT-0521-01.jpg",
 "AT-0521-02.jpg",
 "AT-0521-03.jpg",
+"AT-0521-04.jpg",
 "AT-0522-01.jpg",
 "AT-0522-02.jpg",
 "AT-0523-01.jpg",
@@ -830,6 +846,7 @@
 "AT-0579-01.jpg",
 "AT-0580-01.jpg",
 "AT-0580-02.jpg",
+"AT-0580-03.jpg",
 "AT-0581-01.jpg",
 "AT-0582-01.jpg",
 "AT-0583-01.jpg",
@@ -868,16 +885,20 @@
 "AT-0613-01.jpg",
 "AT-0614-02.jpg",
 "AT-0615-01.jpg",
+"AT-0615-02.jpg",
 "AT-0616-01.jpg",
 "AT-0617-01.jpg",
 "AT-0618-01.jpg",
 "AT-0619-01.jpg",
+"AT-0619-02.jpg",
 "AT-0620.jpg",
 "AT-0621-01.jpg",
 "AT-0621-02.jpg",
+"AT-0621-03.jpg",
 "AT-0622-01.jpg",
 "AT-0622-02.jpg",
 "AT-0623-01.jpg",
+"AT-0623-02.jpg",
 "AT-0624-01.jpg",
 "AT-0624-02.jpg",
 "AT-0625-01.jpg",
@@ -900,10 +921,14 @@
 "AT-0635-01.jpg",
 "AT-0636-01.jpg",
 "AT-0637-01.jpg",
+"AT-0637-02.jpg",
+"AT-0637-03.jpg",
 "AT-0638-01.jpg",
+"AT-0638-02.jpg",
 "AT-0639-01.jpg",
 "AT-0640-01.jpg",
 "AT-0640-02.jpg",
+"AT-0640-03.jpg",
 "AT-0641-01.jpg",
 "AT-0642.jpg",
 "AT-0643.jpg",
@@ -920,13 +945,136 @@
 "AT-0653-01.jpg",
 "AT-0654.jpg",
 "AT-0655-01.jpg",
+"AT-0655-02.jpg",
 "AT-0656-01.jpg",
 "AT-0656-02.jpg",
 "AT-0657-01.jpg",
 "AT-0658.jpg",
 "AT-0659.jpg",
 "AT-0660-01.jpg",
-"AT-0661.jpg"
+"AT-0661.jpg",
+"AT-0663.jpg",
+"AT-0664-01.jpg",
+"AT-0665-01.jpg",
+"AT-0665-02.jpg",
+"AT-0665-03.jpg",
+"AT-0666.jpg",
+"AT-0667.jpg",
+"AT-0668.jpg",
+"AT-0669.jpg",
+"AT-0670.jpg",
+"AT-0671.jpg",
+"AT-0672.jpg",
+"AT-0673.jpg",
+"AT-0674.jpg",
+"AT-0675.jpg",
+"AT-0676.jpg",
+"AT-0677-01.jpg",
+"AT-0678-01.jpg",
+"AT-0679-01.jpg",
+"AT-0679-02.jpg",
+"AT-0680-01.jpg",
+"AT-0681-01.jpg",
+"AT-0682-01.jpg",
+"AT-0683-01.jpg",
+"AT-0683-02.jpg",
+"AT-0684.jpg",
+"AT-0685-01.jpg",
+"AT-0687-01.jpg",
+"AT-0687-02.jpg",
+"AT-0687-03.jpg",
+"AT-0688-01.jpg",
+"AT-0688-02.jpg",
+"AT-0689-01.jpg",
+"AT-0689-02.jpg",
+"AT-0690-01.jpg",
+"AT-0691-01.jpg",
+"AT-0691-02.jpg",
+"AT-0692-01.jpg",
+"AT-0693-01.jpg",
+"AT-0694-01.jpg",
+"AT-0695.jpg",
+"AT-0696.jpg",
+"AT-0697.jpg",
+"AT-0698.jpg",
+"AT-0699.jpg",
+"AT-0700.jpg",
+"AT-0701-01.jpg",
+"AT-0702-01.jpg",
+"AT-0703.jpg",
+"AT-0704-01.jpg",
+"AT-0705.jpg",
+"AT-0706-01.jpg",
+"AT-0707-01.jpg",
+"AT-0708-01.jpg",
+"AT-0709-01.jpg",
+"AT-0710-01.jpg",
+"AT-0711-01.jpg",
+"AT-0712-01.jpg",
+"AT-0712-02.jpg",
+"AT-0713.jpg",
+"AT-0714.jpg",
+"AT-0715.jpg",
+"AT-0716-01.jpg",
+"AT-0717-01.jpg",
+"AT-0718-01.jpg",
+"AT-0719-01.jpg",
+"AT-0720.jpg",
+"AT-0721-01.jpg",
+"AT-0722.jpg",
+"AT-0723-01.jpg",
+"AT-0724-01.jpg",
+"AT-0725-01.jpg",
+"AT-0726-01.jpg",
+"AT-0727.jpg",
+"AT-0728-01.jpg",
+"AT-0729-01.jpg",
+"AT-0730-01.jpg",
+"AT-0731-01.jpg",
+"AT-0732-01.jpg",
+"AT-0733-01.jpg",
+"AT-0734-01.jpg",
+"AT-0735-01.jpg",
+"AT-0736-01.jpg",
+"AT-0737-01.jpg",
+"AT-0738-01.jpg",
+"AT-0739.jpg",
+"AT-0740-01.jpg",
+"AT-0741-01.jpg",
+"AT-0742-01.jpg",
+"AT-0743-01.jpg",
+"AT-0744-01.jpg",
+"AT-0745-01.jpg",
+"AT-0746-01.jpg",
+"AT-0747.jpg",
+"AT-0748-01.jpg",
+"AT-0749-01.jpg",
+"AT-0750-01.jpg",
+"AT-0751-01.jpg",
+"AT-0752-01.jpg",
+"AT-0753-01.jpg",
+"AT-0754-01.jpg",
+"AT-0755-01.jpg",
+"AT-0756-01.jpg",
+"AT-0757-01.jpg",
+"AT-0758-01.jpg",
+"AT-0759.jpg",
+"AT-0760.jpg",
+"AT-0761-01.jpg",
+"AT-0762-01.jpg",
+"AT-0763-01.jpg",
+"AT-0764-01.jpg",
+"AT-0765-01.jpg",
+"AT-0766-01.jpg",
+"AT-0767-01.jpg",
+"AT-0768-01.jpg",
+"AT-0769-01.jpg",
+"AT-0770-01.jpg",
+"AT-0771-01.jpg",
+"AT-0771-02.jpg",
+"AT-0772-01.jpg",
+"AT-0773.jpg",
+"AT-0774-01.jpg"
 ],
 "catalogo": {
 "firmas": {
@@ -1265,6 +1413,7 @@
 "samsung|celular|512:1,8:1"
 ],
 "AT-0107": [
+"samsung|celular|12:1,256:1,8:1,ultra:1",
 "samsung|celular|256:1,8:1,ultra:1"
 ],
 "AT-0108": [
@@ -2401,7 +2550,8 @@
 "apple|tablet|128:1,13:1,air:1,m3:1"
 ],
 "AT-0472": [
-"apple|tablet|128:1,13:1,air:1,m4:1"
+"apple|tablet|128:1,13:1,air:1,m4:1",
+"apple|tablet|128:1,13:1,air:1,m4:1,wifi:1"
 ],
 "AT-0473": [
 "apple|tablet|13:1,256:1,air:1,m4:1",
@@ -2423,7 +2573,8 @@
 "apple|tablet|11:1,2tb:1,m4:1,pro:1"
 ],
 "AT-0478": [
-"apple|tablet|11:1,512:1,m4:1,pro:1"
+"apple|tablet|11:1,512:1,m4:1,pro:1",
+"apple|tablet|11:1,512:1,m4:1,pro:1,wifi:1"
 ],
 "AT-0479": [
 "apple|tablet|11:1,256:1,m5:1,pro:1",
@@ -2771,7 +2922,8 @@
 "apple|accesorio apple|"
 ],
 "AT-0588": [
-"apple|accesorio apple|4k:1,64:1"
+"apple|accesorio apple|4k:1,64:1",
+"apple|accesorio apple|4k:1,64:1,wifi:1"
 ],
 "AT-0589": [
 "apple|accesorio apple|128:1,4k:1"
@@ -2996,6 +3148,344 @@
 ],
 "AT-0661": [
 "dell|notebook|16:1,512:1,5440:1,i7:1"
+],
+"AT-0663": [
+"apple|accesorio apple|"
+],
+"AT-0664": [
+"apple|accesorio apple|12:1,9:1,pro:1"
+],
+"AT-0665": [
+"apple|auriculares|2:1,max:1"
+],
+"AT-0666": [
+"canon|camara|18:1,45:1,kit:1,r100:1"
+],
+"AT-0667": [
+"canon|camara|24:1,3:1,4:1,5:1,50:1,6:1,kit:1,r8:1"
+],
+"AT-0668": [
+"nikon|camara|p1100:1"
+],
+"AT-0669": [
+"nikon|camara|body:1,z50:1"
+],
+"AT-0670": [
+"nikon|camara|body:1,z5:1"
+],
+"AT-0671": [
+"nikon|camara|24:1,70:1,kit:1,z5:1"
+],
+"AT-0672": [
+"nikon|camara|body:1,z6:1"
+],
+"AT-0673": [
+"nikon|camara|24:1,70:1,kit:1,z6:1"
+],
+"AT-0674": [
+"nikon|camara|body:1,z6:1"
+],
+"AT-0675": [
+"sony|camara|6400:1,body:1"
+],
+"AT-0676": [
+"sony|camara|body:1,fx5:1"
+],
+"AT-0677": [
+"apple|celular|17:1,256:1"
+],
+"AT-0678": [
+"apple|celular|512:1,air:1"
+],
+"AT-0679": [
+"apple|celular|18:1,2tb:1,pro:1"
+],
+"AT-0680": [
+"apple|celular|1tb:1"
+],
+"AT-0681": [
+"apple|celular|256:1"
+],
+"AT-0682": [
+"apple|celular|2tb:1"
+],
+"AT-0683": [
+"apple|celular|512:1"
+],
+"AT-0684": [
+"motorola|celular|12:1,512:1,60:1,pro:1"
+],
+"AT-0685": [
+"motorola|celular|512:1,70:1,8:1"
+],
+"AT-0686": [
+"xiaomi|celular|12:1,15t:1,512:1"
+],
+"AT-0687": [
+"xiaomi|celular|17:1,256:1,8:1,pro:1"
+],
+"AT-0688": [
+"xiaomi|celular|17:1,512:1,8:1,pro:1"
+],
+"AT-0689": [
+"xiaomi|celular|17:1,256:1,8:1,max:1,pro:1"
+],
+"AT-0690": [
+"xiaomi|celular|17:1,512:1,8:1,max:1,pro:1"
+],
+"AT-0691": [
+"xiaomi|celular|128:1,6:1,c95:1,pro:1"
+],
+"AT-0692": [
+"xiaomi|celular|256:1,8:1,c95:1,pro:1"
+],
+"AT-0693": [
+"xiaomi|celular|12:1,256:1,x8:1"
+],
+"AT-0694": [
+"xiaomi|celular|12:1,15:1,256:1,plus:1,pro:1"
+],
+"AT-0695": [
+"apple|desktop|1tb:1,24:1,m6:1,mini:1"
+],
+"AT-0696": [
+"apple|desktop|24:1,512:1,m6:1,mini:1"
+],
+"AT-0697": [
+"nikon|lente|100:1,4:1,400mm:1,5:2,6:1"
+],
+"AT-0698": [
+"sigma|lente|18:1,2:1,50mm:1,8:1"
+],
+"AT-0699": [
+"sigma|lente|18:1,2:1,50mm:1,8:1"
+],
+"AT-0700": [
+"tamron|lente|150:1,5:1,500mm:1,6:1,7:1"
+],
+"AT-0701": [
+"acer|notebook|13900h:1,16:1,512:1,51m:1,987e:1,a15:1,i9:1"
+],
+"AT-0702": [
+"acer|notebook|16:2,512:1,52mt:1,7:1,78lq:1,a16:1,ultra:1"
+],
+"AT-0703": [
+"acer|notebook|14:1,16:1,1tb:1"
+],
+"AT-0704": [
+"acer|notebook|1tb:1,32:1,52mt:1,9:1,94h5:1,a14:1,ultra:1"
+],
+"AT-0705": [
+"acer|notebook|15:1,16:1,512:1"
+],
+"AT-0706": [
+"acer|notebook|13420h:1,512:1,52:1,586z:1,8:1,anv15:1,i5:1"
+],
+"AT-0707": [
+"acer|notebook|13620h:1,16:1,512:1,52:1,74sd:1,anv15:1,i7:1,v15:1"
+],
+"AT-0708": [
+"acer|notebook|1tb:1,32:1,41:1,7:1,anv16s:1,r2aj:1,v16s:1"
+],
+"AT-0709": [
+"apple|notebook|14:1,16:1,1tb:1,m6:1,pro:1"
+],
+"AT-0710": [
+"apple|notebook|14:1,1tb:1,32:1,m6:1,pro:1"
+],
+"AT-0711": [
+"apple|notebook|13:1,16:1,512:1,6:1,air:1,m5:1"
+],
+"AT-0712": [
+"apple|notebook|14:1,24:1,2tb:1,m5:1,pro:1"
+],
+"AT-0713": [
+"apple|notebook|14:1,2tb:1,48:1,m5:1,max:1,pro:1"
+],
+"AT-0714": [
+"asus|notebook|512:1,7:1,8:1,f1504vap:1"
+],
+"AT-0715": [
+"asus|notebook|14900hx:1,1tb:1,32:1,as96:1,g16:1,g615jpr:1,i9:1"
+],
+"AT-0716": [
+"asus|notebook|16:1,1tb:1,9:1,g16:1"
+],
+"AT-0717": [
+"asus|notebook|16:1,1tb:1,9:1,a16:1,fa608pm:1,mb94:1"
+],
+"AT-0718": [
+"asus|notebook|1tb:1,32:1,9:1,a16:1,fa608pm:1,mb94:1"
+],
+"AT-0719": [
+"asus|notebook|1tb:1,32:1,7:1,is79:1,v16:1,v3607vp:1"
+],
+"AT-0720": [
+"asus|notebook|15:1,512:1,7:1,8:1,bq012:1,m1502xa:1"
+],
+"AT-0721": [
+"asus|notebook|15:1,256:1,5:1,8:1,f1504ma:1,ultra:1,wb51:1"
+],
+"AT-0722": [
+"asus|notebook|13900h:1,16:1,1tb:1,f1502va:1,i9:1"
+],
+"AT-0723": [
+"asus|notebook|12:1,512:1,7:1,m1603qa:1,r712512:1"
+],
+"AT-0724": [
+"asus|notebook|256:1,5:1,8:1,f1504ma:1,ss51:1"
+],
+"AT-0725": [
+"asus|notebook|14:1,16:1,512:1,9:1"
+],
+"AT-0726": [
+"dell|notebook|14:1,16:1,512:1,d14260:1"
+],
+"AT-0727": [
+"dell|notebook|1334u:1,15:1,512:1,8:1,dc15250:1,i5:1"
+],
+"AT-0728": [
+"dell|notebook|16:1,512:1"
+],
+"AT-0729": [
+"dell|notebook|16:2,1tb:1"
+],
+"AT-0730": [
+"dell|notebook|16:1,1tb:1,32:1"
+],
+"AT-0731": [
+"dell|notebook|14:1,16:1,512:1,pro:1"
+],
+"AT-0732": [
+"dell|notebook|13:1,512:1,8:1"
+],
+"AT-0733": [
+"gigabyte|notebook|13620h:1,1tb:1,32:1,a16:1,cvhi3us864sh:1,i7:1"
+],
+"AT-0734": [
+"gigabyte|notebook|1tb:1,32:1,7:1,a16:1,dxhg4uscc4sh:1,pro:1"
+],
+"AT-0735": [
+"hp|notebook|14:1,16:1,512:1"
+],
+"AT-0736": [
+"hp|notebook|15:1,16:1,512:1"
+],
+"AT-0737": [
+"hp|notebook|15t:1,256:1,8:1"
+],
+"AT-0738": [
+"hp|notebook|1:1,16:1,2:1,512:1,8:1"
+],
+"AT-0739": [
+"hp|notebook|1tb:1,32:1,g1i:1"
+],
+"AT-0740": [
+"hp|notebook|15:1,16:1,1tb:1"
+],
+"AT-0741": [
+"hp|notebook|16:1,1tb:1,32:1,9:1,an0075cl:1,ultra:1"
+],
+"AT-0742": [
+"hp|notebook|16:2,256:1,3:1"
+],
+"AT-0743": [
+"hp|notebook|17:1,3:1,512:1,8:1"
+],
+"AT-0744": [
+"hp|notebook|16:2,1tb:1"
+],
+"AT-0745": [
+"hp|notebook|15:1,16:1,512:1"
+],
+"AT-0746": [
+"hp|notebook|15:1,512:1,8:1"
+],
+"AT-0747": [
+"lenovo|notebook|16:1,350:1,512:1,7:1"
+],
+"AT-0748": [
+"lenovo|notebook|128:1,13:1,3:1,4:1,5:1"
+],
+"AT-0749": [
+"lenovo|notebook|16:1,3:1,512:1"
+],
+"AT-0750": [
+"lenovo|notebook|128:1,15:1,3:1,6:1,8:1"
+],
+"AT-0751": [
+"lenovo|notebook|15:1,256:1,3:1,6:1,8:1"
+],
+"AT-0752": [
+"lenovo|notebook|15:1,3:1,512:1,6:1,8:1"
+],
+"AT-0753": [
+"lenovo|notebook|16:1,1tb:1,5:1"
+],
+"AT-0754": [
+"lenovo|notebook|16:1,5:1,512:1"
+],
+"AT-0755": [
+"lenovo|notebook|1tb:1,32:1,5:1"
+],
+"AT-0756": [
+"lenovo|notebook|15:1,16:1,512:1"
+],
+"AT-0757": [
+"lenovo|notebook|15:1,16:1,512:1"
+],
+"AT-0758": [
+"lenovo|notebook|15:1,1tb:1,32:1"
+],
+"AT-0759": [
+"lenovo|notebook|16:1,512:1,g4:1,v14:1"
+],
+"AT-0760": [
+"lenovo|notebook|16:1,1tb:1,g5:1,v15:1"
+],
+"AT-0761": [
+"lenovo|notebook|16:1,512:1,7:1"
+],
+"AT-0762": [
+"lenovo|notebook|16:1,1tb:1,7:1"
+],
+"AT-0763": [
+"msi|notebook|14900hx:1,16:2,512:1,i9:1"
+],
+"AT-0764": [
+"msi|notebook|15:1,16:1,1tb:1,7:1"
+],
+"AT-0765": [
+"msi|notebook|006us:1,15:1,16:1,1tb:1,9:1,b2hwfkg:1"
+],
+"AT-0766": [
+"msi|notebook|074us:1,16:1,17:1,1tb:1,7:1,b2rwfkg:1"
+],
+"AT-0767": [
+"msi|notebook|13700h:1,15:1,16:1,1tb:1,2800us:1,b13vfk:1,i7:1"
+],
+"AT-0768": [
+"msi|notebook|13620h:1,15:1,16:1,1tb:1,3047:1,b13ve:1,i7:1"
+],
+"AT-0769": [
+"msi|notebook|15:1,16:1,214us:1,512:1,7:1,b7ve:1"
+],
+"AT-0770": [
+"msi|notebook|061us:1,16:2,512:1,7:1,a2xwhg:1,ultra:1"
+],
+"AT-0771": [
+"apple|smartwatch|4:1,49mm:1,ultra:1"
+],
+"AT-0772": [
+"apple|tablet|13:1,512:1,air:1,m4:1",
+"apple|tablet|13:1,512:1,air:1,m4:1,wifi:1"
+],
+"AT-0773": [
+"apple|tablet|13:1,2tb:1,m5:1,pro:1",
+"apple|tablet|13:1,2tb:1,m5:1,pro:1,wifi:1"
+],
+"AT-0774": [
+"samsung|tablet|128:1,8:1,fe:1,plus:1,s10:1"
 ]
 },
 "ids": {
@@ -3005,7 +3495,10 @@
 "ACA-APL-CABLE-000-000-USBCLIGHT": "AT-0571",
 "ACA-APL-CABLE-000-000-USBCUSBC": "AT-0587",
 "ACA-APL-CARGADOR40WUSBC-000-000-000": "AT-0569",
+"ACA-APL-MAGICKEYBOARDCONTOUCHID-000-000-000": "AT-0663",
 "ACA-APL-MAGICTRACKPAD2-000-WHT-000": "AT-0012",
+"ACA-APL-MKIPADAIR11M3M4-000-WHT-EN": "AT-0005",
+"ACA-APL-MKIPADPRO129M1M2-000-SGR-EN": "AT-0664",
 "ACA-APL-MKTOUCHIDNUM-000-BLK-EN": "AT-0003",
 "ACA-APL-PA20W-000-000-000": "AT-0568",
 "ACC-APP-001": "AT-0002",
@@ -3107,6 +3600,9 @@
 "AUR-APL-AIRPODSMAX2-000-ORG-USBC": "AT-0056",
 "AUR-APL-AIRPODSMAX2-000-PUR-USBC": "AT-0056",
 "AUR-APL-AIRPODSMAX2-000-STL-USBC": "AT-0056",
+"AUR-APL-AIRPODSMAXH2-000-BLU-000": "AT-0665",
+"AUR-APL-AIRPODSMAXH2-000-MID-000": "AT-0665",
+"AUR-APL-AIRPODSMAXH2-000-STL-000": "AT-0665",
 "AUR-APL-AIRPODSPRO2-000-000-000": "AT-0592",
 "CAC-INS-X5ESSENTIALBUNDLE-000-000-000": "AT-0593",
 "CAM-CAN-003": "AT-0156",
@@ -3133,6 +3629,7 @@
 "CAM-CAN-038": "AT-0154",
 "CAM-CAN-EOS2000D-000-000-K1855II": "AT-0594",
 "CAM-CAN-EOSR10-000-000-K1845": "AT-0595",
+"CAM-CAN-EOSR100-000-000-K1845": "AT-0666",
 "CAM-CAN-EOSR50-000-BLK-K1845": "AT-0558",
 "CAM-CAN-EOSR50-000-WHT-K1845": "AT-0558",
 "CAM-CAN-EOSR50V-000-000-K1430": "AT-0559",
@@ -3142,6 +3639,7 @@
 "CAM-CAN-EOSR7-000-000-BODY": "AT-0597",
 "CAM-CAN-EOSR8-000-000-BODY": "AT-0659",
 "CAM-CAN-EOSR8-000-000-K2450": "AT-0598",
+"CAM-CAN-EOSR8M2-000-000-K2450": "AT-0667",
 "CAM-DJI-002": "AT-0194",
 "CAM-DJI-003": "AT-0195",
 "CAM-DJI-005": "AT-0193",
@@ -3172,6 +3670,13 @@
 "CAM-NIK-016": "AT-0166",
 "CAM-NIK-017": "AT-0169",
 "CAM-NIK-020": "AT-0164",
+"CAM-NIK-COOLPIXP1100-000-000-000": "AT-0668",
+"CAM-NIK-Z50II-000-000-BODY": "AT-0669",
+"CAM-NIK-Z5II-000-000-BODY": "AT-0670",
+"CAM-NIK-Z5II-000-000-K2470": "AT-0671",
+"CAM-NIK-Z6II-000-000-BODY": "AT-0672",
+"CAM-NIK-Z6II-000-000-K2470": "AT-0673",
+"CAM-NIK-Z6III-000-000-BODY": "AT-0674",
 "CAM-NIK-Z9-000-000-BODY": "AT-0565",
 "CAM-NIK-ZF-000-BLK-BODY": "AT-0566",
 "CAM-NIK-ZF-000-SLV-BODY": "AT-0566",
@@ -3197,8 +3702,11 @@
 "CAM-SON-024": "AT-0187",
 "CAM-SON-027": "AT-0175",
 "CAM-SON-032": "AT-0172",
+"CAM-SON-A6400-000-000-BODY": "AT-0675",
 "CAM-SON-A7CII-000-000-K2860": "AT-0599",
+"CAM-SON-A7CII-000-SLV-BODY": "AT-0173",
 "CAM-SON-A7IV-000-000-BODY": "AT-0567",
+"CAM-SON-FX5CINEMA-000-000-BODY": "AT-0676",
 "CAM-SON-ZVE10II-000-BLK-BODY": "AT-0192",
 "CAM-SON-ZVE10II-000-BLK-K1650": "AT-0600",
 "CEL-APL-15-128-BLK-SIM": "AT-0065",
@@ -3212,6 +3720,7 @@
 "CEL-APL-16E-256-WHT-000": "AT-0548",
 "CEL-APL-16PM-256-BLK-000": "AT-0068",
 "CEL-APL-17-256-LVN-ESIM": "AT-0070",
+"CEL-APL-17-256-SAG-SIM": "AT-0677",
 "CEL-APL-17E-512-PNK-ESIM": "AT-0530",
 "CEL-APL-17P-1TB-BLU-ESIM": "AT-0071",
 "CEL-APL-17P-1TB-BLU-SIM": "AT-0537",
@@ -3228,7 +3737,9 @@
 "CEL-APL-17P-512-SLV-SIM": "AT-0536",
 "CEL-APL-AIR-1TB-SKY-ESIM": "AT-0077",
 "CEL-APL-AIR-256-BLK-ESIM": "AT-0521",
+"CEL-APL-AIR-256-GLD-ESIM": "AT-0521",
 "CEL-APL-AIR-256-WHT-ESIM": "AT-0521",
+"CEL-APL-AIR-512-BLK-ESIM": "AT-0678",
 "CEL-APL-IPHONE16PLUS-128-BLK-000": "AT-0549",
 "CEL-APL-IPHONE18PRO-1TB-BLK-ESIM": "AT-0547",
 "CEL-APL-IPHONE18PRO-1TB-BRG-ESIM": "AT-0547",
@@ -3238,6 +3749,8 @@
 "CEL-APL-IPHONE18PRO-256-BRG-ESIM": "AT-0541",
 "CEL-APL-IPHONE18PRO-256-GLC-ESIM": "AT-0541",
 "CEL-APL-IPHONE18PRO-256-SLV-ESIM": "AT-0541",
+"CEL-APL-IPHONE18PRO-2TB-GLC-ESIM": "AT-0679",
+"CEL-APL-IPHONE18PRO-2TB-SLV-ESIM": "AT-0679",
 "CEL-APL-IPHONE18PRO-512-BLK-ESIM": "AT-0542",
 "CEL-APL-IPHONE18PRO-512-BRG-ESIM": "AT-0542",
 "CEL-APL-IPHONE18PRO-512-GLC-ESIM": "AT-0542",
@@ -3253,6 +3766,11 @@
 "CEL-APL-IPHONE18PROMAX-512-BLK-ESIM": "AT-0544",
 "CEL-APL-IPHONE18PROMAX-512-GLC-ESIM": "AT-0544",
 "CEL-APL-IPHONE18PROMAX-512-SLV-ESIM": "AT-0544",
+"CEL-APL-IPHONEDUO-1TB-NGH-000": "AT-0680",
+"CEL-APL-IPHONEDUO-256-NGH-000": "AT-0681",
+"CEL-APL-IPHONEDUO-2TB-WHT-000": "AT-0682",
+"CEL-APL-IPHONEDUO-512-NGH-000": "AT-0683",
+"CEL-APL-IPHONEDUO-512-WHT-000": "AT-0683",
 "CEL-APP-003": "AT-0064",
 "CEL-APP-004": "AT-0065",
 "CEL-APP-005": "AT-0067",
@@ -3288,11 +3806,13 @@
 "CEL-MOT-071": "AT-0081",
 "CEL-MOT-075": "AT-0078",
 "CEL-MOT-077": "AT-0513",
+"CEL-MOT-EDGE60PRO-12G512-UVX-5G": "AT-0684",
 "CEL-MOT-EDGE60PRO-8G256-SHD-5G": "AT-0604",
 "CEL-MOT-EDGE70FUSION-12G256-BLU-5G": "AT-0605",
 "CEL-MOT-EDGE70FUSION-8G256-BLU-5G": "AT-0606",
 "CEL-MOT-EDGE70FUSION-8G256-GRN-5G": "AT-0606",
 "CEL-MOT-EDGE70FUSION-8G256-SKY-5G": "AT-0606",
+"CEL-MOT-EDGE70FUSION-8G512-SLH-5G": "AT-0685",
 "CEL-MOT-G06-4G256-GRN-000": "AT-0607",
 "CEL-MOT-G06POWER-4G64-BLU-000": "AT-0079",
 "CEL-MOT-G17POWER-8G256-BBY-000": "AT-0656",
@@ -3356,6 +3876,7 @@
 "CEL-SAM-A57-8G256-LLC-000": "AT-0089",
 "CEL-SAM-S20PLUS-12G128-000-000": "AT-0614",
 "CEL-SAM-S20PLUS-12G128-GRY-000": "AT-0614",
+"CEL-SAM-S25-12G256-ICY-000": "AT-0615",
 "CEL-SAM-S25-12G256-MNT-000": "AT-0615",
 "CEL-SAM-S25FE-256-WHT-000": "AT-0090",
 "CEL-SAM-S25ULT-12G1TB-BLK-000": "AT-0094",
@@ -3363,6 +3884,7 @@
 "CEL-SAM-S26-12G256-VIO-000": "AT-0096",
 "CEL-SAM-S26-12G256-WHT-000": "AT-0096",
 "CEL-SAM-S26FE-8G128-PIS-000": "AT-0097",
+"CEL-SAM-S26FE-8G512-BLK-000": "AT-0099",
 "CEL-SAM-S26PLUS-512-WHT-000": "AT-0101",
 "CEL-SAM-S26ULT-12G512-BLU-000": "AT-0581",
 "CEL-SAM-S26ULT-256-BLK-000": "AT-0103",
@@ -3371,11 +3893,13 @@
 "CEL-SAM-S26ULT-512-WHT-000": "AT-0512",
 "CEL-SAM-ZFLIP8-12G256-CRM-000": "AT-0580",
 "CEL-SAM-ZFLIP8-12G256-GPH-000": "AT-0580",
+"CEL-SAM-ZFLIP8-12G256-PNK-000": "AT-0580",
 "CEL-SAM-ZFOLD8-12G256-CRM-000": "AT-0105",
 "CEL-SAM-ZFOLD8-12G512-LAV-000": "AT-0106",
 "CEL-SAM-ZFOLD8-512-CRM-000": "AT-0106",
 "CEL-SAM-ZFOLD8-512-GPH-000": "AT-0106",
 "CEL-SAM-ZFOLD8ULT-12G256-GPH-000": "AT-0107",
+"CEL-SAM-ZFOLD8ULT-12G256-VIO-000": "AT-0107",
 "CEL-SAM-ZFOLD8ULT-1TB-GPH-000": "AT-0579",
 "CEL-SAM-ZFOLD8ULT-512-CRM-000": "AT-0108",
 "CEL-SAM-ZFOLD8ULT-512-GPH-000": "AT-0108",
@@ -3395,25 +3919,40 @@
 "CEL-XIA-105": "AT-0110",
 "CEL-XIA-106": "AT-0111",
 "CEL-XIA-107": "AT-0121",
+"CEL-XIA-15T-12G512-GRY-000": "AT-0686",
 "CEL-XIA-17-12G512-BLK-000": "AT-0616",
 "CEL-XIA-17-4G128-BLK-000": "AT-0617",
 "CEL-XIA-17T-12G256-BLK-000": "AT-0618",
+"CEL-XIA-17T-12G512-BLK-000": "AT-0619",
 "CEL-XIA-17T-12G512-VIO-000": "AT-0619",
 "CEL-XIA-17TPRO-12G1TB-000-000": "AT-0620",
 "CEL-XIA-17TPRO-12G512-BLK-000": "AT-0621",
+"CEL-XIA-17TPRO-12G512-BLU-000": "AT-0621",
 "CEL-XIA-17TPRO-12G512-VIO-000": "AT-0621",
 "CEL-XIA-17ULTRA-16G512-BLK-000": "AT-0622",
 "CEL-XIA-17ULTRA-16G512-WHT-000": "AT-0622",
 "CEL-XIA-MI15TPRO-12G512-000-000": "AT-0623",
+"CEL-XIA-MI15TPRO-12G512-GLD-000": "AT-0623",
 "CEL-XIA-NOTE17-4G128-BLK-000": "AT-0624",
 "CEL-XIA-NOTE17-4G128-SKY-000": "AT-0624",
 "CEL-XIA-NOTE17-6G256-BLK-000": "AT-0625",
 "CEL-XIA-NOTE17-8G256-BLK-000": "AT-0626",
 "CEL-XIA-NOTE17-8G256-PUR-000": "AT-0626",
 "CEL-XIA-NOTE17-8G256-SKY-000": "AT-0626",
+"CEL-XIA-NOTE17PRO-8G256-BLU-000": "AT-0687",
+"CEL-XIA-NOTE17PRO-8G256-ORG-000": "AT-0687",
+"CEL-XIA-NOTE17PRO-8G256-PUR-000": "AT-0687",
+"CEL-XIA-NOTE17PRO-8G512-BLU-000": "AT-0688",
+"CEL-XIA-NOTE17PRO-8G512-ORG-000": "AT-0688",
+"CEL-XIA-NOTE17PROMAX-8G256-BLK-000": "AT-0689",
+"CEL-XIA-NOTE17PROMAX-8G256-GRN-000": "AT-0689",
+"CEL-XIA-NOTE17PROMAX-8G512-BLK-000": "AT-0690",
 "CEL-XIA-POCOC85-8G256-BLK-000": "AT-0627",
 "CEL-XIA-POCOC85-8G256-GRN-000": "AT-0627",
 "CEL-XIA-POCOC85-8G256-PUR-000": "AT-0627",
+"CEL-XIA-POCOC95PRO-6G128-BLK-000": "AT-0691",
+"CEL-XIA-POCOC95PRO-6G128-GRN-000": "AT-0691",
+"CEL-XIA-POCOC95PRO-8G256-BLK-000": "AT-0692",
 "CEL-XIA-POCOF8PRO-12G256-BLK-000": "AT-0628",
 "CEL-XIA-POCOF8PRO-12G512-BLU-000": "AT-0629",
 "CEL-XIA-POCOF8ULTRA-12G256-BLK-000": "AT-0630",
@@ -3426,13 +3965,29 @@
 "CEL-XIA-POCOM8PRO-12G512-SLV-000": "AT-0634",
 "CEL-XIA-POCOX7PRO-12G512-GRN-000": "AT-0635",
 "CEL-XIA-POCOX7PRO-8G256-GRN-000": "AT-0636",
+"CEL-XIA-POCOX8-12G256-WHT-000": "AT-0693",
+"CEL-XIA-POCOX8PRO-12G512-BLK-000": "AT-0637",
 "CEL-XIA-POCOX8PRO-12G512-GRN-000": "AT-0637",
+"CEL-XIA-POCOX8PRO-12G512-WHT-000": "AT-0637",
+"CEL-XIA-POCOX8PRO-8G256-BLK-000": "AT-0112",
+"CEL-XIA-POCOX8PRO-8G256-WHT-000": "AT-0112",
+"CEL-XIA-POCOX8PRO-8G256-YEL-000": "AT-0112",
+"CEL-XIA-POCOX8PRO-8G512-BLK-000": "AT-0113",
+"CEL-XIA-POCOX8PROMAX-12G256-BLK-000": "AT-0114",
 "CEL-XIA-POCOX8PROMAX-12G256-BLU-000": "AT-0114",
+"CEL-XIA-POCOX8PROMAX-12G256-ORG-000": "AT-0114",
+"CEL-XIA-POCOX8PROMAX-12G512-BLK-000": "AT-0115",
+"CEL-XIA-POCOX8PROMAX-12G512-ORG-000": "AT-0115",
 "CEL-XIA-REDMI15C-8G256-BLU-000": "AT-0638",
+"CEL-XIA-REDMI15C-8G256-GRN-000": "AT-0638",
 "CEL-XIA-REDMINOTE15-8G256-BLU-000": "AT-0118",
 "CEL-XIA-REDMINOTE15PRO-8G256-BLU-5G": "AT-0639",
+"CEL-XIA-REDMINOTE15PRO-8G256-TIT-4G": "AT-0120",
 "CEL-XIA-REDMINOTE15PRO-8G512-BLK-5G": "AT-0640",
 "CEL-XIA-REDMINOTE15PRO-8G512-BLU-5G": "AT-0640",
+"CEL-XIA-REDMINOTE15PRO-8G512-PUR-5G": "AT-0640",
+"CEL-XIA-REDMINOTE15PROPLUS-12G256-BLU-000": "AT-0694",
+"CEL-XIA-REDMINOTE15PROPLUS-12G512-BRW-000": "AT-0121",
 "CON-MET-001": "AT-0126",
 "CON-MET-002": "AT-0123",
 "CON-MET-006": "AT-0124",
@@ -3462,6 +4017,8 @@
 "DSK-APL-MACMINIM5PRO-24G512-000-000": "AT-0642",
 "DSK-APL-MACMINIM6-16G256-000-000": "AT-0584",
 "DSK-APL-MACMINIM6-16G512-000-000": "AT-0585",
+"DSK-APL-MACMINIM6-24G1TB-SBK-000": "AT-0695",
+"DSK-APL-MACMINIM6-24G512-000-000": "AT-0696",
 "DYS-DYS-AIRWRAPCOANDA2XHS09-000-PNK-000": "AT-0550",
 "DYS-DYS-AIRWRAPIDSTRAIGHTWAVYHS08-000-PRS-000": "AT-0551",
 "DYS-DYS-AIRWRAPIDSTRAIGHTWAVYHS09-000-APR-000": "AT-0552",
@@ -3562,8 +4119,11 @@
 "LEN-CAN-058": "AT-0236",
 "LEN-CAN-50F18STM-000-000-CANEF": "AT-0643",
 "LEN-CAN-RF100500MMF4571LISUSM-000-WHT-000": "AT-0660",
+"LEN-CAN-RF100500MMF4571LISUSM-000-WHT-CANRF": "AT-0660",
 "LEN-CAN-RF14MMF14LVCM-000-000-000": "AT-0572",
+"LEN-CAN-RF14MMF14LVCM-000-000-CANRF": "AT-0572",
 "LEN-CAN-RF24105MMF28ISUSMZ-000-000-000": "AT-0644",
+"LEN-CAN-RF24105MMF28ISUSMZ-000-000-CANRF": "AT-0644",
 "LEN-NIK-001": "AT-0268",
 "LEN-NIK-002": "AT-0269",
 "LEN-NIK-003": "AT-0285",
@@ -3598,6 +4158,7 @@
 "LEN-NIK-038": "AT-0275",
 "LEN-NIK-039": "AT-0284",
 "LEN-NIK-040": "AT-0288",
+"LEN-NIK-Z100400MMF4556VR-000-000-NIKZ": "AT-0697",
 "LEN-NIK-Z20MMF18S-000-000-NIKZ": "AT-0573",
 "LEN-SIG-001": "AT-0328",
 "LEN-SIG-002": "AT-0337",
@@ -3645,6 +4206,8 @@
 "LEN-SIG-054": "AT-0317",
 "LEN-SIG-057": "AT-0308",
 "LEN-SIG-150600MMF563DGOSHSMCONTEMPORARYNIKON-000-000-000": "AT-0645",
+"LEN-SIG-1850F28DNCONT-000-000-CANRF": "AT-0698",
+"LEN-SIG-1850F28DNCONT-000-000-SONYE": "AT-0699",
 "LEN-SIG-2470MMF28IIDGDNARTSONY-000-000-SONYE": "AT-0646",
 "LEN-SON-002": "AT-0374",
 "LEN-SON-004": "AT-0364",
@@ -3715,6 +4278,7 @@
 "LEN-TAM-032": "AT-0389",
 "LEN-TAM-1220MMF28NIKONZA084-000-000-000": "AT-0574",
 "LEN-TAM-1220MMF28NIKONZA084-000-000-NIKZ": "AT-0574",
+"LEN-TAM-150500F567-000-000-NIKZ": "AT-0700",
 "LEN-TAM-25200MMF28IIIG2VXDSONY-000-000-SONYE": "AT-0575",
 "MON-APP-004": "AT-0419",
 "MON-APP-006": "AT-0419",
@@ -3768,8 +4332,19 @@
 "NB-APP-108": "AT-0434",
 "NB-APP-109": "AT-0434",
 "NB-APP-110": "AT-0532",
+"NBK-ACR-A1551MI9-16G512-GRY-000": "AT-0701",
+"NBK-ACR-ASPIRE16AIA1652MT78LQU7-16G512-IRN-000": "AT-0702",
+"NBK-ACR-ASPIREAI14-16G1TB-GRY-000": "AT-0703",
+"NBK-ACR-ASPIREAIA1452MT94H5U9-32G1TB-GRY-000": "AT-0704",
+"NBK-ACR-ASPIREGO15-16G512-SLV-000": "AT-0705",
+"NBK-ACR-NITRO52I5-8G512-BLK-000": "AT-0706",
+"NBK-ACR-NITROV155274SDI7-16G512-BLK-000": "AT-0707",
+"NBK-ACR-NITROV16SAI41R2AJR7-32G1TB-BLK-000": "AT-0708",
+"NBK-APL-MACBOOKPROM614-16G1TB-SBK-000": "AT-0709",
+"NBK-APL-MACBOOKPROM614-32G1TB-SBK-000": "AT-0710",
 "NBK-APL-MBA13M5-16G1TB-MID-EN": "AT-0428",
 "NBK-APL-MBA13M5-16G512-SKY-EN": "AT-0522",
+"NBK-APL-MBA13M5-16G512-STL-EN": "AT-0711",
 "NBK-APL-MBA13M5-24G1TB-STL-EN": "AT-0429",
 "NBK-APL-MBP14M4P-24G512-SBK-EN": "AT-0436",
 "NBK-APL-MBP14M5-16G1TB-SBK-EN": "AT-0539",
@@ -3778,14 +4353,75 @@
 "NBK-APL-MBP14M5-16G1TB-SLV-ES": "AT-0437",
 "NBK-APL-MBP14M5-24G1TB-SBK-ES": "AT-0538",
 "NBK-APL-MBP14M5-24G1TB-SLV-ES": "AT-0538",
+"NBK-APL-MBP14M5-24G2TB-SBK-EN": "AT-0712",
+"NBK-APL-MBP14M5-24G2TB-SLV-EN": "AT-0712",
+"NBK-APL-MBP14M5MAX-48G2TB-000-EN": "AT-0713",
 "NBK-APL-MBP14M5P-48G1TB-SLV-EN": "AT-0523",
 "NBK-APL-MBP16M5P-24G1TB-SLV-EN": "AT-0446",
 "NBK-APL-NEO13-8G256-BLS-ES": "AT-0433",
 "NBK-APL-NEO13-8G256-IND-ES": "AT-0433",
 "NBK-APL-NEO13-8G256-SLV-EN": "AT-0432",
+"NBK-ASS-7-8G512-000-000": "AT-0714",
+"NBK-ASS-ROGSTRIXG16AS96I9-32G1TB-000-000": "AT-0715",
+"NBK-ASS-ROGSTRIXG16R9-16G1TB-GRY-000": "AT-0716",
+"NBK-ASS-TUFA16MB94R9-16G1TB-GRY-000": "AT-0717",
+"NBK-ASS-TUFA16MB94R9-32G1TB-GRY-000": "AT-0718",
+"NBK-ASS-V16IS797-32G1TB-BLK-000": "AT-0719",
+"NBK-ASS-VIVOBOOK15R7-8G512-000-000": "AT-0720",
+"NBK-ASS-VIVOBOOK15WB51ULTRA5-8G256-SLV-000": "AT-0721",
+"NBK-ASS-VIVOBOOKI9-16G1TB-000-000": "AT-0722",
+"NBK-ASS-VIVOBOOKR7-12G512-BLU-000": "AT-0723",
+"NBK-ASS-VIVOBOOKSS515-8G256-BLU-000": "AT-0724",
+"NBK-ASS-ZENBOOK14TOUCHR9-16G512-GRY-000": "AT-0725",
+"NBK-DEL-14-16G512-CRB-000": "AT-0726",
+"NBK-DEL-15I5-8G512-000-000": "AT-0727",
+"NBK-DEL-ALIENWARE-16G512-BLK-000": "AT-0728",
+"NBK-DEL-ALIENWAREAURORA16-16G1TB-BLU-000": "AT-0729",
+"NBK-DEL-ALIENWAREAURORA16-32G1TB-BLU-000": "AT-0730",
 "NBK-DEL-DC15250-16G512-CRB-EN": "AT-0647",
+"NBK-DEL-DC15250-8G512-BLK-EN": "AT-0655",
 "NBK-DEL-DC15250-8G512-CRB-EN": "AT-0655",
 "NBK-DEL-LAT5440-16G512-000-EN": "AT-0661",
+"NBK-DEL-PRO14-16G512-BLK-000": "AT-0731",
+"NBK-DEL-XPS13-8G512-SKY-000": "AT-0732",
+"NBK-GGB-A16I7-32G1TB-BLK-000": "AT-0733",
+"NBK-GGB-GAMINGA16PRO7-32G1TB-BLK-000": "AT-0734",
+"NBK-HPX-14-16G512-BLK-000": "AT-0735",
+"NBK-HPX-15-16G512-SLV-000": "AT-0736",
+"NBK-HPX-15T-8G256-SLV-000": "AT-0737",
+"NBK-HPX-162IN1-8G512-GRY-000": "AT-0738",
+"NBK-HPX-ELITEBOOKXG1I-32G1TB-000-000": "AT-0739",
+"NBK-HPX-OMEN15-16G1TB-BLK-000": "AT-0740",
+"NBK-HPX-OMEN16U9-32G1TB-BLK-000": "AT-0741",
+"NBK-HPX-OMNIBOOK316-16G256-SLV-000": "AT-0742",
+"NBK-HPX-OMNIBOOK317-8G512-SLV-000": "AT-0743",
+"NBK-HPX-OMNIBOOKXFLIP16-16G1TB-GRY-000": "AT-0744",
+"NBK-HPX-VICTUS15-16G512-SLV-000": "AT-0745",
+"NBK-HPX-VICTUS15-8G512-GRY-000": "AT-0746",
+"NBK-LNV-7350-16G512-000-000": "AT-0747",
+"NBK-LNV-IDEAPADDUET513-4G128-BLU-000": "AT-0748",
+"NBK-LNV-IDEAPADSLIM3-16G512-GRY-000": "AT-0749",
+"NBK-LNV-IDEAPADSLIM315-8G128-GRY-000": "AT-0750",
+"NBK-LNV-IDEAPADSLIM315-8G256-BLU-000": "AT-0751",
+"NBK-LNV-IDEAPADSLIM315-8G512-BLU-000": "AT-0752",
+"NBK-LNV-LEGION5-16G1TB-BLK-000": "AT-0753",
+"NBK-LNV-LEGION5-16G512-BLK-000": "AT-0754",
+"NBK-LNV-LEGION5-32G1TB-BLK-000": "AT-0755",
+"NBK-LNV-LOQ15-16G512-GRY-000": "AT-0756",
+"NBK-LNV-LOQESSENTIAL15-16G512-BLK-000": "AT-0757",
+"NBK-LNV-LOQESSENTIAL15-32G1TB-BLK-000": "AT-0758",
+"NBK-LNV-V14G4-16G512-000-000": "AT-0759",
+"NBK-LNV-V15G5-16G1TB-000-000": "AT-0760",
+"NBK-LNV-YOGA7-16G512-SSH-000": "AT-0761",
+"NBK-LNV-YOGA7A-16G1TB-SSH-000": "AT-0762",
+"NBK-MSI-CROSSHAIR16I9-16G512-BLK-000": "AT-0763",
+"NBK-MSI-CYBORG157-16G1TB-GRY-000": "AT-0764",
+"NBK-MSI-CYBORG15R9-16G1TB-BLK-000": "AT-0765",
+"NBK-MSI-CYBORG177-16G1TB-BLK-000": "AT-0766",
+"NBK-MSI-PULSE15I7-16G1TB-BLK-000": "AT-0767",
+"NBK-MSI-THIN153047I7-16G1TB-BLK-000": "AT-0768",
+"NBK-MSI-THIN15B7VER7-16G512-BLK-000": "AT-0769",
+"NBK-MSI-VECTOR16ULTRA7-16G512-GRY-000": "AT-0770",
 "PC-APP-001": "AT-0202",
 "PC-APP-002": "AT-0203",
 "PC-APP-004": "AT-0204",
@@ -3827,6 +4463,8 @@
 "SW-KIE-004": "AT-0461",
 "SWT-APL-WATCHSERIES1242MMGPS-000-BLK-000": "AT-0648",
 "SWT-APL-WATCHSERIES1246MM-000-BLC-000": "AT-0649",
+"SWT-APL-WATCHULTRA449MM-000-000-000": "AT-0771",
+"SWT-APL-WATCHULTRA449MM-000-NAT-000": "AT-0771",
 "SWT-APL-WS11-000-RGD-46-GPS-ML": "AT-0454",
 "TAB-APL-IPAD11A16-128-PNK-WIFI": "AT-0466",
 "TAB-APL-IPAD11A16-128-SLV-CELL": "AT-0576",
@@ -3838,15 +4476,19 @@
 "TAB-APL-IPADAIR11M4-512-BLU-WIFI": "AT-0470",
 "TAB-APL-IPADAIR11M4-512-PUR-WIFI": "AT-0470",
 "TAB-APL-IPADAIR11M4-512-STL-WIFI": "AT-0470",
+"TAB-APL-IPADAIR13M4-128-PUR-WIFI": "AT-0472",
 "TAB-APL-IPADAIR13M4-256-PUR-WIFI": "AT-0473",
+"TAB-APL-IPADAIR13M4-512-000-WIFI": "AT-0772",
 "TAB-APL-IPADMINI7-256-BLU-WIFI": "AT-0475",
 "TAB-APL-IPADMINI7-256-PUR-WIFI": "AT-0475",
 "TAB-APL-IPADMINI7-256-STL-WIFI": "AT-0475",
+"TAB-APL-IPADPRO11M4-512-SBK-WIFI": "AT-0478",
 "TAB-APL-IPADPRO11M5-256-SBK-CELL": "AT-0540",
 "TAB-APL-IPADPRO11M5-256-SLV-000": "AT-0479",
 "TAB-APL-IPADPRO11M5-512-SLV-CELL": "AT-0481",
 "TAB-APL-IPADPRO11M5-512-SLV-WIFI": "AT-0480",
 "TAB-APL-IPADPRO13M5-256-BLK-CELL": "AT-0650",
+"TAB-APL-IPADPRO13M5-2TB-000-WIFI": "AT-0773",
 "TAB-APL-IPADPRO13M5-512-SLV-WIFI": "AT-0484",
 "TAB-APP-001": "AT-0466",
 "TAB-APP-002": "AT-0467",
@@ -3894,6 +4536,7 @@
 "TAB-SAM-047": "AT-0493",
 "TAB-SAM-TABA11PLUS-6G128-GRY-WIFI": "AT-0488",
 "TAB-SAM-TABS10FE-8G128-LBL-CELLPENBOOK": "AT-0494",
+"TAB-SAM-TABS10FEPLUS-8G128-GRY-CELLPEN": "AT-0774",
 "TAB-SAM-TABS10FEPLUS-8G128-LBL-WIFIPEN": "AT-0492",
 "TAB-SAM-TABS10FEPLUS-8G128-SLV-WIFIPEN": "AT-0492",
 "TAB-SAM-TABS11ULTRA-12G256-BLK-WIFIPEN": "AT-0497",
@@ -3914,17 +4557,20 @@
 "accesorio-apple~apple~a-apple-c-c-cable-usb-usb~usbcusbc": "AT-0587",
 "accesorio-apple~apple~air-folio-ipad-keyboard-pro-smart": "AT-0015",
 "accesorio-apple~apple~air-ipad-keyboard-m3-m4-magic~11in-tecladoen": "AT-0005",
+"accesorio-apple~apple~air-ipad-keyboard-m3-m4-magic~11in~en": "AT-0005",
 "accesorio-apple~apple~air-ipad-keyboard-m3-m4-magic~13in-tecladoen": "AT-0006",
 "accesorio-apple~apple~air-ipad-keyboard-m3-magic~13in-tecladoen": "AT-0006",
 "accesorio-apple~apple~airtag-pack-x4": "AT-0001",
 "accesorio-apple~apple~airtag-pack-x4~gen2": "AT-0001",
 "accesorio-apple~apple~airtag-x1": "AT-0002",
+"accesorio-apple~apple~apple-c-con-id-keyboard-magic-touch-usb": "AT-0663",
 "accesorio-apple~apple~folio-ipad-keyboard-magic~gen10-tecladoen": "AT-0004",
 "accesorio-apple~apple~id-keyboard-magic-numeric-pad-touch": "AT-0003",
 "accesorio-apple~apple~id-keyboard-magic-numeric-pad-touch-with": "AT-0003",
 "accesorio-apple~apple~id-keyboard-magic-numeric-pad-touch-with~en": "AT-0003",
 "accesorio-apple~apple~ipad-keyboard-m1-m2-magic-pro~12in": "AT-0008",
 "accesorio-apple~apple~ipad-keyboard-m1-m2-magic-pro~12in-tecladoes": "AT-0008",
+"accesorio-apple~apple~ipad-keyboard-m1-m2-magic-pro~12in~en": "AT-0664",
 "accesorio-apple~apple~ipad-keyboard-m2-magic-pro~11in-tecladoen": "AT-0007",
 "accesorio-apple~apple~ipad-keyboard-m2-magic-pro~12in-tecladoes": "AT-0008",
 "accesorio-apple~apple~ipad-keyboard-m4-m5-magic-pro~11in-tecladoen": "AT-0009",
@@ -3981,6 +4627,7 @@
 "accesorio-gaming~sony~edicion-especial-joystick-ps5": "AT-0052",
 "accesorio-gaming~sony~ps5-vr2": "AT-0053",
 "auriculares~apple~2-airpods-apple-pro": "AT-0592",
+"auriculares~apple~2-airpods-max": "AT-0665",
 "auriculares~apple~4-airpods": "AT-0054",
 "auriculares~apple~4-airpods-anc-cancelacion-ruido": "AT-0055",
 "auriculares~apple~5-airpods-apple-c-usb": "AT-0590",
@@ -4012,6 +4659,7 @@
 "camara~canon~18-150-eor-r7~kit": "AT-0138",
 "camara~canon~18-150-eos-r10~k1845": "AT-0595",
 "camara~canon~18-150-eos-r10~kit": "AT-0143",
+"camara~canon~18-45-55-210-eos-r100~k1845": "AT-0666",
 "camara~canon~18-45-55-210-eos-r100~kit": "AT-0145",
 "camara~canon~18-55-2000d-eos-iii-t7~k1855ii": "AT-0594",
 "camara~canon~18-55-2000d-eos-iii-t7~kit": "AT-0139",
@@ -4021,6 +4669,7 @@
 "camara~canon~24-105-4-7.1-eos-f-is-rp-stm~kit": "AT-0155",
 "camara~canon~24-105-4-eos-f-iii-l-mark-r6-usm": "AT-0150",
 "camara~canon~24-105-eos-f4-7.1-iii-is-mark-r6-stm~kit": "AT-0152",
+"camara~canon~24-4.5-50-6.3-canon-eos-f-ii-is-kit-mark-r8-stm~k2450": "AT-0667",
 "camara~canon~5d-eos-iv-mark~body": "AT-0141",
 "camara~canon~body-canon-eos-r8~body": "AT-0659",
 "camara~canon~body-canon-eos-r8~k2450": "AT-0598",
@@ -4044,13 +4693,21 @@
 "camara~nikon~24-120-z8~kit": "AT-0169",
 "camara~nikon~24-120mm-iii-z6~kit-tecladoen": "AT-0166",
 "camara~nikon~6k-cinema-zr": "AT-0170",
+"camara~nikon~body-ii-nikon-z50~body": "AT-0669",
+"camara~nikon~body-ii-nikon-z5~body": "AT-0670",
+"camara~nikon~body-ii-nikon-z5~k2470": "AT-0671",
+"camara~nikon~coolpix-nikon-p1100": "AT-0668",
+"camara~nikon~ii-z6~body": "AT-0672",
 "camara~nikon~ii-z6~body-tecladoen": "AT-0163",
+"camara~nikon~ii-z6~k2470": "AT-0673",
 "camara~nikon~ii-z7~body-tecladoes": "AT-0167",
+"camara~nikon~iii-z6~body": "AT-0674",
 "camara~nikon~iii-z6~body-tecladoen": "AT-0165",
 "camara~nikon~iii-z6~body-tecladoes": "AT-0164",
 "camara~nikon~nikon-zf~body": "AT-0566",
 "camara~nikon~z8~body": "AT-0168",
 "camara~sony~1-alfa-ii~body": "AT-0171",
+"camara~sony~16-50-6400-alfa-ii~body": "AT-0675",
 "camara~sony~16-50-6400-alfa-ii~kit": "AT-0172",
 "camara~sony~28-70-7-alfa-iii~kit": "AT-0175",
 "camara~sony~28-70-7-alfa-iv~kit": "AT-0176",
@@ -4067,6 +4724,7 @@
 "camara~sony~7r-alfa-v~body": "AT-0183",
 "camara~sony~7s-alfa-iii~body": "AT-0185",
 "camara~sony~9-alfa-iii-mk": "AT-0186",
+"camara~sony~body-cinema-fx5-sony~body": "AT-0676",
 "camara~sony~dsc-rx100-vii": "AT-0187",
 "camara~sony~fx2~body": "AT-0188",
 "camara~sony~fx30~body": "AT-0190",
@@ -4103,6 +4761,7 @@
 "celular~apple~17-iphone-pro~512gb-esim": "AT-0073",
 "celular~apple~17-iphone-pro~512gb-sim": "AT-0536",
 "celular~apple~17-iphone~256-esim": "AT-0070",
+"celular~apple~17-iphone~256-sim": "AT-0677",
 "celular~apple~17-iphone~256gb": "AT-0070",
 "celular~apple~17e-iphone~256gb": "AT-0076",
 "celular~apple~17e-iphone~512gb": "AT-0530",
@@ -4113,12 +4772,21 @@
 "celular~apple~18-apple-iphone-pro~1tb": "AT-0547",
 "celular~apple~18-apple-iphone-pro~1tb-esim": "AT-0547",
 "celular~apple~18-apple-iphone-pro~256-esim": "AT-0541",
+"celular~apple~18-apple-iphone-pro~2tb-esim": "AT-0679",
 "celular~apple~18-apple-iphone-pro~512-esim": "AT-0542",
 "celular~apple~air-iphone~1tb": "AT-0077",
+"celular~apple~air-iphone~256-esim": "AT-0521",
+"celular~apple~air-iphone~512-esim": "AT-0678",
+"celular~apple~apple-duo-iphone~1tb": "AT-0680",
+"celular~apple~apple-duo-iphone~256": "AT-0681",
+"celular~apple~apple-duo-iphone~2tb": "AT-0682",
+"celular~apple~apple-duo-iphone~512": "AT-0683",
 "celular~motorola~5g-60-edge-fusion-moto-motorola~8g256": "AT-0612",
+"celular~motorola~5g-60-edge-motorola-pro~12g512-5g": "AT-0684",
 "celular~motorola~5g-60-edge-motorola-pro~8g256-5g": "AT-0604",
 "celular~motorola~5g-70-edge-fusion-motorola~12g256-5g": "AT-0605",
 "celular~motorola~5g-70-edge-fusion-motorola~8g256-5g": "AT-0606",
+"celular~motorola~5g-70-edge-fusion-motorola~8g512-5g": "AT-0685",
 "celular~motorola~5g-g56-motorola~12g256": "AT-0608",
 "celular~motorola~5g-g56-motorola~8g256": "AT-0657",
 "celular~motorola~60-edge-fusion~5g": "AT-0513",
@@ -4132,7 +4800,9 @@
 "celular~motorola~g67-motorola~4g256": "AT-0609",
 "celular~motorola~g77-motorola~8g256": "AT-0610",
 "celular~motorola~g86-motorola-power~8g256-5g": "AT-0611",
+"celular~samsung~8-flip-galaxy-z~12g256": "AT-0580",
 "celular~samsung~8-flip-galaxy-z~512gb": "AT-0104",
+"celular~samsung~8-fold-galaxy-ultra-z~12g256": "AT-0107",
 "celular~samsung~8-fold-galaxy-ultra-z~256gb": "AT-0107",
 "celular~samsung~8-fold-galaxy-ultra-z~512gb": "AT-0108",
 "celular~samsung~8-fold-galaxy-z~256gb": "AT-0105",
@@ -4161,6 +4831,7 @@
 "celular~samsung~a57-galaxy~8gb-256gb": "AT-0089",
 "celular~samsung~fe-galaxy-s25~256gb": "AT-0090",
 "celular~samsung~fe-galaxy-s25~512gb": "AT-0091",
+"celular~samsung~fe-galaxy-s26~8g512": "AT-0099",
 "celular~samsung~fe-galaxy-s26~8gb-128gb": "AT-0097",
 "celular~samsung~fe-galaxy-s26~8gb-256gb": "AT-0098",
 "celular~samsung~fe-galaxy-s26~8gb-512gb": "AT-0099",
@@ -4179,10 +4850,13 @@
 "celular~samsung~galaxy-s26~12gb-512gb": "AT-0095",
 "celular~samsung~galaxy-s26~256gb": "AT-0096",
 "celular~xiaomi~13-note-redmi~6gb-128gb": "AT-0117",
+"celular~xiaomi~15-note-plus-pro-redmi~12g256": "AT-0694",
+"celular~xiaomi~15-note-plus-pro-redmi~12g512": "AT-0121",
 "celular~xiaomi~15-note-plus-pro-redmi~12gb-512gb-5g": "AT-0121",
 "celular~xiaomi~15-note-plus-pro-redmi~8gb-256gb-5g": "AT-0122",
 "celular~xiaomi~15-note-pro-redmi~12gb-512gb": "AT-0119",
 "celular~xiaomi~15-note-pro-redmi~12gb-512gb-5g": "AT-0514",
+"celular~xiaomi~15-note-pro-redmi~8g256-4g": "AT-0120",
 "celular~xiaomi~15-note-pro-redmi~8g256-5g": "AT-0639",
 "celular~xiaomi~15-note-pro-redmi~8g512-5g": "AT-0640",
 "celular~xiaomi~15-note-pro-redmi~8gb-256gb": "AT-0120",
@@ -4190,10 +4864,15 @@
 "celular~xiaomi~15-note-redmi~8gb-256gb": "AT-0118",
 "celular~xiaomi~15c-redmi~4gb-128gb": "AT-0116",
 "celular~xiaomi~15c-redmi~8g256": "AT-0638",
+"celular~xiaomi~15t-5g-mi-xiaomi~12g512": "AT-0686",
 "celular~xiaomi~15t-mi-pro-xiaomi~12g512": "AT-0623",
 "celular~xiaomi~17-4g-note-redmi-xiaomi~4g128": "AT-0624",
 "celular~xiaomi~17-4g-note-redmi-xiaomi~6g256": "AT-0625",
 "celular~xiaomi~17-4g-note-redmi-xiaomi~8g256": "AT-0626",
+"celular~xiaomi~17-5g-max-note-pro-redmi-xiaomi~8g256": "AT-0689",
+"celular~xiaomi~17-5g-max-note-pro-redmi-xiaomi~8g512": "AT-0690",
+"celular~xiaomi~17-5g-note-pro-redmi-xiaomi~8g256": "AT-0687",
+"celular~xiaomi~17-5g-note-pro-redmi-xiaomi~8g512": "AT-0688",
 "celular~xiaomi~17-mi-xiaomi~12g512": "AT-0616",
 "celular~xiaomi~17-mi-xiaomi~4g128": "AT-0617",
 "celular~xiaomi~17-ultra-xiaomi~16g512": "AT-0622",
@@ -4205,6 +4884,8 @@
 "celular~xiaomi~5g-poco-pro-x7-xiaomi~8g256": "AT-0636",
 "celular~xiaomi~c81-poco-pro~4gb-128gb": "AT-0109",
 "celular~xiaomi~c85-poco-xiaomi~8g256": "AT-0627",
+"celular~xiaomi~c95-poco-pro-xiaomi~6g128": "AT-0691",
+"celular~xiaomi~c95-poco-pro-xiaomi~8g256": "AT-0692",
 "celular~xiaomi~f6-poco-pro~12gb-256gb": "AT-0111",
 "celular~xiaomi~f6-poco~8gb-256gb": "AT-0110",
 "celular~xiaomi~f8-poco-pro-xiaomi~12g256": "AT-0628",
@@ -4214,11 +4895,16 @@
 "celular~xiaomi~f9-poco-ultra-xiaomi~12g256": "AT-0632",
 "celular~xiaomi~f9-poco-ultra-xiaomi~16g512": "AT-0633",
 "celular~xiaomi~m8-poco-pro-xiaomi~12g512": "AT-0634",
+"celular~xiaomi~max-poco-pro-x8~12g256": "AT-0114",
+"celular~xiaomi~max-poco-pro-x8~12g512": "AT-0115",
 "celular~xiaomi~max-poco-pro-x8~12gb-256gb-5g": "AT-0114",
 "celular~xiaomi~max-poco-pro-x8~12gb-512gb-5g": "AT-0115",
 "celular~xiaomi~poco-pro-x8~12g512": "AT-0637",
+"celular~xiaomi~poco-pro-x8~8g256": "AT-0112",
+"celular~xiaomi~poco-pro-x8~8g512": "AT-0113",
 "celular~xiaomi~poco-pro-x8~8gb-256gb-5g": "AT-0112",
 "celular~xiaomi~poco-pro-x8~8gb-512gb-5g": "AT-0113",
+"celular~xiaomi~poco-x8-xiaomi~12g256": "AT-0693",
 "consola~meta~3-quest~512gb": "AT-0123",
 "consola~meta~3s-batman-quest~128gb": "AT-0125",
 "consola~meta~3s-batman-quest~256gb": "AT-0127",
@@ -4240,6 +4926,8 @@
 "desktop~apple~4.5k-imac-m4-retina~24in~24g1tb-en": "AT-0653",
 "desktop~apple~4.5k-imac-m4-retina~24in~24g512-en": "AT-0641",
 "desktop~apple~apple-m5-mac-mini-pro~24g512": "AT-0642",
+"desktop~apple~apple-m6-mac-mini~24g1tb": "AT-0695",
+"desktop~apple~apple-m6-mac-mini~24g512": "AT-0696",
 "desktop~apple~m4-mac-mini~16gb-256gb": "AT-0202",
 "desktop~apple~m4-mac-mini~16gb-512gb": "AT-0203",
 "desktop~apple~m4pro-mac-mini~24gb-512gb": "AT-0204",
@@ -4282,9 +4970,12 @@
 "lentes-inteligentes~ray-ban~601st350-meta-wayfarer": "AT-0418",
 "lentes-inteligentes~ray-ban~gen2-headliner-meta-rayban": "AT-0507",
 "lentes-inteligentes~ray-ban~meta-s52-skyler-t155": "AT-0415",
+"lente~canon~1.4-14mm-canon-f-l-rf-vcm~canrf": "AT-0572",
 "lente~canon~1.4x-extender-rf": "AT-0229",
 "lente~canon~100-4.5-500mm-7.1-canon-f-is-l-rf-usm": "AT-0660",
+"lente~canon~100-4.5-500mm-7.1-canon-f-is-l-rf-usm~canrf": "AT-0660",
 "lente~canon~105mm-24-canon-f2.8-is-rf-usm-z": "AT-0644",
+"lente~canon~105mm-24-canon-f2.8-is-rf-usm-z~canrf": "AT-0644",
 "lente~canon~11l-f-rf~600-is-stm": "AT-0255",
 "lente~canon~2.0x-extender-rf": "AT-0239",
 "lente~canon~3-dual-fisheye-rf-s~9-f3.5-stm": "AT-0264",
@@ -4329,6 +5020,7 @@
 "lente~canon~rf~50-f1.8-stm": "AT-0254",
 "lente~canon~rf~50-f1.8-stm~canef": "AT-0643",
 "lente~canon~rf~800-f11-is-stm": "AT-0260",
+"lente~nikon~100-4.5-400mm-5.6-f-nikon-vr-z~nikz": "AT-0697",
 "lente~nikon~4s-f-z~24-70": "AT-0280",
 "lente~nikon~5.6-dx-pz-z~12-28-f3.5-vr": "AT-0270",
 "lente~nikon~5.6-pz-z~12-28-f3.5-vr": "AT-0271",
@@ -4363,6 +5055,8 @@
 "lente~nikon~z~70-180-f2.8": "AT-0293",
 "lente~nikon~z~85-f1.2": "AT-0295",
 "lente~sigma~150-5-6.3-600mm-contemporary-dg-f-hsm-nikon-os-sigma": "AT-0645",
+"lente~sigma~18-2.8-50mm-canon-contemporary-dc-dn-f-rf-sigma~canrf": "AT-0698",
+"lente~sigma~18-2.8-50mm-canon-contemporary-dc-dn-f-rf-sigma~sonye": "AT-0699",
 "lente~sigma~2.8-24-70mm-art-dg-dn-f-ii-sigma-sony~sonye": "AT-0646",
 "lente~sigma~28-105-f2.8-art-dg-dn": "AT-0324",
 "lente~sigma~6.3-contemporary-dg-sony~100-400-f5-hsm": "AT-0302",
@@ -4460,6 +5154,7 @@
 "lente~tamron~6.3-sony~70-300-f4.5-di-iii-rxd": "AT-0410",
 "lente~tamron~6.3~70-300-f4.5-nz-di-iii-rxd": "AT-0409",
 "lente~tamron~6.7-sony~150-500-f5-di-iii-vxd": "AT-0384",
+"lente~tamron~6.7-sony~150-500-f5-di-iii-vxd~nikz": "AT-0700",
 "lente~tamron~7.1-iii-sony~28-300-f4": "AT-0397",
 "lente~tamron~a~11-20-f2.8-fe-di-iii-rxd": "AT-0382",
 "lente~tamron~canon-iii~11-20-f2.8": "AT-0383",
@@ -4500,6 +5195,16 @@
 "monitor~samsung~100hz-essential~24in": "AT-0426",
 "monitor~samsung~curvo-g5-odyssey~27in": "AT-0427",
 "monitor~samsung~essential~24in": "AT-0426",
+"notebook~acer~13420h-52-586z-acer-anv15-i5-nitro~8g512": "AT-0706",
+"notebook~acer~13620h-52-74sd-acer-anv15-i7-nitro-v15~16g512": "AT-0707",
+"notebook~acer~13900h-51m-987e-a15-acer-i9~16g512": "AT-0701",
+"notebook~acer~14-acer-ai-aspire~16g1tb": "AT-0703",
+"notebook~acer~15-acer-aspire-go~16g512": "AT-0705",
+"notebook~acer~16-52mt-7-78lq-a16-acer-ai-aspire-core-ultra~16g512": "AT-0702",
+"notebook~acer~41-7-acer-ai-anv16s-nitro-r2aj-ryzen-v16s~32g1tb": "AT-0708",
+"notebook~acer~52mt-9-94h5-a14-acer-ai-aspire-core-ultra~32g1tb": "AT-0704",
+"notebook~apple~14-apple-m6-macbook-pro~16g1tb": "AT-0709",
+"notebook~apple~14-apple-m6-macbook-pro~32g1tb": "AT-0710",
 "notebook~apple~a18-macbook-neo~13in-8gb-256gb-tecladoen": "AT-0432",
 "notebook~apple~a18-macbook-neo~13in-8gb-256gb-tecladoes": "AT-0433",
 "notebook~apple~a18-macbook-neo~13in-8gb-512gb-tecladoen": "AT-0434",
@@ -4508,10 +5213,12 @@
 "notebook~apple~air-m5-macbook~13in-16gb-512gb-tecladoen": "AT-0522",
 "notebook~apple~air-m5-macbook~13in-24gb-1tb-tecladoen": "AT-0429",
 "notebook~apple~air-m5-macbook~13in-24gb-512gb-tecladoen": "AT-0505",
+"notebook~apple~air-m5-macbook~13in~16g512-en": "AT-0711",
 "notebook~apple~air-m5-macbook~15in-16gb-1tb-tecladoen": "AT-0515",
 "notebook~apple~air-m5-macbook~15in-16gb-512gb-tecladoen": "AT-0430",
 "notebook~apple~air-m5-macbook~15in-24gb-1tb-tecladoen": "AT-0431",
 "notebook~apple~esp-m5-macbook-pro~14in-16gb-1tb-tecladoes": "AT-0437",
+"notebook~apple~esp-m5-macbook-pro~14in~24g2tb-en": "AT-0712",
 "notebook~apple~m4pro-macbook-pro~14in-24gb-1tb-tecladoen": "AT-0435",
 "notebook~apple~m4pro-macbook-pro~14in-24gb-512gb-tecladoen": "AT-0436",
 "notebook~apple~m5-macbook-pro~14in-16gb-1tb-tecladoen": "AT-0539",
@@ -4519,6 +5226,7 @@
 "notebook~apple~m5-macbook-pro~14in-24gb-1tb-tecladoes": "AT-0538",
 "notebook~apple~m5-macbook-pro~14in-32gb-1tb-tecladoen": "AT-0439",
 "notebook~apple~m5max-macbook-pro~14in-36gb-2tb-tecladoen": "AT-0440",
+"notebook~apple~m5max-macbook-pro~14in~48g2tb-en": "AT-0713",
 "notebook~apple~m5max-macbook-pro~16in-36gb-2tb-tecladoen": "AT-0441",
 "notebook~apple~m5max-macbook-pro~16in-48gb-2tb-tecladoen": "AT-0442",
 "notebook~apple~m5pro-macbook-pro~14in-24gb-1tb-tecladoen": "AT-0444",
@@ -4527,9 +5235,66 @@
 "notebook~apple~m5pro-macbook-pro~14in-48gb-1tb-tecladoen": "AT-0523",
 "notebook~apple~m5pro-macbook-pro~16in-24gb-1tb-tecladoen": "AT-0446",
 "notebook~apple~m5pro-macbook-pro~16in-48gb-1tb-tecladoen": "AT-0447",
+"notebook~asus~13900h-asus-f1502va-i9-vivobook~16g1tb": "AT-0722",
+"notebook~asus~14-9-asus-ryzen-touch-zenbook~16g512": "AT-0725",
+"notebook~asus~14900hx-as96-asus-g16-g615jpr-i9-rog-strix~32g1tb": "AT-0715",
+"notebook~asus~15-5-asus-f1504ma-ultra-vivobook-wb51~8g256": "AT-0721",
+"notebook~asus~15-7-asus-bq012-m1502xa-ryzen-vivobook~8g512": "AT-0720",
+"notebook~asus~5-asus-core-f1504ma-ss51-vivobook~8g256": "AT-0724",
+"notebook~asus~7-asus-core-f1504vap~8g512": "AT-0714",
+"notebook~asus~7-asus-core-is79-v16-v3607vp~32g1tb": "AT-0719",
+"notebook~asus~7-asus-m1603qa-r712512-ryzen-vivobook~12g512": "AT-0723",
+"notebook~asus~9-a16-asus-fa608pm-mb94-ryzen-tuf~16g1tb": "AT-0717",
+"notebook~asus~9-a16-asus-fa608pm-mb94-ryzen-tuf~32g1tb": "AT-0718",
+"notebook~asus~9-asus-g16-rog-ryzen-strix~16g1tb": "AT-0716",
+"notebook~dell~13-dell-xps~8g512": "AT-0732",
+"notebook~dell~1334u-15-dc15250-dell-i5~8g512": "AT-0727",
 "notebook~dell~1355u-15-dc15250-dell-i7~16g512-en": "AT-0647",
 "notebook~dell~1355u-15-dc15250-dell-i7~8g512-en": "AT-0655",
+"notebook~dell~14-d14260-dell~16g512": "AT-0726",
+"notebook~dell~14-dell-pro~16g512": "AT-0731",
+"notebook~dell~16-alienware-aurora-dell~16g1tb": "AT-0729",
+"notebook~dell~16-alienware-aurora-dell~32g1tb": "AT-0730",
 "notebook~dell~5440-dell-i7-latitude~16g512-en": "AT-0661",
+"notebook~dell~alienware-dell~16g512": "AT-0728",
+"notebook~gigabyte~13620h-a16-cvhi3us864sh-gigabyte-i7~32g1tb": "AT-0733",
+"notebook~gigabyte~7-a16-core-dxhg4uscc4sh-gaming-gigabyte-pro~32g1tb": "AT-0734",
+"notebook~hp~1-16-2-hp-in~8g512": "AT-0738",
+"notebook~hp~14-hp~16g512": "AT-0735",
+"notebook~hp~15-hp-omen~16g1tb": "AT-0740",
+"notebook~hp~15-hp-victus~16g512": "AT-0745",
+"notebook~hp~15-hp-victus~8g512": "AT-0746",
+"notebook~hp~15-hp~16g512": "AT-0736",
+"notebook~hp~15t-hp~8g256": "AT-0737",
+"notebook~hp~16-3-hp-omnibook~16g256": "AT-0742",
+"notebook~hp~16-9-an0075cl-core-hp-omen-ultra~32g1tb": "AT-0741",
+"notebook~hp~16-flip-hp-omnibook-x~16g1tb": "AT-0744",
+"notebook~hp~17-3-hp-omnibook~8g512": "AT-0743",
+"notebook~hp~elitebook-g1i-hp-x~32g1tb": "AT-0739",
+"notebook~lenovo~13.3-5-duet-ideapad-lenovo~4g128": "AT-0748",
+"notebook~lenovo~15-essential-lenovo-loq~16g512": "AT-0757",
+"notebook~lenovo~15-essential-lenovo-loq~32g1tb": "AT-0758",
+"notebook~lenovo~15-lenovo-loq~16g512": "AT-0756",
+"notebook~lenovo~15.6-3-ideapad-lenovo-slim~8g128": "AT-0750",
+"notebook~lenovo~15.6-3-ideapad-lenovo-slim~8g256": "AT-0751",
+"notebook~lenovo~15.6-3-ideapad-lenovo-slim~8g512": "AT-0752",
+"notebook~lenovo~3-ideapad-lenovo-slim~16g512": "AT-0749",
+"notebook~lenovo~350-7-core-lenovo~16g512": "AT-0747",
+"notebook~lenovo~5-legion-lenovo~16g1tb": "AT-0753",
+"notebook~lenovo~5-legion-lenovo~16g512": "AT-0754",
+"notebook~lenovo~5-legion-lenovo~32g1tb": "AT-0755",
+"notebook~lenovo~7-lenovo-yoga~16g512": "AT-0761",
+"notebook~lenovo~7a-lenovo-yoga~16g1tb": "AT-0762",
+"notebook~lenovo~g4-lenovo-v14~16g512": "AT-0759",
+"notebook~lenovo~g5-lenovo-v15~16g1tb": "AT-0760",
+"notebook~msi~006us-15-9-b2hwfkg-cyborg-msi-ryzen~16g1tb": "AT-0765",
+"notebook~msi~061us-16-7-a2xwhg-msi-ultra-vector~16g512": "AT-0770",
+"notebook~msi~074us-17-7-b2rwfkg-core-cyborg-msi~16g1tb": "AT-0766",
+"notebook~msi~13620h-15-3047-b13ve-i7-msi-thin~16g1tb": "AT-0768",
+"notebook~msi~13700h-15-2800us-b13vfk-i7-msi-pulse~16g1tb": "AT-0767",
+"notebook~msi~14900hx-16-crosshair-i9-msi~16g512": "AT-0763",
+"notebook~msi~15-214us-7-b7ve-msi-ryzen-thin~16g512": "AT-0769",
+"notebook~msi~15-7-core-cyborg-msi~16g1tb": "AT-0764",
 "parlante~jbl~6-charge": "AT-0448",
 "smartwatch~apple~11-series-watch~42mm-s-gps": "AT-0453",
 "smartwatch~apple~11-series-watch~42mm-sm-gps": "AT-0453",
@@ -4551,6 +5316,7 @@
 "smartwatch~apple~3-ultra-watch~49mm-oceanband-49-cell-ocean": "AT-0455",
 "smartwatch~apple~3-ultra-watch~49mm-trailloop-ml": "AT-0455",
 "smartwatch~apple~3-ultra-watch~49mm-trailloop-ml-49-cell-trailml": "AT-0455",
+"smartwatch~apple~4-49mm-apple-ultra-watch": "AT-0771",
 "smartwatch~apple~cell-se-watch~gen3-44mm": "AT-0516",
 "smartwatch~apple~s11-watch~42mm": "AT-0453",
 "smartwatch~apple~se-watch~gen2-40mm-m-gps": "AT-0449",
@@ -4582,6 +5348,8 @@
 "tablet~apple~air-ipad-m4~11in-512gb": "AT-0470",
 "tablet~apple~air-ipad-m4~13in-128gb": "AT-0472",
 "tablet~apple~air-ipad-m4~13in-256gb": "AT-0473",
+"tablet~apple~air-ipad-m4~13in~128-wifi": "AT-0472",
+"tablet~apple~air-ipad-m4~13in~512-wifi": "AT-0772",
 "tablet~apple~cell-glass-ipad-m5-pro-standard~11in-512gb-5g-cellular": "AT-0481",
 "tablet~apple~cell-ipad-m5-pro~11in-512gb-5g": "AT-0481",
 "tablet~apple~cell-ipad-m5-pro~11in-512gb-5g-cell": "AT-0481",
@@ -4599,6 +5367,7 @@
 "tablet~apple~ipad-m5-pro~13in-256gb": "AT-0483",
 "tablet~apple~ipad-m5-pro~13in-512gb": "AT-0484",
 "tablet~apple~ipad-m5-pro~13in~256-cell": "AT-0650",
+"tablet~apple~ipad-m5-pro~13in~2tb-wifi": "AT-0773",
 "tablet~apple~ipad-mini~gen7-128gb": "AT-0474",
 "tablet~apple~ipad-mini~gen7-256gb": "AT-0475",
 "tablet~samsung~a11-galaxy-plus-tab~6gb-128gb": "AT-0488",
@@ -4615,6 +5384,7 @@
 "tablet~samsung~book-cover-fe-galaxy-pencil-s10-tab~8gb-128gb-5g": "AT-0489",
 "tablet~samsung~fe-galaxy-incluye-plus-s-pen-s10-solo-tab~256gb": "AT-0490",
 "tablet~samsung~fe-galaxy-pencil-plus-s10-sm-tab~12gb-256gb": "AT-0491",
+"tablet~samsung~fe-galaxy-pencil-plus-s10-sm-tab~8g128-cellpen": "AT-0774",
 "tablet~samsung~fe-galaxy-pencil-plus-s10-sm-tab~8gb-128gb": "AT-0492",
 "tablet~samsung~fe-galaxy-pencil-plus-s10-tab~12gb-256gb": "AT-0491",
 "tablet~samsung~fe-galaxy-pencil-plus-s10-tab~13in-256gb": "AT-0490",
@@ -4673,7 +5443,8 @@
 "black · english": "AT-0005-01",
 "black · ingles": "AT-0005-01",
 "negro": "AT-0005-01",
-"teclas negras": "AT-0005-01"
+"teclas negras": "AT-0005-01",
+"white": "AT-0005-02"
 },
 "AT-0006": {
 "bla": "AT-0006-01",
@@ -5270,6 +6041,7 @@
 "pistacho": "AT-0098-03"
 },
 "AT-0099": {
+"black": "AT-0099-03",
 "blueberry": "AT-0099-02",
 "garphite": "AT-0099-01",
 "grafito": "AT-0099-01",
@@ -5346,7 +6118,8 @@
 "cream": "AT-0107-01",
 "garphite": "AT-0107-02",
 "grafito": "AT-0107-02",
-"graphite": "AT-0107-02"
+"graphite": "AT-0107-02",
+"violet": "AT-0107-03"
 },
 "AT-0108": {
 "cream": "AT-0108-03",
@@ -5374,24 +6147,32 @@
 "teclas negras": "AT-0111-01"
 },
 "AT-0112": {
+"black": "AT-0112-02",
 "gre": "AT-0112-01",
-"green": "AT-0112-01"
+"green": "AT-0112-01",
+"white": "AT-0112-03",
+"yellow": "AT-0112-04"
 },
 "AT-0113": {
+"black": "AT-0113-02",
 "gre": "AT-0113-01",
 "green": "AT-0113-01"
 },
 "AT-0114": {
+"black": "AT-0114-03",
 "blanco": "AT-0114-01",
 "blue": "AT-0114-02",
+"orange": "AT-0114-04",
 "teclas blancas": "AT-0114-01",
 "whi": "AT-0114-01",
 "white": "AT-0114-01",
 "whites": "AT-0114-01"
 },
 "AT-0115": {
+"black": "AT-0115-02",
 "blu": "AT-0115-01",
-"blue": "AT-0115-01"
+"blue": "AT-0115-01",
+"orange": "AT-0115-03"
 },
 "AT-0116": {
 "bla": "AT-0116-01",
@@ -5435,12 +6216,14 @@
 "black": "AT-0120-01",
 "black keys": "AT-0120-01",
 "negro": "AT-0120-01",
-"teclas negras": "AT-0120-01"
+"teclas negras": "AT-0120-01",
+"titanium": "AT-0120-02"
 },
 "AT-0121": {
 "black": "AT-0121-02",
 "blu": "AT-0121-01",
-"blue": "AT-0121-01"
+"blue": "AT-0121-01",
+"brown": "AT-0121-03"
 },
 "AT-0122": {
 "bla": "AT-0122-01",
@@ -5629,7 +6412,8 @@
 "": "AT-0172"
 },
 "AT-0173": {
-"": "AT-0173"
+"black": "AT-0173-01",
+"silver": "AT-0173-02"
 },
 "AT-0174": {
 "bla": "AT-0174-01",
@@ -6729,6 +7513,7 @@
 "AT-0472": {
 "blu": "AT-0472-01",
 "blue": "AT-0472-01",
+"purple": "AT-0472-04",
 "space gray": "AT-0472-02",
 "star": "AT-0472-03",
 "starlight": "AT-0472-03"
@@ -6759,7 +7544,7 @@
 "space black": "AT-0477-01"
 },
 "AT-0478": {
-"": "AT-0478"
+"space black": "AT-0478-01"
 },
 "AT-0479": {
 "silver": "AT-0479-02",
@@ -6960,6 +7745,7 @@
 "black": "AT-0521-02",
 "blanco": "AT-0521-03",
 "cloud white": "AT-0521-03",
+"gold": "AT-0521-04",
 "negro": "AT-0521-02",
 "sky blue": "AT-0521-01",
 "skyblue": "AT-0521-01",
@@ -7218,7 +8004,8 @@
 "crema": "AT-0580-01",
 "garphite": "AT-0580-02",
 "grafito": "AT-0580-02",
-"graphite": "AT-0580-02"
+"graphite": "AT-0580-02",
+"pink": "AT-0580-03"
 },
 "AT-0581": {
 "blue": "AT-0581-01",
@@ -7340,6 +8127,7 @@
 "grey": "AT-0614-02"
 },
 "AT-0615": {
+"icyblue": "AT-0615-02",
 "mint": "AT-0615-01"
 },
 "AT-0616": {
@@ -7352,6 +8140,7 @@
 "black": "AT-0618-01"
 },
 "AT-0619": {
+"black": "AT-0619-02",
 "violet": "AT-0619-01"
 },
 "AT-0620": {
@@ -7359,6 +8148,7 @@
 },
 "AT-0621": {
 "black": "AT-0621-01",
+"blue": "AT-0621-03",
 "violet": "AT-0621-02"
 },
 "AT-0622": {
@@ -7366,7 +8156,8 @@
 "white": "AT-0622-02"
 },
 "AT-0623": {
-"black": "AT-0623-01"
+"black": "AT-0623-01",
+"gold": "AT-0623-02"
 },
 "AT-0624": {
 "black": "AT-0624-01",
@@ -7416,17 +8207,21 @@
 "green": "AT-0636-01"
 },
 "AT-0637": {
-"green": "AT-0637-01"
+"black": "AT-0637-02",
+"green": "AT-0637-01",
+"white": "AT-0637-03"
 },
 "AT-0638": {
-"blue": "AT-0638-01"
+"blue": "AT-0638-01",
+"green": "AT-0638-02"
 },
 "AT-0639": {
 "blue": "AT-0639-01"
 },
 "AT-0640": {
 "black": "AT-0640-01",
-"blue": "AT-0640-02"
+"blue": "AT-0640-02",
+"purple": "AT-0640-03"
 },
 "AT-0641": {
 "blue": "AT-0641-01"
@@ -7474,6 +8269,7 @@
 "": "AT-0654"
 },
 "AT-0655": {
+"black": "AT-0655-02",
 "carbon black": "AT-0655-01"
 },
 "AT-0656": {
@@ -7497,8 +8293,355 @@
 },
 "AT-0661": {
 "": "AT-0661"
+},
+"AT-0663": {
+"": "AT-0663"
+},
+"AT-0664": {
+"black": "AT-0664-01"
+},
+"AT-0665": {
+"blue": "AT-0665-01",
+"midnight": "AT-0665-02",
+"starlight": "AT-0665-03"
+},
+"AT-0666": {
+"": "AT-0666"
+},
+"AT-0667": {
+"": "AT-0667"
+},
+"AT-0668": {
+"": "AT-0668"
+},
+"AT-0669": {
+"": "AT-0669"
+},
+"AT-0670": {
+"": "AT-0670"
+},
+"AT-0671": {
+"": "AT-0671"
+},
+"AT-0672": {
+"": "AT-0672"
+},
+"AT-0673": {
+"": "AT-0673"
+},
+"AT-0674": {
+"": "AT-0674"
+},
+"AT-0675": {
+"": "AT-0675"
+},
+"AT-0676": {
+"": "AT-0676"
+},
+"AT-0677": {
+"sage": "AT-0677-01"
+},
+"AT-0678": {
+"black": "AT-0678-01"
+},
+"AT-0679": {
+"glacier": "AT-0679-01",
+"silver": "AT-0679-02"
+},
+"AT-0680": {
+"night sky": "AT-0680-01"
+},
+"AT-0681": {
+"night sky": "AT-0681-01"
+},
+"AT-0682": {
+"white": "AT-0682-01"
+},
+"AT-0683": {
+"night sky": "AT-0683-01",
+"star white": "AT-0683-02"
+},
+"AT-0684": {
+"": "AT-0684"
+},
+"AT-0685": {
+"silhouette": "AT-0685-01"
+},
+"AT-0686": {
+"gray": "AT-0686-01"
+},
+"AT-0687": {
+"blue": "AT-0687-01",
+"orange": "AT-0687-02",
+"purple": "AT-0687-03"
+},
+"AT-0688": {
+"blue": "AT-0688-01",
+"orange": "AT-0688-02"
+},
+"AT-0689": {
+"black": "AT-0689-01",
+"green": "AT-0689-02"
+},
+"AT-0690": {
+"black": "AT-0690-01"
+},
+"AT-0691": {
+"black": "AT-0691-01",
+"green": "AT-0691-02"
+},
+"AT-0692": {
+"black": "AT-0692-01"
+},
+"AT-0693": {
+"white": "AT-0693-01"
+},
+"AT-0694": {
+"blue": "AT-0694-01"
+},
+"AT-0695": {
+"": "AT-0695"
+},
+"AT-0696": {
+"": "AT-0696"
+},
+"AT-0697": {
+"": "AT-0697"
+},
+"AT-0698": {
+"": "AT-0698"
+},
+"AT-0699": {
+"": "AT-0699"
+},
+"AT-0700": {
+"": "AT-0700"
+},
+"AT-0701": {
+"gray": "AT-0701-01"
+},
+"AT-0702": {
+"iron": "AT-0702-01"
+},
+"AT-0703": {
+"": "AT-0703"
+},
+"AT-0704": {
+"iron gray": "AT-0704-01"
+},
+"AT-0705": {
+"": "AT-0705"
+},
+"AT-0706": {
+"black": "AT-0706-01"
+},
+"AT-0707": {
+"black": "AT-0707-01"
+},
+"AT-0708": {
+"black": "AT-0708-01"
+},
+"AT-0709": {
+"space black": "AT-0709-01"
+},
+"AT-0710": {
+"space black": "AT-0710-01"
+},
+"AT-0711": {
+"starlight": "AT-0711-01"
+},
+"AT-0712": {
+"silver": "AT-0712-02",
+"space black": "AT-0712-01"
+},
+"AT-0713": {
+"": "AT-0713"
+},
+"AT-0714": {
+"": "AT-0714"
+},
+"AT-0715": {
+"": "AT-0715"
+},
+"AT-0716": {
+"gray": "AT-0716-01"
+},
+"AT-0717": {
+"gray": "AT-0717-01"
+},
+"AT-0718": {
+"jaeger gray": "AT-0718-01"
+},
+"AT-0719": {
+"black": "AT-0719-01"
+},
+"AT-0720": {
+"": "AT-0720"
+},
+"AT-0721": {
+"cool silver": "AT-0721-01"
+},
+"AT-0722": {
+"": "AT-0722"
+},
+"AT-0723": {
+"quiet blue": "AT-0723-01"
+},
+"AT-0724": {
+"blue": "AT-0724-01"
+},
+"AT-0725": {
+"gray": "AT-0725-01"
+},
+"AT-0726": {
+"carbon black": "AT-0726-01"
+},
+"AT-0727": {
+"": "AT-0727"
+},
+"AT-0728": {
+"nova black": "AT-0728-01"
+},
+"AT-0729": {
+"blue": "AT-0729-01"
+},
+"AT-0730": {
+"blue": "AT-0730-01"
+},
+"AT-0731": {
+"magnetite black": "AT-0731-01"
+},
+"AT-0732": {
+"sky blue": "AT-0732-01"
+},
+"AT-0733": {
+"black": "AT-0733-01"
+},
+"AT-0734": {
+"black steel": "AT-0734-01"
+},
+"AT-0735": {
+"black": "AT-0735-01"
+},
+"AT-0736": {
+"natural silver": "AT-0736-01"
+},
+"AT-0737": {
+"silver": "AT-0737-01"
+},
+"AT-0738": {
+"gray": "AT-0738-01"
+},
+"AT-0739": {
+"": "AT-0739"
+},
+"AT-0740": {
+"black": "AT-0740-01"
+},
+"AT-0741": {
+"black": "AT-0741-01"
+},
+"AT-0742": {
+"silver": "AT-0742-01"
+},
+"AT-0743": {
+"silver": "AT-0743-01"
+},
+"AT-0744": {
+"eclipse gray": "AT-0744-01"
+},
+"AT-0745": {
+"mica silver": "AT-0745-01"
+},
+"AT-0746": {
+"gray": "AT-0746-01"
+},
+"AT-0747": {
+"": "AT-0747"
+},
+"AT-0748": {
+"abyss blue": "AT-0748-01"
+},
+"AT-0749": {
+"luna gray": "AT-0749-01"
+},
+"AT-0750": {
+"artic grey": "AT-0750-01"
+},
+"AT-0751": {
+"blue": "AT-0751-01"
+},
+"AT-0752": {
+"abyss blue": "AT-0752-01"
+},
+"AT-0753": {
+"eclipse black": "AT-0753-01"
+},
+"AT-0754": {
+"eclipse black": "AT-0754-01"
+},
+"AT-0755": {
+"eclipse black": "AT-0755-01"
+},
+"AT-0756": {
+"luna gray": "AT-0756-01"
+},
+"AT-0757": {
+"eclipse black": "AT-0757-01"
+},
+"AT-0758": {
+"eclipse black": "AT-0758-01"
+},
+"AT-0759": {
+"": "AT-0759"
+},
+"AT-0760": {
+"": "AT-0760"
+},
+"AT-0761": {
+"seashell": "AT-0761-01"
+},
+"AT-0762": {
+"seashell": "AT-0762-01"
+},
+"AT-0763": {
+"black": "AT-0763-01"
+},
+"AT-0764": {
+"platinum gray": "AT-0764-01"
+},
+"AT-0765": {
+"black": "AT-0765-01"
+},
+"AT-0766": {
+"translucent black": "AT-0766-01"
+},
+"AT-0767": {
+"black": "AT-0767-01"
+},
+"AT-0768": {
+"black": "AT-0768-01"
+},
+"AT-0769": {
+"black": "AT-0769-01"
+},
+"AT-0770": {
+"gray": "AT-0770-01"
+},
+"AT-0771": {
+"black": "AT-0771-01",
+"natural": "AT-0771-02"
+},
+"AT-0772": {
+"space gray": "AT-0772-01"
+},
+"AT-0773": {
+"": "AT-0773"
+},
+"AT-0774": {
+"gray": "AT-0774-01"
 }
 }
 },
-"generado": "2026-11-05T10:50:32"
+"generado": "2026-12-17T10:52:14"
 }

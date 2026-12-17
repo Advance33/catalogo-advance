@@ -1141,6 +1141,10 @@ def destino_de_la_vieja(texto, modelos, slugs):
        un modelo de hoy y un guion: la misma familia de ADVAPP con otra fila
        (el iPhone 17 Pro: CEL-APL-17P-512-BLU-SIM y la familia M:CEL-APL-17P).
        Con el guion, CEL-APL-17P no toma al 17 Pro Max (CEL-APL-17PM-...).
+       De cada version se mira su SKU, y el ID solo si no tiene SKU (17/12/2026):
+       el Redmi 17 tenia el ID CEL-XIA-17-4G128-BLK-000 y el SKU
+       CEL-XIA-REDMI17-4G128-BLK-000, y por el ID su pagina pasaba a llevar a
+       la del Xiaomi 17 (M:CEL-XIA-17), que es otro telefono.
     Si da mas de un modelo, no se adivina: queda como estaba (sin stock)."""
     ids = ids_de_la_pagina(texto)
     if not ids:
@@ -1163,10 +1167,40 @@ def destino_de_la_vieja(texto, modelos, slugs):
     for i in ids:
         hay |= por_id.get(i, set())
     if not hay:
+        por_madre = claves_para_la_madre(texto)
         for madre, ss in madres.items():
-            if any(i.startswith(madre + '-') for i in ids):
+            if any(i.startswith(madre + '-') for i in por_madre):
                 hay |= ss
     return next(iter(hay)) if len(hay) == 1 else None
+
+
+def claves_para_la_madre(texto):
+    """De cada version de una pagina, las claves con que se busca su SKU
+    madre (destino_de_la_vieja, paso 2): si su SKU tiene forma de SKU
+    (CEL-XIA-REDMI17-4G128-BLK-000: cinco tramos o mas), solo el SKU; si no
+    (vacio, o uno viejo como CEL-APP-068), el SKU y el ID. El SKU dice que
+    producto es; el ID es la clave de la fila, y ADVAPP a veces lo armo con
+    otro modelo (el Redmi 17: ID CEL-XIA-17-..., SKU CEL-XIA-REDMI17-...).
+    En mayusculas, sin la marca de FUERA_DE_LA_WEB."""
+    m = re.search(r'<script id="datos" type="application/json">(.*?)</script>', texto or '', re.S)
+    if not m:
+        return set()
+    try:
+        d = json.loads(m.group(1).replace('<\\/', '</'))
+    except ValueError:
+        return set()
+    salida = set()
+    for v in (d.get('versiones') or []) if isinstance(d, dict) else []:
+        v = v if isinstance(v, dict) else {}
+        for k in ('sku', 'clave'):
+            x = str(v.get(k) or '').strip().upper()
+            if x.startswith(FUERA_DE_LA_WEB.upper()):
+                x = x[len(FUERA_DE_LA_WEB):]
+            if x:
+                salida.add(x)
+                if k == 'sku' and x.count('-') >= 4:
+                    break
+    return salida
 
 
 def pagina_desvio(titulo, destino, publica):
@@ -2185,6 +2219,18 @@ def probar():
        'y la del 17 Pro Max no cae en el 17 Pro (el SKU madre se compara con su guion)')
     ok(destino_de_la_vieja(vieja_con('ACC-SON-001', 'CEL-APP-068'), de_hoy, sl) is None,
        'si sus versiones estan hoy en dos modelos, no se adivina')
+    # (17/12/2026) El Redmi 17: su ID empezaba como el Xiaomi 17, su SKU no
+    redmi = ('<script id="datos" type="application/json">%s</script>'
+             % json.dumps({'versiones': [{'clave': 'CEL-XIA-17-4G128-BLK-000', 'sku': 'CEL-XIA-REDMI17-4G128-BLK-000'}]}))
+    de_hoy_17 = de_hoy + [{'familia': 'M:CEL-XIA-17', 'versiones': [{'clave': 'CEL-XIA-17-12G512-BLK-000', 'sku': 'CEL-XIA-17-12G512-BLK-000'}]}]
+    sl_17 = dict(sl, **{'M:CEL-XIA-17': 'xiaomi-mi-17'})
+    ok(destino_de_la_vieja(redmi, de_hoy_17, sl_17) is None
+       and destino_de_la_vieja(vieja_con('CEL-XIA-17-8G256-WHT-000'), de_hoy_17, sl_17) == 'xiaomi-mi-17',
+       'la vieja del Redmi 17 (ID CEL-XIA-17-..., SKU CEL-XIA-REDMI17-...) no lleva al Xiaomi 17: manda el SKU')
+    viejo_sku = ('<script id="datos" type="application/json">%s</script>'
+                 % json.dumps({'versiones': [{'clave': 'CEL-APL-17P-512-BLU-SIM', 'sku': 'CEL-APP-068'}]}))
+    ok(destino_de_la_vieja(viejo_sku, de_hoy_17, sl_17) == 'apple-iphone-17-pro',
+       'con un SKU sin forma de SKU (CEL-APP-068) se sigue mirando el ID')
     ok(destino_de_la_vieja(vieja_con('DYS-DYS-V15FLUFFYASPIRADORA-000-000-000'), de_hoy, sl) is None
        and destino_de_la_vieja('<p>sin datos</p>', de_hoy, sl) is None,
        'un modelo que de verdad no esta (o una pagina sin datos) queda sin stock, como siempre')

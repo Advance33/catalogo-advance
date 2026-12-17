@@ -165,13 +165,16 @@ async function correrPruebas(){
      dos huecos que hay son historicos y se quedan para siempre porque los
      numeros no se reusan: el AT-0500 (se entrego el 11/09 y el producto no
      quedo) y el AT-0509 (el +1 de mas de altas-catalogo del 14/09). Uno
-     nuevo es un salto. */
+     nuevo es un salto. El AT-0662 (17/12/2026) tampoco se usa: ADVAPP se lo
+     dio el 12/11 a la MacBook Pro M5 Pro 14" 24/1TB Space Black, que ya era
+     AT-0443, y sql/309 de ADVAPP se lo saco. Estuvo un mes en ADVAPP (listas,
+     ventas): darselo a otro producto mezclaria los dos. */
   const nums = [...new Set(maestro.map(f => f.CODIGO).filter(c => /^AT-\d{4}$/.test(c))
                                   .map(c => parseInt(c.slice(3), 10)))].sort((a, b) => a - b);
   const alto = nums[nums.length - 1] || 0;
   const at = n => 'AT-' + String(n).padStart(4, '0');
   const hay = new Set(nums);
-  const HISTORICOS = new Set([500, 509]);
+  const HISTORICOS = new Set([500, 509, 662]);
   const huecos = [];
   for(let n = 1; n <= alto; n++) if(!hay.has(n) && !HISTORICOS.has(n)) huecos.push(n);
   ok(huecos.length === 0, 'la numeracion de productos no tiene huecos nuevos',

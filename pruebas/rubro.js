@@ -39,9 +39,12 @@ function correrPruebas(){
   ok(cab().querySelector('h2').textContent === plural('Celular'), 'con el nombre del rubro', cab().querySelector('h2').textContent);
   ok($('count').textContent.startsWith(cel.length + ' producto'), 'la cantidad es la del rubro',
      $('count').textContent + ' / ' + cel.length);
-  const precios = cel.map(m => m.precio).filter(x => x !== null && x > 0);
-  ok(cab().querySelector('.rc-tit p').textContent.includes('Desde USD ' + plata(Math.min(...precios))),
-     'y el "desde" es el precio mas bajo del rubro', cab().querySelector('.rc-tit p').textContent);
+  // Sólo lo que tiene stock (D15 B, 13/10/2026): lo agotado no muestra precio.
+  // La prueba es del 15/09 y pasaba porque el más barato tenía stock.
+  const precios = cel.filter(m => m.stock).map(m => m.precio).filter(x => x !== null && x > 0);
+  const desde = cab().querySelector('.rc-tit p').textContent;
+  ok(precios.length ? desde.includes('Desde USD ' + plata(Math.min(...precios))) : !desde.includes('Desde USD'),
+     'y el "desde" es el precio mas bajo del rubro (sin stock, no hay "desde")', desde);
   const img = cab().querySelector('.rc-foto img');
   ok(img && cel.some(m => m.imagen === img.getAttribute('src')), 'la foto es de un producto del rubro');
 

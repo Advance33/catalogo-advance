@@ -8,6 +8,7 @@
 4b2916b95426b521b8d51c8bd75e7ac1  AT-0003-02.jpg                     # mirada
 dafef65bbd2e2dd65facdc2b4e6b5c10  AT-0004-01.jpg                     # mirada
 3cf890ff60e281d881cbfbe420758221  AT-0005-01.jpg                     # mirada
+a520419a5f5d3196ae1dbe1c4e4f183e  AT-0005-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Magic Keyboard iPad Air M3/M4 11" Inglés (Black) · White)
 151ba80898833451265049a529304ed9  AT-0006-01.jpg                     # mirada
 b12a64a1c48bf1174a7014a74223e553  AT-0006-02.jpg                     # mirada
 89c6a3f335f063d4180aa6ed6563fa58  AT-0007-01.jpg                     # mirada
@@ -183,10 +184,12 @@ eadcd74b793651f7c3c799afe166d971  AT-0098-01.jpg                     # mirada
 c1851e4e48a461a8fd8aee5a9377c5f2  AT-0098-03.jpg                     # mirada
 eadcd74b793651f7c3c799afe166d971  AT-0099-01.jpg                     # mirada
 74b179a02be9aafb3fc6c30d8861a087  AT-0099-02.jpg                     # mirada
+12c642d6786ca454a91dd437f02e73d2  AT-0099-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Galaxy S26 FE 8/512GB (Graphite/Blueberry) · Black)
 89264745b308616e9691cda332214411  AT-0100-01.jpg                     # mirada
 3fb20c99c4e1c391fdf0b7c5169b6b7b  AT-0101-01.jpg                     # mirada
 56a0e469f1909e24cc7ed7582f3f6a9a  AT-0101-02.jpg                     # mirada
 7657fc951808e791f62a975b2e885526  AT-0101-03.jpg                     # mirada
+1a0dbb8eb681b588407d7764d5b7c555  AT-0101-04.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Galaxy S26 Plus 512GB 5G (Black/Skyblue/Violet) · White)
 f3ded955be0d91a657d22d301fb9ddf3  AT-0102-01.jpg                     # mirada
 307c523ae916ddaf463bbd3a87e7f2a0  AT-0102-02.jpg                     # mirada
 a2cc2c1892ac96597feb4c6b6871269c  AT-0102-03.jpg                     # mirada
@@ -203,6 +206,7 @@ a2cc2c1892ac96597feb4c6b6871269c  AT-0103-01.jpg                     # mirada
 3313fc0ae36a62fa0f06982009b1359f  AT-0106-03.jpg                     # mirada
 960e9c55c59d4a3b5c8f93f8719ca59f  AT-0107-01.jpg                     # mirada
 22e059924730004030958838f10000c2  AT-0107-02.jpg                     # mirada
+95b2db6d3c1a026c94fe3f235182710d  AT-0107-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Galaxy Z Fold 8 Ultra 256GB · Violet)
 22e059924730004030958838f10000c2  AT-0108-01.jpg                     # mirada
 ec1fec505e80082a37731b1f2712a9c2  AT-0108-02.jpg                     # mirada
 960e9c55c59d4a3b5c8f93f8719ca59f  AT-0108-03.jpg                     # mirada
@@ -211,9 +215,18 @@ ec1fec505e80082a37731b1f2712a9c2  AT-0108-02.jpg                     # mirada
 d29e76dad1fd720f68ec424acad06faf  AT-0110-01.jpg                     # mirada
 a056738bd2f40028d8125908006799e2  AT-0111-01.jpg                     # mirada
 af9bdc437f646b9c7982675fd5f182ae  AT-0112-01.jpg                     # mirada
+d1a655543087c30bb22aa23628b4dd42  AT-0112-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Poco X8 Pro 8/256GB 5G (Green) · Black)
+825ef6eb3c848bbd2eaf3aaee1fafcc7  AT-0112-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Poco X8 Pro 8/256GB 5G (Green) · White)
+632e278881029791f18b942e118c1aa7  AT-0112-04.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Poco X8 Pro 8/256GB 5G (Green) · Yellow)
 af9bdc437f646b9c7982675fd5f182ae  AT-0113-01.jpg                     # mirada
+0f1389689ae051628c2e3151afa7751f  AT-0113-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Poco X8 Pro 8/512GB 5G (Green) · Black)
 5df22756cf887653b9d6df31401d528c  AT-0114-01.jpg                     # mirada
+674c398483935a8ac54855cd63408e78  AT-0114-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Poco X8 Pro Max 12/256GB 5G (White) · Blue)
+6e45e343cf06f567de034b84ba832d0f  AT-0114-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Poco X8 Pro Max 12/256GB 5G (White) · Black)
+d3beae41843c7a56da31af57b804e6cc  AT-0114-04.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Poco X8 Pro Max 12/256GB 5G (White) · Orange)
 ab3fabd8adfcca9b8d187097f7b7d921  AT-0115-01.jpg                     # mirada
+221e22a4641ee61117da3b8a1b8d504f  AT-0115-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Poco X8 Pro Max 12/512GB 5G (Blue) · Black)
+59024f81a6f9990263e438f9a215a812  AT-0115-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Poco X8 Pro Max 12/512GB 5G (Blue) · Orange)
 34e7361e7ea206ab26757b5242fb8569  AT-0116-01.jpg                     # mirada
 cd601a808d95302c8ac1849a33d098a8  AT-0116-02.jpg                     # mirada
 66c7a32d54dcbf4d98f55a4cda907181  AT-0117-01.jpg                     # mirada
@@ -225,6 +238,7 @@ f1344e9dcef7521f44b5ece5d98e6d7f  AT-0117-03.jpg                     # mirada
 791b97c1fc8ee133aafc03ac2cdb5dff  AT-0120-01.jpg                     # mirada
 ff03be42407c1a72b1ea059ea5b76460  AT-0121-01.jpg                     # mirada
 7a8f09f8103643a2744de0b9a6768243  AT-0121-02.jpg                     # mirada
+5c4fbe20c16843aaa187265de0ad9ca1  AT-0121-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Redmi Note 15 Pro Plus 12/512GB 5G (Blue) · Brown)
 8e4d01b2ed9440e3ef033038bc2cb412  AT-0122-01.jpg                     # mirada
 0284caeb3ef51cbdd39e9c7a6e7d811b  AT-0122-02.jpg                     # mirada
 afae97b732eaa440d7877c91256f6029  AT-0122-03.jpg                     # mirada
@@ -282,7 +296,7 @@ b1a0ccd0d5d2a2de58e4c170b1501b7e  AT-0169.jpg                        # mirada
 4dea32a02ec7b1ec27e371299fb07109  AT-0170.jpg                        # mirada (oficial de Nikon, ZR solo el cuerpo, 19/10/2026)
 c973f66d3cc66d5d3717ac0efd690dbd  AT-0171.jpg                        # mirada
 0a55dc783124899c901c627f1446a154  AT-0172.jpg                        # mirada
-2fe4625f1b765f738a3bef857bac31c0  AT-0173.jpg                        # mirada
+2fe4625f1b765f738a3bef857bac31c0  AT-0173-01.jpg                     # mirada (era AT-0173.jpg: el 17/12 el producto estrena colores, Black = -01)
 4f96f23d843366078a5388239d179f3e  AT-0174-01.jpg                     # mirada
 84e65ec9d9ad1ef816ed5f75d6456cf1  AT-0175.jpg                        # mirada
 09c18e903bf5e58247b10b94c94f831f  AT-0176.jpg                        # mirada
@@ -648,6 +662,7 @@ d2c99849db2a86d9bb4190d5562faae8  AT-0470-01.jpg                     # mirada
 846029a8ce6ac4e256e4e1888f5c7c0f  AT-0472-01.jpg                     # mirada
 8925c5e8304dfa69e4a46e9af9cc69de  AT-0472-02.jpg                     # mirada
 565711eb08e622f2df80ef8049c9459b  AT-0472-03.jpg                     # mirada
+941c4c8df1276e2cef835e8d7480e828  AT-0472-04.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: iPad Air 13" M4 128GB (Blue) · Purple)
 8925c5e8304dfa69e4a46e9af9cc69de  AT-0473-01.jpg                     # mirada
 565711eb08e622f2df80ef8049c9459b  AT-0473-02.jpg                     # mirada
 846029a8ce6ac4e256e4e1888f5c7c0f  AT-0473-03.jpg                     # mirada
@@ -661,7 +676,7 @@ b4180a5ed455aa3474de539b40024f7b  AT-0475-03.jpg                     # mirada (l
 df8c2b5f1128a367f9ac03ab8d6e870e  AT-0475-04.jpg                     # mirada (oficial de Apple, ipad-mini-select-wifi-blue-202410, el iPad mini A17 Pro Blue, 03/11/2026)
 56acf9f2a14130b4d7457ae94e948c46  AT-0476-01.jpg                     # mirada
 56acf9f2a14130b4d7457ae94e948c46  AT-0477-01.jpg                     # mirada
-56acf9f2a14130b4d7457ae94e948c46  AT-0478.jpg                        # mirada
+56acf9f2a14130b4d7457ae94e948c46  AT-0478-01.jpg                     # mirada (era AT-0478.jpg: el 17/12 el producto estrena colores, Space Black = -01)
 56acf9f2a14130b4d7457ae94e948c46  AT-0479-01.jpg                     # mirada
 7c7a20a73c2de42c6b8041f582fe6c2a  AT-0479-02.jpg                     # mirada
 56acf9f2a14130b4d7457ae94e948c46  AT-0480-01.jpg                     # mirada
@@ -726,6 +741,7 @@ a51bcb0e01fe115ce0c894961c70d409  AT-0519.jpg                        # mirada
 b13beaded2d8f80b2f8243ae41874bbb  AT-0521-01.jpg                     # mirada
 eef2f653e3d39e386d3d414b02578b6d  AT-0521-02.jpg                     # mirada
 59ab47dd9f42c3e1f08a6d13f794fc2f  AT-0521-03.jpg                     # mirada
+8a029cbc63bdd6dcd9834cea2ad7d7e1  AT-0521-04.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPhone Air 256GB (Skyblue) · Gold)
 8cf7e875b00923c41c79ce18ab59e204  AT-0522-01.jpg                     # mirada
 f9f769b06336e23f50ad593bfadeb782  AT-0522-02.jpg                     # mirada
 22423681fc1303d16d71335e4fd131c9  AT-0523-01.jpg                     # mirada
@@ -827,6 +843,7 @@ d2c99849db2a86d9bb4190d5562faae8  AT-0578-01.jpg                     # mirada
 22e059924730004030958838f10000c2  AT-0579-01.jpg                     # mirada
 1304da26dd0d0b89005652dc77b98b0a  AT-0580-01.jpg                     # mirada
 98f4be91b799fb55d6e0bf5b34352431  AT-0580-02.jpg                     # mirada
+c06aefc05e6371a0d2350197c6fa33cf  AT-0580-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Galaxy Z Flip 8 256GB (Cream/Graphite) · Pink)
 307c523ae916ddaf463bbd3a87e7f2a0  AT-0581-01.jpg                     # mirada
 942e7244056efe90372a174ee283564d  AT-0582-01.jpg                     # mirada
 5878cd8c4ed95044d440d7adc75a9c19  AT-0583-01.jpg                     # mirada
@@ -868,16 +885,20 @@ a654880830ca8d8df6e24e2d24008842  AT-0608-01.jpg                     # mirada 20
 4bcdcaffb2c71f2de0698d0d03578695  AT-0086-04.jpg                     # mirada 20/10: oficial del fabricante (via images.samsung.com), la misma que ADVAPP tiene para CEL-SAM-A56-12G256-GRY-000
 c174a3f0231b6e00852a996582c7814e  AT-0614-02.jpg                     # mirada (la de ADVAPP: S20+ Cosmic Gray de frente, samsung.com Paraguay; sólo se ve el marco, confianza media, 05/11/2026)
 95ed9e99765cee869fb2d880212eb283  AT-0615-01.jpg                     # mirada 20/10: oficial del fabricante (via images.samsung.com), la misma que ADVAPP tiene para CEL-SAM-S25-12G256-MNT-000
+6ee7b0417e574e9e29f41d42c82d4bec  AT-0615-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Samsung Galaxy S25 12/256GB (Mint) · Icyblue)
 646074a36d1cbebd687b09d2b2ca9960  AT-0616-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-17-12G512-BLK-000
 67bafb514118184041e86594587ffc2e  AT-0617-01.jpg                     # mirada 20/10: oficial del fabricante (via i02.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-17-4G128-BLK-000
 eea924be072cb9bf344b6726cf7c0ce6  AT-0618-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-17T-12G256-BLK-000
 211645481b02e29e6ad861db44568e2a  AT-0619-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-17T-12G512-VIO-000
+a7353fce13d07a8c5432667ea68510a7  AT-0619-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi 17T 12/512GB (Violet) · Black)
 3ffe1303ac7deb3091693e45a08d7dbf  AT-0620.jpg                        # mirada (la de ADVAPP: Xiaomi 17T Pro Black de mi.com uk; la fila no dice color, confianza media, 05/11/2026)
 3ffe1303ac7deb3091693e45a08d7dbf  AT-0621-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-17TPRO-12G512-BLK-000
 028226e909e62ad802966394a3b3f5db  AT-0621-02.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-17TPRO-12G512-VIO-000
+8a8595e187bf3e97fe91290e32e3b857  AT-0621-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi 17T Pro 12/512GB (Black) · Blue)
 2d3ddbe16aa5cf3a9febe1ad7cee47eb  AT-0622-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-17ULTRA-16G512-BLK-000
 80de5164f35aa0a229111aae7404baae  AT-0622-02.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-17ULTRA-16G512-WHT-000
 6fe2c7a428b9fa854e6b3d704f9afe0c  AT-0623-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-MI15TPRO-12G512-BLK-000
+ebe665dcee6339af9c9e994b70295896  AT-0623-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi 15T Pro 12/512GB (Black) · Gold)
 9ade4d84408fe0ec243a485f4b5c2068  AT-0624-01.jpg                     # mirada 20/10: oficial del fabricante (via i02.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-NOTE17-4G128-BLK-000
 ff0d2ed5eac9900cff2dee7db723f2fc  AT-0624-02.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-NOTE17-4G128-SKY-000
 9ade4d84408fe0ec243a485f4b5c2068  AT-0625-01.jpg                     # mirada 20/10: oficial del fabricante (via i02.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-NOTE17-6G256-BLK-000
@@ -900,11 +921,15 @@ d2ca037ccfca915a80e5cfa3d7b14eb7  AT-0634-03.jpg                     # mirada 20
 0877ab21d9651ca9adfb877372ff6712  AT-0635-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-POCOX7PRO-12G512-GRN-000
 0877ab21d9651ca9adfb877372ff6712  AT-0636-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-POCOX7PRO-8G256-GRN-000
 af9bdc437f646b9c7982675fd5f182ae  AT-0637-01.jpg                     # mirada 20/10: copia de AT-0112-01.jpg (otra memoria del Poco X8 Pro Green)
+d1a655543087c30bb22aa23628b4dd42  AT-0637-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Poco X8 Pro 5G 12/512GB (Green) · Black)
+825ef6eb3c848bbd2eaf3aaee1fafcc7  AT-0637-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Poco X8 Pro 5G 12/512GB (Green) · White)
 7759dcb3bc5bb5fecfcac1de19531aa4  AT-0638-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-REDMI15C-8G256-BLU-000
 7cf63b1e6b36df92a9acf127f93f80e3  AT-0118-02.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-REDMINOTE15-8G256-BLU-000
+66c1ad43a9556c08a242106168cf03aa  AT-0638-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Redmi 15C 8/256GB (Blue) · Green)
 46a4a47125ab29d2753cb1cf891fe976  AT-0639-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-REDMINOTE15PRO-8G256-BLU-5G
 7fb29669b0f2749b37a293bb23ea946f  AT-0640-01.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-REDMINOTE15PRO-8G512-BLK-5G
 46a4a47125ab29d2753cb1cf891fe976  AT-0640-02.jpg                     # mirada 20/10: oficial del fabricante (via i05.appmifile.com), la misma que ADVAPP tiene para CEL-XIA-REDMINOTE15PRO-8G512-BLU-5G
+7ce9ece3b4af8ee36837c6509144b342  AT-0640-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Redmi Note 15 Pro 5G 8/512GB (Black) · Purple)
 27eb18ffc0df1042b2d423b930740883  AT-0641-01.jpg                     # mirada 20/10: oficial del fabricante (via store.storeimages.cdn-apple.com), la misma que ADVAPP tiene para DSK-APL-IMAC24M4-24G512-BLU-000-EN
 e1492d0242c08404aae96697f8a5d6e1  AT-0642.jpg                        # mirada 20/10: copia de AT-0584.jpg (el Mac mini es igual por fuera (plata, unico color))
 d0fe76948a8d0b9109ffa3b772cf362c  AT-0643.jpg                        # mirada 20/10: oficial del fabricante (via i1.adis.ws), la misma que ADVAPP tiene para LEN-CAN-50F18STM-000-000-CANEF
@@ -922,6 +947,7 @@ c9330fde1d29891aa45d98021dd435f7  AT-0649-01.jpg                     # mirada 20
 b6bbc6111b0a5ea1d42a7ab610e921df  AT-0654.jpg                        # mirada 22/10: oficial de Apple, Thunderbolt 3 (USB-C) 0,8 m (MQ4H2), la misma que ADVAPP tiene para ACA-APL-CABLE-000-000-TB308M (fuentes.tsv)
 60d5397f2cce3cad521a3c417c97fe60  AT-0655-01.jpg                     # mirada 22/10: copia de AT-0647-01, la misma notebook Dell 15 DC15250 Carbon Black con otra memoria (no se ve)
 5957c59ec081d16e5919d29b74a39435  AT-0466-04.jpg                     # mirada 22/10: copia de AT-0467-04, el mismo iPad 11 A16 Pink con otra memoria (no se ve)
+8189877a09f7e82ebe6620c8244c7e29  AT-0655-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Dell 15 DC15250 i7-1355U 8GB 512GB (Carbon Black)
 2b1277092c00e839917b6de7adf639d0  AT-0656-01.jpg                     # mirada (la de ADVAPP: galería oficial moto g17 power, Blueberry (PANTONE Evening Blue), 05/11/2026)
 3a075cb9a69eb7b7e36bce94b587c176  AT-0656-02.jpg                     # mirada (la de ADVAPP: galería oficial moto g17 power, Sky Blue (PANTONE Alaskan Blue), 05/11/2026)
 a654880830ca8d8df6e24e2d24008842  AT-0657-01.jpg                     # mirada (la de ADVAPP: moto g56 Black Oyster de motorola.com.ar, la misma de AT-0608-01 (12/256GB), 05/11/2026)
@@ -929,3 +955,125 @@ a654880830ca8d8df6e24e2d24008842  AT-0657-01.jpg                     # mirada (l
 13f6fd0f3b41b57680c5817349d8755f  AT-0659.jpg                        # mirada (la de ADVAPP: render de Canon de la EOS R8, sólo cuerpo, 05/11/2026)
 84430ccca8517eab5c61b10e7184b524  AT-0660-01.jpg                     # mirada (la de ADVAPP: canon.co.uk, RF 100-500mm blanco con su pie de trípode, 05/11/2026)
 72e7c3f0f9d71c3c8ba2a12cf17a6a25  AT-0661.jpg                        # mirada (la de ADVAPP: dell.com, Latitude 14 5440 gris (único color), 05/11/2026)
+32cfc9f639635d73e76c6dcc9074f22a  AT-0663.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple Magic Keyboard con Touch ID USB-C)
+9e41d2818cd2bf45d98ab1f87449cebc  AT-0664-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple Magic Keyboard iPad Pro 12.9" (Black))
+8cd3be291313a005470f1d46773002b3  AT-0665-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: AirPods Max 2 (Blue))
+7284ad55f8ba0ae18991e314ed6766a6  AT-0665-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: AirPods Max 2 (Blue) · Midnight)
+52aa284e4cc80ba4bace2cf5e9aac3a3  AT-0665-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: AirPods Max 2 (Blue) · Starlight)
+8337919a6e0c9f6cd05e3f6c785316d6  AT-0666.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Canon EOS R100 Kit 18-45)
+5be3827ed5368a8582a313c1390df09e  AT-0667.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Canon EOS R8 Mark II Kit 24-50 F/4.5-6.3 IS STM)
+92b57530981671d99096aa79b9fb3ac9  AT-0668.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Nikon Coolpix P1100)
+df58756f4a87497deabff5e2dd9f4daa  AT-0669.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Nikon Z50 II Body)
+da3d88018d6f9b5660bc181f8d682f89  AT-0670.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Nikon Z5 II Body)
+ca2d0020021e258cba9f963912d320a8  AT-0671.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Nikon Z5 II Kit 24-70)
+83ad77f749d3ae6d2f88be290b9123a1  AT-0672.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Z6 II Body (Español))
+367ffb9daab370c5e217678f061567c0  AT-0673.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Nikon Z6 II Kit 24-70)
+e879d262cbd6c04468d85adf86c3c766  AT-0674.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Nikon Z6 III Body)
+a397e05b02f349aee2f4bb964af57bac  AT-0675.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Sony Alfa 6400 Body)
+459f31e80151393bbca21c8c76bfef2f  AT-0676.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Sony FX5 Cinema Body)
+99ae947dfa232185eecceae4a5e30c90  AT-0677-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: iPhone 17 256GB Sim (Sage))
+106c1c8648bbdb6b5687a67446e4ca7b  AT-0678-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: iPhone Air 512GB E-Sim (Black))
+844746f709621e61c005a91fe23134ec  AT-0679-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPhone 18 Pro 2TB E-Sim (Glacier))
+9bf6c609eae041693cce6f799c5a07f0  AT-0679-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPhone 18 Pro 2TB E-Sim (Glacier) · Silver)
+28951c51f1ace9c4197fcedcc26d9290  AT-0680-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPhone Duo 1TB (Night Sky))
+28951c51f1ace9c4197fcedcc26d9290  AT-0681-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPhone Duo 256GB (Night Sky))
+c80f5227b939449d4e9fd5ec465b4111  AT-0682-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPhone Duo 2TB (White))
+28951c51f1ace9c4197fcedcc26d9290  AT-0683-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPhone Duo 512GB (Night Sky))
+c80f5227b939449d4e9fd5ec465b4111  AT-0683-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPhone Duo 512GB (Night Sky) · Star White)
+15a3de10725a6261075b01e6bd8b86e3  AT-0684.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Motorola Edge 60 Pro 12/512GB 5G)
+9f3c0008c4451e369950307b63d6e38b  AT-0685-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Motorola Edge 70 Fusion 8/512GB 5G (Silhouette))
+4d4928819ddf2a421fff73d80f2d6aa1  AT-0687-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Redmi Note 17 Pro 5G 8/256GB (Blue))
+4f91af35d3a4abfc242aae100c11aa6f  AT-0687-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Redmi Note 17 Pro 5G 8/256GB (Blue) · Orange)
+022a44d14a46686a93f168f56ceb0f28  AT-0687-03.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Redmi Note 17 Pro 5G 8/256GB (Blue) · Purple)
+4d4928819ddf2a421fff73d80f2d6aa1  AT-0688-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Redmi Note 17 Pro 5G 8/512GB (Blue))
+4f91af35d3a4abfc242aae100c11aa6f  AT-0688-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Redmi Note 17 Pro 5G 8/512GB (Blue) · Orange)
+f18f9c4c8e1deb23a220e7dd88d9c41a  AT-0689-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Redmi Note 17 Pro Max 5G 8/256GB (Black))
+aff0fb72bf1a2600f18baa9c34021457  AT-0689-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Redmi Note 17 Pro Max 5G 8/256GB (Black) · Green)
+b2ad1177a9f825d6b1ea313a35b39b09  AT-0690-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Redmi Note 17 Pro Max 5G 8/512GB (Black))
+e754cdf8ee88fe0ea8173d0c0d58aa41  AT-0691-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Poco C95 Pro 6/128GB (Black))
+7292c7757c2292f87a829e22e604c700  AT-0691-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Poco C95 Pro 6/128GB (Black) · Green)
+e754cdf8ee88fe0ea8173d0c0d58aa41  AT-0692-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Poco C95 Pro 8/256GB (Black))
+407e55738be3799862c497ee863769ab  AT-0693-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Xiaomi Poco X8 12/256GB (White))
+37a21994575a9dba0048738d95f4ce4c  AT-0694-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Redmi Note 15 Pro Plus 5G 12/256GB (Blue))
+602f98445caafd2baf7d29ea79f0aed2  AT-0695.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple Mac Mini M6 24GB 1TB)
+602f98445caafd2baf7d29ea79f0aed2  AT-0696.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple Mac Mini M6 24GB 512GB)
+850a49154ded6ba1de1a6f113fcf3a23  AT-0697.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Nikon Z 100-400mm F/4.5-5.6 VR)
+38d025d9ef4fc7a3e21badbf26da235d  AT-0698.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Sigma 18-50mm F/2.8 DC DN Contemporary Canon RF)
+7caa945d0ee7b992b182d9185e2a8c92  AT-0699.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Sigma 18-50mm F/2.8 DC DN Contemporary Sony)
+6bcb8c3e72059ea882f70de3a75c8124  AT-0700.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Tamron 150-500mm F/5-6.7 Di III VC VXD Nikon Z)
+8dcb9158016c007abc32742f18fe3695  AT-0701-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Acer A15-51M-987E i9-13900H 16GB 512GB (Gray))
+190f6f90d638ee53789f1631fe1baf80  AT-0702-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Acer Aspire 16 AI A16-52MT-78LQ Core Ultra 7 16G)
+bb49fa6c9cda8441a153cee5aa2fcaf1  AT-0703.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Acer Aspire AI 14 16GB 1TB)
+c32ae164f65d9e8a5ebe6e9ad2ff5ddc  AT-0704-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Acer Aspire Ai A14-52MT-94H5 Core Ultra 9 32GB 1)
+5572a65a191eb303a345b40546d2eb3b  AT-0705.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Acer Aspire Go 15 16GB 512GB)
+eedef09bfb6183bd603805f137005516  AT-0706-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Acer Nitro ANV15-52-586Z i5-13420H 8GB 512GB (Bl)
+eedef09bfb6183bd603805f137005516  AT-0707-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Acer Nitro V15 ANV15-52-74SD i7-13620H 16GB 512G)
+6ff53e414996ef4c881568308c446b1e  AT-0708-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Acer Nitro V16S AI ANV16S-41-R2AJ Ryzen 7 32GB 1)
+d20c6d823a1a8dc0d3eeb3ddfcb0457e  AT-0709-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MacBook Pro M6 14" 16GB/1TB (Space Black))
+d20c6d823a1a8dc0d3eeb3ddfcb0457e  AT-0710-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MacBook Pro M6 14" 32GB/1TB (Space Black))
+7ae0af0abd404a1ada2b2949ce869601  AT-0711-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MacBook Air M5 13.6" 16GB/512GB (Starlight))
+b68b0478b76edd5c0d649b5532af349c  AT-0712-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MacBook Pro M5 14" 24GB/2TB (Space Black))
+921ccd5f00bbf990e4c67b0be90f46a0  AT-0712-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MacBook Pro M5 14" 24GB/2TB (Space Black) · Silver)
+d20c6d823a1a8dc0d3eeb3ddfcb0457e  AT-0713.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MacBook Pro M5 Max 14" 48GB/2TB)
+76193252344fc50207c71ebf1df59b30  AT-0714.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus F1504VAP Core 7 8GB 512GB)
+3214f4773f741b453ccf611dea9d943f  AT-0715.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus ROG Strix G16 G615JPR-AS96 i9-14900HX 32GB )
+41c751b31fc45b36721908297adb13bc  AT-0716-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus ROG Strix G16 Ryzen 9 16GB 1TB (Gray))
+0f4807f805e023aabecb11d4ce5ccc1d  AT-0717-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus TUF A16 FA608PM-MB94 Ryzen 9 16GB 1TB (Gray)
+0f4807f805e023aabecb11d4ce5ccc1d  AT-0718-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus TUF A16 FA608PM-MB94 Ryzen 9 32GB 1TB (Jaeg)
+8a6ac35f5a668ecfa14d50913aa0ac02  AT-0719-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus V16 V3607VP-IS79 Core 7 32GB 1TB (Black))
+8a860e33235658fcaad89ac654e306d4  AT-0720.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus Vivobook 15 M1502XA-BQ012 Ryzen 7 8GB 512GB)
+76193252344fc50207c71ebf1df59b30  AT-0721-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus Vivobook 15 F1504MA-WB51 Ultra 5 8GB 256GB )
+e1fd208383edcc8d1b2b2a4f0a348cc6  AT-0722.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus Vivobook F1502VA i9-13900H 16GB 1TB)
+e83bb9491800035606b220ed58e66f9e  AT-0723-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus Vivobook M1603QA-R712512 Ryzen 7 12GB 512GB)
+dd4495c8863cd912c23391ad5937f0a8  AT-0724-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus Vivobook F1504MA-SS51 Core 5 8GB 256GB (Blu)
+551abbec74141fcc3453bc00376e9f82  AT-0725-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Asus Zenbook 14 Touch Ryzen 9 16GB 512GB (Gray))
+b4b0ec1ec60f6e6cba79359fd425dc79  AT-0726-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Dell 14 D14260 16GB 512GB (Carbon Black))
+98988c2a266631a5469705ff8b8f55ce  AT-0727.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Dell 15 DC15250 i5-1334U 8GB 512GB)
+ebf672837822fcf049a7c15f968d070f  AT-0728-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Dell Alienware 16GB 512GB (Nova Black))
+269c4a14e97b12712b10c7a0c8600417  AT-0729-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Dell Alienware Aurora 16 16GB 1TB (Blue))
+269c4a14e97b12712b10c7a0c8600417  AT-0730-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Dell Alienware Aurora 16 32GB 1TB (Blue))
+7a1d491391f24b8eff12c04e9d046cc2  AT-0731-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Dell Pro 14 16GB 512GB (Magnetite Black))
+9419bccef2316915fe55269f62ea8e8f  AT-0732-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Dell XPS 13 8GB 512GB (Sky Blue))
+0a67b997c6c31d40629e4be7e2c4d7dd  AT-0733-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Gigabyte A16 CVHI3US864SH i7-13620H 32GB 1TB (Bl)
+e0751f9f9774c9e741922225f5dc5155  AT-0734-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Gigabyte Gaming A16 Pro DXHG4USCC4SH Core 7 32GB)
+105a2aced439ea6bcc141a00ee47984d  AT-0735-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP 14 16GB 512GB (Black))
+7f5e64678c45591f959741aca093a665  AT-0736-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP 15 16GB 512GB (Natural Silver))
+277e1c3c94ee81bf8a704959cd60decb  AT-0737-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP 15t 8GB 256GB (Silver))
+9303779841d6c6df93098b58287520dc  AT-0738-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP 16 2-in-1 8GB 512GB (Gray))
+fd3aa3cf4e227461e285dad1414f99bd  AT-0739.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP EliteBook X G1i 32GB 1TB)
+c4dd6f5b1b9424a6efb3761d4f1ed58e  AT-0740-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP Omen 15 16GB 1TB (Black))
+adab1156a30cea20d03299a655fa6f57  AT-0741-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP Omen 16-an0075cl Core Ultra 9 32GB 1TB (Black)
+f2e87faf9c2396ec55ba6e36a80d282b  AT-0742-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP Omnibook 3 16 16GB 256GB (Silver))
+eabfcf774c2d5bf93bba0187f9a49cab  AT-0743-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP Omnibook 3 17 8GB 512GB (Silver))
+9303779841d6c6df93098b58287520dc  AT-0744-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP Omnibook X Flip 16 16GB 1TB (Eclipse Gray))
+14d31bae86f00d103c3559855e153acf  AT-0745-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP Victus 15 16GB 512GB (Mica Silver))
+14d31bae86f00d103c3559855e153acf  AT-0746-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: HP Victus 15 8GB 512GB (Gray))
+ee937a7f05d82ca5f287efc9014a66fa  AT-0747.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo Core 7 350 16GB 512GB)
+937133dd57d52a730730ac686a166eb4  AT-0748-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo IdeaPad Duet 5 13.3 4GB 128GB (Abyss Blue)
+96eb2d3765bcd2b43d0c572113852b68  AT-0749-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo IdeaPad Slim 3 16GB 512GB (Luna Gray))
+3d655a36bb61bcccf409382a84ce3241  AT-0750-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo IdeaPad Slim 3 15.6 8GB 128GB (Artic Grey)
+82b45bb3e99934faa09af4ec26e235b6  AT-0751-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo IdeaPad Slim 3 15.6 8GB 256GB (Blue))
+82b45bb3e99934faa09af4ec26e235b6  AT-0752-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo IdeaPad Slim 3 15.6 8GB 512GB (Abyss Blue)
+ab62b19ba8989e2b39b29b78c628a44a  AT-0753-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo Legion 5 16GB 1TB (Eclipse Black))
+bb2faa7dc95f1ed6ea35bfd6b2a053b7  AT-0754-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo Legion 5 16GB 512GB (Eclipse Black))
+d052c220d396623efdba63220fe889a0  AT-0755-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo Legion 5 32GB 1TB (Eclipse Black))
+ab59efb0c919bf0c5f587d46b69944c9  AT-0756-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo LOQ 15 16GB 512GB (Luna Gray))
+27e354135c6c5e232bbb02e5ca9a85b4  AT-0757-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo LOQ Essential 15 16GB 512GB (Eclipse Blac)
+27e354135c6c5e232bbb02e5ca9a85b4  AT-0758-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo LOQ Essential 15 32GB 1TB (Eclipse Black))
+a7ff4bbef9a3cc7e1fa35d7173785d6e  AT-0759.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo V14 G4 16GB 512GB)
+01181f4327fe1646480b252dd0dbd8be  AT-0760.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo V15 G5 16GB 1TB)
+a102efb221e473201400c81e5ed1d2fd  AT-0761-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo Yoga 7 16GB 512GB (Seashell))
+a102efb221e473201400c81e5ed1d2fd  AT-0762-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Lenovo Yoga 7a 16GB 1TB (Seashell))
+c2dd7adcce97b563501907cf98e8ec08  AT-0763-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MSI Crosshair 16 i9-14900HX 16GB 512GB (Black))
+eb7e8de683f6fc57f213a865274acd87  AT-0764-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MSI Cyborg 15 Core 7 16GB 1TB (Platinum Gray))
+86e811ffcef6fd24d782032848c272a2  AT-0765-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MSI Cyborg 15 B2HWFKG-006US Ryzen 9 16GB 1TB (Bl)
+e7abf69e2eb534d3b7e1db7ec0467bcf  AT-0766-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MSI Cyborg 17 B2RWFKG-074US Core 7 16GB 1TB (Tra)
+a14489409f6ff8f0eccfeb163ef5d22c  AT-0767-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MSI Pulse 15 B13VFK-2800US i7-13700H 16GB 1TB (B)
+dffbd719fb3b49dd337908e0293e762c  AT-0768-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MSI Thin 15 B13VE-3047 i7-13620H 16GB 1TB (Black)
+86750a8e608e68948941fc00b4687328  AT-0769-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MSI Thin 15 B7VE-214US Ryzen 7 16GB 512GB (Black)
+68f3df1a2bb96789c6a67b6961902122  AT-0770-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: MSI Vector 16 A2XWHG-061US Ultra 7 16GB 512GB (G)
+ad639807614daac991f9a4d30ed5936e  AT-0771-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple Watch Ultra 4 49mm (Black))
+4cb8eabf06de303fe380396bf85b038d  AT-0771-02.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple Watch Ultra 4 49mm (Black) · Natural)
+c38e4c81097ebf345029b6b32eec6b6b  AT-0772-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPad Air M4 13" 512GB (Space Gray))
+b6f618a43e69b7744976f6fa14b3267c  AT-0773.jpg                        # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Apple iPad Pro M5 13" 2TB)
+a431d67b595599665621bfcd582688bc  AT-0774-01.jpg                     # mirada 17/12 (la oficial que tenia ADVAPP, en hoja de contacto: Samsung Galaxy Tab S10 FE Plus 5G 8/128GB (Gray))

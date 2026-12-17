@@ -6727,7 +6727,7 @@ function rasgosDe(p){
   if(cat === 'camara'){
     const tipo = [];
     if(/\binstax\b/.test(nombre)) tipo.push('instantanea');
-    else if(/\b(?:powershot|cyber-?shot|dsc|rx100|zv-?1)\b/.test(nombre)) tipo.push('compacta');
+    else if(/\b(?:powershot|cyber-?shot|dsc|rx100|zv-?1|coolpix)\b/.test(nombre)) tipo.push('compacta');
     else if(marca === 'canon'    && /\beos\s?r(?:p|\d)/.test(nombre)) tipo.push('sin-espejo');
     else if(marca === 'canon'    && /\beos\s?\d{1,4}d\b|\brebel\b/.test(nombre)) tipo.push('reflex');
     else if(marca === 'nikon'    && /\bz\s?(?:\d{1,2}|r|f|fc)\b/.test(nombre)) tipo.push('sin-espejo');

@@ -86,6 +86,7 @@ a:focus-visible,.chip:focus-visible{outline:2px solid var(--acento);outline-offs
 .congelado[hidden]{display:none}
 .congelado b{font-weight:700}
 </style>
+<script src="../../assets/pixel-meta.js" defer></script>
 </head>
 <body>
 <header class="barra"><div class="in">
@@ -120,10 +121,10 @@ a:focus-visible,.chip:focus-visible{outline:2px solid var(--acento);outline-offs
   <b>Advance Tecno</b>
   <span>Av. de los Incas 5150, 1A, CABA · Envíos a todo el país · Atención con cita previa</span>
   <span><a href="https://wa.me/5491168504211" target="_blank" rel="noopener">WhatsApp +54 9 11 6850-4211</a> · <a href="https://maps.app.goo.gl/kzwGpTwUNLkTEwWRA" target="_blank" rel="noopener">Ver en el mapa</a></span>
-  <span><a href="../">Todos los modelos</a> · <a href="../../">Catálogo</a></span>
+  <span><a href="../">Todos los modelos</a> · <a href="../../preguntas/">Preguntas frecuentes</a> · <a href="../../">Catálogo</a></span>
   <span>Precios sujetos a cambio sin previo aviso. Consultá disponibilidad antes de comprar.</span>
 </footer>
-<script id="datos" type="application/json">{"versiones": [{"version": "Estándar", "color": "", "clave": "LEN-CAN-047", "sku": "LEN-CAN-1018F4556STM-000-000-CANEFS", "foto": "fotos/sinfondo/AT-0226.webp", "wa": "https://wa.me/5491168504211?text=Hola!%20Me%20interesa%20el%20Canon%20EF%20S%2010-18mm%20F%2F4.5-5.6%20IS%20STM.%20%C2%BFMe%20pas%C3%A1s%20info%3F", "aviso": "https://wa.me/5491168504211?text=Hola!%20El%20Canon%20EF%20S%2010-18mm%20F%2F4.5-5.6%20IS%20STM%20figura%20sin%20stock.%20%C2%BFMe%20avisan%20cuando%20entre%3F", "waPos": 56, "avisoPos": 44}], "advapp": "https://advapp-blond.vercel.app/api/catalog?resource=tecno-web", "cuotas": 12, "cotizacion": {"tipo": "blue", "recargo": 0, "recargoFijo": 20}, "oferta": {"@type": "AggregateOffer", "priceCurrency": "USD", "url": "https://catalogo.advancetecno.com.ar/producto/canon-ef-s-10-18mm-f-4-5-5-6-is-stm/", "seller": {"@type": "Organization", "name": "Advance Tecno"}, "itemCondition": "https://schema.org/NewCondition"}}</script>
+<script id="datos" type="application/json">{"versiones": [{"version": "Estándar", "color": "", "clave": "LEN-CAN-047", "sku": "LEN-CAN-1018F4556STM-000-000-CANEFS", "foto": "fotos/sinfondo/AT-0226.webp", "wa": "https://wa.me/5491168504211?text=Hola!%20Me%20interesa%20el%20Canon%20EF%20S%2010-18mm%20F%2F4.5-5.6%20IS%20STM.%20%C2%BFMe%20pas%C3%A1s%20info%3F", "aviso": "https://wa.me/5491168504211?text=Hola!%20El%20Canon%20EF%20S%2010-18mm%20F%2F4.5-5.6%20IS%20STM%20figura%20sin%20stock.%20%C2%BFMe%20avisan%20cuando%20entre%3F", "waPos": 56, "avisoPos": 44}], "advapp": "https://advapp-blond.vercel.app/api/catalog?resource=tecno-web", "cuotas": 12, "cotizacion": {"tipo": "blue", "recargo": 0, "recargoFijo": 20}, "oferta": {"@type": "AggregateOffer", "priceCurrency": "USD", "url": "https://catalogo.advancetecno.com.ar/producto/canon-ef-s-10-18mm-f-4-5-5-6-is-stm/", "seller": {"@type": "Organization", "name": "Advance Tecno"}, "itemCondition": "https://schema.org/NewCondition"}, "registro": "https://advapp-blond.vercel.app/api/catalog?resource=eventos-web"}</script>
 <script>
 (() => {
   const D = JSON.parse(document.getElementById('datos').textContent);
@@ -139,6 +140,23 @@ a:focus-visible,.chip:focus-visible{outline:2px solid var(--acento);outline-offs
     try{
       const t = decodeURIComponent(link.slice(i + 6));
       return link.slice(0, i + 6) + encodeURIComponent(t.slice(0, pos) + ' (USD ' + plata(precio) + ')' + t.slice(pos));
+    }catch(e){ return link; }
+  };
+  // «Te vi en Google» (Benja, 24/11/2026, prueba de avisos de diciembre): al que
+  // llegó por un aviso de Google el mensaje le dice que nos vio ahí, así el
+  // vendedor sabe qué ventas trajo el aviso. Va después del precio (el lugar del
+  // precio se cuenta sobre el mensaje sin marca). deGoogle se decide abajo, con
+  // la pauta; el bot saca la frase antes de buscar el producto (chatsell ADR-161).
+  // Desde el 26/11 va en negrita de WhatsApp (*…*) para que resalte: el bot la saca
+  // igual (ADR-162) y ADVAPP la muestra en negrita.
+  let deGoogle = false;
+  const conMarca = (link) => {
+    const i = String(link || '').indexOf('?text=');
+    if(!deGoogle || i < 0) return link;
+    try{
+      const t = decodeURIComponent(link.slice(i + 6));
+      if(/te vi en google/i.test(t)) return link;
+      return link.slice(0, i + 6) + encodeURIComponent(/^Hola!\s*/.test(t) ? t.replace(/^Hola!\s*/, 'Hola! *Te vi en Google.* ') : '*Te vi en Google.* ' + t);
     }catch(e){ return link; }
   };
   // vivo: ya llegó lo de ADVAPP; antes (o si no llega) no se dice precio ni stock
@@ -166,7 +184,7 @@ a:focus-visible,.chip:focus-visible{outline:2px solid var(--acento);outline-offs
     const wa = document.querySelector('a.wa');
     const sin = vivo && !x.stock;
     const precio = vivo ? x.precio : null;
-    if(wa && (x.wa || x.aviso)){ wa.href = (sin ? conPrecio(x.aviso, x.avisoPos, precio) : conPrecio(x.wa, x.waPos, precio)) || x.wa; wa.textContent = sin ? 'Avisame cuando entre' : 'Consultar por WhatsApp'; }
+    if(wa && (x.wa || x.aviso)){ wa.href = conMarca((sin ? conPrecio(x.aviso, x.avisoPos, precio) : conPrecio(x.wa, x.waPos, precio)) || x.wa); wa.textContent = sin ? 'Avisame cuando entre' : 'Consultar por WhatsApp'; }
     const caja = $('precio');
     if(vivo && x.stock && x.precio){
       caja.className = 'precio';
@@ -243,6 +261,107 @@ a:focus-visible,.chip:focus-visible{outline:2px solid var(--acento);outline-offs
       if(final > 0){ tc = final; pintar(); }
     }).catch(() => {});
   }
+  /* De dónde llegó (12/11/2026, buscadores con IA): la página anota UNA vez,
+     en el registro de la portada (MEDICION-ADVAPP.txt), el sitio del que vino
+     la persona, para contar cuántos llegan desde ChatGPT, Perplexity, Google...
+     Con la misma visita de la portada (sessionStorage): si después toca "Ver
+     en el catálogo", se sabe de dónde venía. Con Do Not Track, nada; si algo
+     falla, nada. Sin D.registro (la medición apagada), nada. */
+  // El nombre de la página: el último tramo de la dirección, sin el index.html
+  const pagina = location.pathname.split('/').filter((x) => x && x !== 'index.html').pop() || '';
+  let visita = '';
+  const anotar = (evento) => {
+    try{
+      if(!D.registro || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
+      if(!visita){
+        try{ visita = sessionStorage.getItem('advtecno.visita') || crypto.randomUUID(); sessionStorage.setItem('advtecno.visita', visita); }
+        catch(e){ visita = String(Math.random()).slice(2) + Date.now().toString(36); }
+      }
+      const cuerpo = JSON.stringify({ v: 1, sitio: 'tecno-web', visita,
+        eventos: [Object.assign({}, evento, { pagina, ms: Math.round(performance.now()) })] });
+      // Como la portada: sendBeacon y, si no está o no lo toma, fetch con keepalive
+      if(navigator.sendBeacon && navigator.sendBeacon(D.registro, new Blob([cuerpo], { type: 'text/plain;charset=UTF-8' }))) return;
+      fetch(D.registro, { method: 'POST', body: cuerpo, keepalive: true,
+                          headers: { 'Content-Type': 'text/plain;charset=UTF-8' } }).catch(() => {});
+    }catch(e){}
+  };
+  /* Si llegó tocando un aviso pago (13/11/2026, Benja: «dale con la
+     medición»): un clic pago de Google y uno gratis llegaban los dos como
+     "www.google.com". Google le agrega a la dirección gclid (gbraid o wbraid
+     en iPhone) y gad_source; cualquier otra pauta se marca a mano en el link
+     del aviso, con utm_medium=cpc (o cualquier medio pago: paid_social, cpm,
+     display, ads…; la lista está en la función) y utm_source=<de quién es>.
+     Se anota de quién es la pauta y la campaña (utm_campaign, o el número
+     que pone Google en gad_campaignid); el código del clic no se guarda. Es
+     la misma función que la de la portada (index.html, MEDICIÓN): si cambia
+     una, cambia la otra (--probar y probar-pagina-modelo.py las comparan). */
+  const pautaDe = (busqueda) => {
+    try{
+      const s = new URLSearchParams(busqueda);
+      const limpio = (v, largo) => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+        .replace(/[^a-z0-9 ._-]+/g, ' ').trim().slice(0, largo);
+      // Un medio es pago si alguna de sus palabras es de avisos (paid_social son dos)
+      const paga = limpio(s.get('utm_medium'), 30).split(/[^a-z0-9]+/).some((m) =>
+        /^(cp[a-z]|ppc|ads?|display|banner|sponsored|pago|paga|pauta|retargeting|remarketing|paid[a-z]*)$/.test(m));
+      const pauta = ['gclid', 'gbraid', 'wbraid', 'gad_source'].some((k) => s.get(k)) ? 'google'
+        : paga ? (limpio(s.get('utm_source'), 30) || 'otra') : '';
+      if(!pauta) return {};
+      const campania = limpio(s.get('utm_campaign'), 40) || limpio(s.get('gad_campaignid'), 40);
+      return campania ? { pauta, campania } : { pauta };
+    }catch(e){ return {}; }
+  };
+  const entrada = pautaDe(location.search);
+  {
+    let ref = '';
+    try{ ref = document.referrer ? new URL(document.referrer).hostname : ''; }catch(e){}
+    anotar(Object.assign({ t: 'pagina_producto', ref }, entrada));
+  }
+  /* «Te vi en Google»: con las mismas reglas que lo que se anota (medición
+     prendida y sin Do Not Track). Queda en la pestaña (sessionStorage): si
+     recarga, o pasa a otro modelo, el mensaje sigue marcado; sin
+     sessionStorage, vale para esta página. */
+  try{
+    if(D.registro && navigator.doNotTrack !== '1' && window.doNotTrack !== '1'){
+      if(entrada.pauta === 'google'){
+        deGoogle = true;
+        try{ sessionStorage.setItem('advtecno.google', '1'); }catch(e){}
+      }else{
+        try{ deGoogle = sessionStorage.getItem('advtecno.google') === '1'; }catch(e){}
+      }
+      if(deGoogle) pintar();
+    }
+  }catch(e){}
+  /* Leída, la pauta sale de la dirección (como en la portada): el link de la
+     barra mandado a un amigo o guardado en favoritos volvía a contar como un
+     clic pago cada vez que alguien lo abría. Con la medición apagada no se
+     toca nada. */
+  if(entrada.pauta && D.registro){
+    try{
+      const u = new URL(location.href);
+      ['gclid', 'gbraid', 'wbraid', 'gad_source', 'gad_campaignid',
+       'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'utm_id'].forEach((k) => u.searchParams.delete(k));
+      history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+    }catch(e){}
+  }
+  /* El toque a WhatsApp (13/11/2026): es lo que dice si la página sirvió, y
+     desde acá no se anotaba (en la portada sí). desde: "pagina" es el botón
+     de la versión elegida, con el producto, el precio del momento si ADVAPP
+     ya contestó (lo agotado va sin precio, como en la página) y sin_stock si
+     era "Avisame cuando entre"; "pagina-pie", el número escrito en el pie;
+     "pagina-otro", cualquier otro link a WhatsApp que se sume a la página. */
+  const toque = (ev) => {
+    try{
+      const a = ev.target.closest && ev.target.closest('a[href*="wa.me/"]');
+      if(!a) return;
+      const x = elegida() || {};
+      anotar(!a.classList.contains('wa') ? { t: 'whatsapp', desde: a.closest('footer') ? 'pagina-pie' : 'pagina-otro' }
+        : Object.assign({ t: 'whatsapp', desde: 'pagina', id: x.clave, color: x.color, version: x.version },
+                        vivo && x.stock && x.precio ? { precio: x.precio } : {}, vivo && !x.stock ? { sin_stock: true } : {}));
+    }catch(e){}
+  };
+  document.addEventListener('click', toque, true);
+  // Con el botón del medio WhatsApp se abre en otra pestaña y no es un "click"
+  document.addEventListener('auxclick', (ev) => { if(ev.button === 1) toque(ev); }, true);
 })();
 </script>
 </body>

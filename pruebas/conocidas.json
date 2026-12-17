@@ -158,5 +158,136 @@
    "titulo": "Portada con la foto de ADVAPP"
   }
  },
- "conocidas": {}
+ "conocidas": {
+  "agrupacion|nombre-grupo-es-comienzo|CEL-XIA-17T-12G512-VIO-000": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "el nombre del grupo es el comienzo comun de todas sus variantes",
+   "detalle": "Mi 17T 12/512GB <- \"Xiaomi 17T 12/512GB (Violet)\"",
+   "fecha": "2026-12-17",
+   "grupo": "EOS R100 Kit 18-45 y Xiaomi 17T",
+   "id": "CEL-XIA-17T-12G512-VIO-000",
+   "nombre": "Xiaomi 17T 12/512GB (Violet)",
+   "tanda": "agrupacion",
+   "titulo": "Una version sale «Base»"
+  },
+  "miniaturas|foto-cada-producto-es|DYS-DYS-AIRWRAPIDSTRAIGHTWAVYHS09-000-APR-000": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "la foto de cada producto es la chica",
+   "detalle": "https://advapp-blond.vercel.app/assets/productos/DYS-DYS-AIRWRAPIDSTRAIGHTWAVYHS09-000-APR-000.jpg",
+   "fecha": "2026-12-17",
+   "grupo": "Dyson HS09 Apricot",
+   "id": "DYS-DYS-AIRWRAPIDSTRAIGHTWAVYHS09-000-APR-000",
+   "nombre": "Dyson Airwrap i.d. Straight + Wavy HS09 (Ceramic Apricot · Topaz)",
+   "tanda": "miniaturas",
+   "titulo": "Sin foto propia hasta saber si es i.d. o Co-anda2x (13/10)"
+  },
+  "nombres-sku|1-nombre-dice-dice|ACC-APP-078": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "[1] el nombre dice lo que dice su SKU (Body, Wifi, Cellular, Digital, E-Sim, ANC)",
+   "detalle": "falta Wifi",
+   "fecha": "2026-12-17",
+   "grupo": "Nombres sin Wifi (iPad, Apple TV)",
+   "id": "ACC-APP-078",
+   "nombre": "Apple TV 4K 64GB",
+   "tanda": "nombres-sku",
+   "titulo": "El nombre no dice Wifi y el SKU sí"
+  },
+  "nombres-sku|1-nombre-dice-dice|TAB-APL-IPADAIR13M4-128-PUR-WIFI": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "[1] el nombre dice lo que dice su SKU (Body, Wifi, Cellular, Digital, E-Sim, ANC)",
+   "detalle": "falta Wifi",
+   "fecha": "2026-12-17",
+   "grupo": "Nombres sin Wifi (iPad, Apple TV)",
+   "id": "TAB-APL-IPADAIR13M4-128-PUR-WIFI",
+   "nombre": "Apple iPad Air M4 13\" 128GB (Purple)",
+   "tanda": "nombres-sku",
+   "titulo": "El nombre no dice Wifi y el SKU sí"
+  },
+  "nombres-sku|1-nombre-dice-dice|TAB-APL-IPADAIR13M4-512-000-WIFI": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "[1] el nombre dice lo que dice su SKU (Body, Wifi, Cellular, Digital, E-Sim, ANC)",
+   "detalle": "falta Wifi",
+   "fecha": "2026-12-17",
+   "grupo": "Nombres sin Wifi (iPad, Apple TV)",
+   "id": "TAB-APL-IPADAIR13M4-512-000-WIFI",
+   "nombre": "Apple iPad Air M4 13\" 512GB (Space Gray)",
+   "tanda": "nombres-sku",
+   "titulo": "El nombre no dice Wifi y el SKU sí"
+  },
+  "nombres-sku|1-nombre-dice-dice|TAB-APL-IPADMINI7-256-STL-WIFI": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "[1] el nombre dice lo que dice su SKU (Body, Wifi, Cellular, Digital, E-Sim, ANC)",
+   "detalle": "falta Wifi",
+   "fecha": "2026-12-17",
+   "grupo": "Nombres sin Wifi (iPad, Apple TV)",
+   "id": "TAB-APL-IPADMINI7-256-STL-WIFI",
+   "nombre": "iPad Mini 7ª Gen 256GB (Starlight)",
+   "tanda": "nombres-sku",
+   "titulo": "El nombre no dice Wifi y el SKU sí"
+  },
+  "nombres-sku|1-nombre-dice-dice|TAB-APL-IPADPRO11M4-512-SBK-WIFI": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "[1] el nombre dice lo que dice su SKU (Body, Wifi, Cellular, Digital, E-Sim, ANC)",
+   "detalle": "falta Wifi",
+   "fecha": "2026-12-17",
+   "grupo": "Nombres sin Wifi (iPad, Apple TV)",
+   "id": "TAB-APL-IPADPRO11M4-512-SBK-WIFI",
+   "nombre": "iPad Pro M4 11\" 512GB (Space Black)",
+   "tanda": "nombres-sku",
+   "titulo": "El nombre no dice Wifi y el SKU sí"
+  },
+  "nombres-sku|1-nombre-dice-dice|TAB-APL-IPADPRO13M5-2TB-000-WIFI": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "[1] el nombre dice lo que dice su SKU (Body, Wifi, Cellular, Digital, E-Sim, ANC)",
+   "detalle": "falta Wifi",
+   "fecha": "2026-12-17",
+   "grupo": "Nombres sin Wifi (iPad, Apple TV)",
+   "id": "TAB-APL-IPADPRO13M5-2TB-000-WIFI",
+   "nombre": "Apple iPad Pro M5 13\" 2TB",
+   "tanda": "nombres-sku",
+   "titulo": "El nombre no dice Wifi y el SKU sí"
+  },
+  "nombres-sku|2-ninguna-version-llama|CAM-CAN-EOSR100-000-000-K1845": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "[2] ninguna versión se llama \"Base\": dice qué la distingue",
+   "detalle": "EOS R100 Kit 18-45 ofrece \"Base\"",
+   "fecha": "2026-12-17",
+   "grupo": "EOS R100 Kit 18-45 y Xiaomi 17T",
+   "id": "CAM-CAN-EOSR100-000-000-K1845",
+   "nombre": "Canon EOS R100 Kit 18-45",
+   "tanda": "nombres-sku",
+   "titulo": "Una version sale «Base»"
+  },
+  "nombres-sku|2-ninguna-version-llama|CEL-XIA-17T-12G512-BLK-000": {
+   "a": "Benja",
+   "anotada": "2026-12-17",
+   "archivo": "PEDIDO-BENJA-SQL-17-12.txt",
+   "comprobacion": "[2] ninguna versión se llama \"Base\": dice qué la distingue",
+   "detalle": "Mi 17T 12/512GB ofrece \"Base\"",
+   "fecha": "2026-12-17",
+   "grupo": "EOS R100 Kit 18-45 y Xiaomi 17T",
+   "id": "CEL-XIA-17T-12G512-BLK-000",
+   "nombre": "Xiaomi Mi 17T 12/512GB (Black)",
+   "tanda": "nombres-sku",
+   "titulo": "Una version sale «Base»"
+  }
+ }
 }

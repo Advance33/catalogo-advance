@@ -516,7 +516,7 @@ def regla_categorias(filas, ctx):
     # página nunca arma.
     cats = set(CAT_USADO if va_al_rubro_usado(f)
                else renombre.get(norm(categoria_en_la_pagina(f)), categoria_en_la_pagina(f))
-               for f in filas if limpio(f['Categoría']) or pagina_lo_toma_como_usado(f))
+               for f in filas if limpio(categoria_en_la_pagina(f)) or va_al_rubro_usado(f))
 
     def plural_automatico(cat):
         """La misma regla que aplica el catálogo cuando la categoría no está

@@ -115,6 +115,7 @@ async function correrOB(){
   ok(sell('Open Box. Sellado USD 1.050') === 1050, '[7] "Sellado USD 1.050"');
   ok(sell('Open Box') === null, '[7] sin precio del sellado, nada');
   ok(sell('Open Box, sellado 20% más caro') === null, '[7] un porcentaje no es un precio');
+  ok(sell('Open Box. Sellado en 2025') === null, '[7] un año no es un precio');
   ok(selladoDe({ variantes: [{ condicion: 'Usado', detalle: 'Batería 90 %. Sellado: USD 510' }] }) === null,
      '[7] un usado que no es open box: nada');
   ok(!esOpenBox({ condicion: 'Nuevo', detalle: 'Open Box' }), '[7] sin "Usado" de ADVAPP no es un equipo de vitrina');
@@ -146,6 +147,8 @@ async function correrOB(){
   ok(precios.every((p, i) => i === 0 || precios[i - 1] <= p), '[1] con "Menor precio" manda el orden que eligio el cliente', precios.join(', '));
   const todo = obGrilla({});
   ok(!obEs(todo[0], 'OB-PRUEBA-1'), '[1] en todo el catalogo no encabeza');
+  const porOB = obGrilla({ q: 'open box' });
+  ok(porOB.some(x => obEs(x, 'OB-PRUEBA-1')), '[1] buscar "open box" lo encuentra');
   const busca = obGrilla({ q: 'wayfarer' });
   ok(!busca.length || !obEs(busca[0], 'OB-PRUEBA-1'), '[1] en una busqueda que no lo nombra, no va primero');
 
@@ -169,6 +172,7 @@ async function correrOB(){
 
   // [5]
   ok(!!m.imagen && !!m.rep.fotoIlustrativa, '[5] la foto ilustrativa del sellado', m.imagen);
+  ok(/Foto ilustrativa/.test(htmlOferta(m)), '[5] la vidriera lo dice: Foto ilustrativa');
 
   // [8]
   try{
@@ -176,6 +180,14 @@ async function correrOB(){
     const vp = vpLinea(m, m.rep, m.titulo || m.desc);
     ok(/Open box/.test(vp) && !/Usado/.test(vp), '[8] la vista previa dice Open box', vp);
   }catch(e){ info('[8] vista previa: ' + e.message); }
+
+  // [7] con un sellado del mismo modelo y color con stock, manda su precio de hoy
+  await obCargar([OB_FILA, OB_USADO, obFila({ 'ID': 'OB-PRUEBA-3', 'Condición': 'Nuevo', 'Detalle': '',
+    'Precio USD': '465', 'SKU_MADRE': 'LIN-RBN-METAG2BLAYZER', 'SKU_VARIANTE': 'LIN-RBN-METAG2BLAYZER-000-MBK-000' })]);
+  const conSellado = obModelo('OB-PRUEBA-1');
+  ok(!!conSellado && selladoDe(conSellado) === 465 && ahorroSellado(conSellado) === 0,
+     '[7] el sellado de hoy (465) manda: sin ahorro falso', conSellado && selladoDe(conSellado));
+  ok(!!conSellado && !/Ahorrás/.test(obTexto(htmlOferta(conSellado))), '[7] la vidriera no anuncia ahorro');
 
   // [6]
   await obCargar([obFila({ 'ID': 'OB-PRUEBA-1', 'Stock': 'No' }), OB_USADO]);

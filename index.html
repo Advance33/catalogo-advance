@@ -3453,6 +3453,7 @@ window.ADVAPP_TEMPRANO = (() => {
   /* La foto va sobre un panel claro: los productos vienen recortados en blanco
      y sobre el morado quedarían con un halo. */
   .of-foto{
+    position:relative;   /* el cartel "Foto ilustrativa" de un open box (17/12/2026) */
     background:#fff;border-radius:18px;display:flex;align-items:center;
     justify-content:center;overflow:hidden;height:340px;
     box-shadow:0 18px 50px rgba(10,4,26,.45);
@@ -6317,12 +6318,25 @@ const esOpenBoxModelo = m => {
   const vs = (m && (m.variantes || [m])) || [];
   return vs.length > 0 && vs.every(esOpenBox);
 };
-// "Sellado: USD 510", "sellado u$510", "Sellado USD 1.050". Sin número claro, nada.
-const RE_SELLADO = /\bsellad[oa]s?\b[^\d%]{0,16}?(\d{1,3}(?:[.,]\d{3})+|\d{2,5})(?![\d.,]*\s*%)/;
+// "Sellado: USD 510", "sellado u$510", "Sellado USD 1.050". Con la moneda
+// adelante: "Sellado en 2025" no es un precio. Sin número claro, nada.
+const RE_SELLADO = /\bsellad[oa]s?\b[^\d%]{0,16}?(?:usd|u\$s?|us\$)\s*(\d{1,3}(?:[.,]\d{3})+|\d{2,5})(?![\d.,]*\s*%)/;
+/* Si hoy hay sellado del mismo modelo y color con stock (la madre sin el tramo
+   del equipo, como fotoIlustrativa), vale su precio de hoy y no el escrito:
+   el escrito puede quedar viejo y anunciar un ahorro que ya no existe. */
+function selladoDeHoy(v){
+  const madre = madreDelNuevo(v), color = norm(v.color || '');
+  if(!madre || madre === madreDelSku(v.skuVariante) || !color) return null;
+  const precios = PRODUCTOS.filter(x => !esUsado(x) && x.stock && Number(x.precio) > 0 &&
+    madreDelSku(x.skuVariante) === madre && norm(x.color || '') === color).map(x => Number(x.precio));
+  return precios.length ? Math.min(...precios) : null;
+}
 function selladoDe(m){
   if(!esOpenBoxModelo(m)) return null;
   const vs = m.variantes || [m];
   if(vs.length !== 1) return null;
+  const hoy = selladoDeHoy(vs[0]);
+  if(hoy) return hoy;
   const x = RE_SELLADO.exec(norm(vs[0].detalle || ''));
   const n = x ? Number(x[1].replace(/[.,]/g, '')) : NaN;
   return Number.isFinite(n) && n > 0 ? n : null;
@@ -6371,7 +6385,8 @@ function rubroDelUsado(p){
      categoría llegó con "Usado" ("Celular Usado", con la Condición vacía),
      sin esa palabra: es la del nuevo. */
   if(!esOpenBox(p)) p.cat = CAT_USADO;
-  else if(RE_USADO.test(norm(p.cat || ''))) p.cat = String(p.cat).replace(new RegExp(RE_USADO.source, 'gi'), ' ').replace(/\s+/g, ' ').trim();
+  else if(RE_USADO.test(norm(p.cat || '')))
+    p.cat = categoriaReal(String(p.cat).replace(new RegExp(RE_USADO.source, 'gi'), ' ').replace(/\s+/g, ' ').trim(), p.marca, p.desc);
   if(norm(p.marca) === 'iphone'){ p.marcaPlanilla = p.marca; p.marca = 'Apple'; }
   return p;
 }
@@ -7041,7 +7056,9 @@ function buscableDe(p){
   if(b) return b;
   const vs = p.variantes || [p];
   const base = norm([p.desc, p.marca, p.modelo, p.cat, p.catPlanilla, ALIAS_CAT[p.cat],
-                     p.busq, p.color, p.id].filter(Boolean).join(' '));
+                     p.busq, p.color, p.id,
+                     // "open box" lo encuentra (17/12/2026, ver esOpenBox)
+                     vs.some(esOpenBox) ? 'open box' : ''].filter(Boolean).join(' '));
   const extra = [];
   if(/\bplay ?station ?5\b/.test(base)) extra.push('ps5');
   for(const m of base.matchAll(/\balfa ?(\d+[a-z]*)\b/g)) extra.push('alpha ' + m[1], 'a' + m[1]);
@@ -9785,6 +9802,7 @@ function dibujarTanda(){
 const OFERTAS_MAX = 8;
 const OFERTAS_MS = 3000;   // cada 3 segundos
 const POR_RUBRO_MAX = 2;   // para que no sean seis celulares seguidos
+const OFERTAS_OPEN_BOX = 2; // open box primeros en la vidriera (17/12/2026), como mucho
 
 /* Los que Pedro pide que estén sí o sí. Va el ID de la fila de la planilla,
    tal cual (el de la columna ID). Ejemplo:
@@ -9879,9 +9897,12 @@ function ofertas(){
   // Después, los open box (Benja, 17/12/2026: «que salga de los primeros»)
   const fijos = VIDRIERA_FIJOS
     .map(id => base.find(m => m.variantes.some(v => v.id === id)))
-    .concat(base.filter(esOpenBoxModelo))
     .filter((m, i, a) => m && a.indexOf(m) === i)
     .slice(0, OFERTAS_MAX);
+  // Como mucho dos, y no dos del mismo rubro si hay de otro: no le sacan el
+  // lugar a las bajas de verdad
+  fijos.push(...variados(base.filter(m => esOpenBoxModelo(m) && !fijos.includes(m)), OFERTAS_OPEN_BOX)
+                .slice(0, Math.max(0, OFERTAS_MAX - fijos.length)));
 
   const enBaja = base.filter(m => enOferta(m) && !fijos.includes(m))
                      .sort((a, b) => descuento(b) - descuento(a));
@@ -9925,7 +9946,7 @@ function htmlOferta(m){
   const ob = esOpenBoxModelo(m), ahOB = ob ? ahorroSellado(m) : 0;
   if(ob) return `
     <article class="of-slide" data-key="${esc(clave(m.rep))}">
-      <div class="of-foto">${htmlFoto(m)}</div>
+      <div class="of-foto">${htmlFoto(m)}${htmlIlustrativa(m)}</div>
       <div class="of-datos">
         <span class="of-marca">${esc(m.marca)}</span>
         <h3>${esc(m.titulo || m.desc)}</h3>

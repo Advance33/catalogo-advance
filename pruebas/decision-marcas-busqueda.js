@@ -97,9 +97,12 @@ async function mbPruebas(){
     const ops = [...mbPanel().querySelectorAll('[data-campo="marca"]')];
     ok(ops.length === enTablets.size && ops.every(b => enTablets.get(b.dataset.v) === Number(mbTxt(b.querySelector('i')))),
        '[2] con cada marca y su cuenta', ops.map(mbTxt).join(' · '));
-    // Con un precio puesto, las cuentas de marca son las de ese precio
-    const rango = RANGOS.map(r => r[0]).find(r => mbConFiltros({ rango: r }, () => filtrar().length) > 0 &&
-                                                   mbConFiltros({ rango: r }, () => filtrar().length) < LISTA.length);
+    // Con un precio puesto, las cuentas de marca son las de ese precio.
+    // El precio tiene que dejar dos marcas o mas (17/12/2026): con una sola el
+    // panel no ofrece Marca (no hay que elegir) y la prueba no tenia que tocar.
+    // Ese dia "tablets" de 0 a 200 dejaba un solo producto.
+    const rango = RANGOS.map(r => r[0]).find(r => mbConFiltros({ rango: r }, () => filtrar().length) < LISTA.length &&
+                                                   mbConFiltros({ rango: r }, () => mbCuenta(filtrar(), 'marca').size) >= 2);
     if(rango){
       mbPanel().querySelector(`[data-campo="rango"][data-v="${CSS.escape(rango)}"]`).click();
       const cuenta = mbCuenta(filtrar(), 'marca');
@@ -116,7 +119,7 @@ async function mbPruebas(){
       ok(filtros.soloStock && filtros.marca === b.dataset.v && LISTA.every(x => x.stock), '[2] y "Solo con stock" tambien', LISTA.length);
       mbPanel().querySelector('[data-limpiar]').click();
       ok(!filtros.marca && !filtros.rango && !filtros.soloStock && filtros.q === 'tablets', '[2] Limpiar saca la marca, el precio y el stock (y deja la busqueda)');
-    }else info('[2] hoy ningun precio parte "tablets" en dos');
+    }else info('[2] hoy ningun precio parte "tablets" en dos dejando dos marcas o mas');
     mbPanel()?.querySelector('.mf-cerrar')?.click();
   }
 

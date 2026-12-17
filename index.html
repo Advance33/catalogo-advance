@@ -3453,6 +3453,7 @@ window.ADVAPP_TEMPRANO = (() => {
   /* La foto va sobre un panel claro: los productos vienen recortados en blanco
      y sobre el morado quedarían con un halo. */
   .of-foto{
+    position:relative;   /* el cartel "Foto ilustrativa" de un open box (17/12/2026) */
     background:#fff;border-radius:18px;display:flex;align-items:center;
     justify-content:center;overflow:hidden;height:340px;
     box-shadow:0 18px 50px rgba(10,4,26,.45);
@@ -3498,6 +3499,13 @@ window.ADVAPP_TEMPRANO = (() => {
   }
   .of-precio{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
   .of-precio s{font:500 17px/1 var(--mono);color:#8F87A6}
+  /* Open box (17/12/2026): el rótulo, como el del regalo en otro tono, y el
+     precio del sellado sin tachar (no es un precio anterior de este equipo). */
+  .of-open{
+    font:600 12.5px/1.35 var(--sans);color:#E4DCFF;
+    background:rgba(167,139,250,.18);padding:9px 14px;border-radius:999px;
+  }
+  .of-sellado{font:500 15px/1 var(--mono);color:#B9B2CE}
   .of-precio b{
     font:400 clamp(2rem,4.6vw,3.1rem)/1 var(--display);color:#fff;
     letter-spacing:.01em;
@@ -6100,7 +6108,8 @@ function armarCarga(datos){
     // foto, que se verifica con la categoría y la marca tal cual vinieron.
     .map(rubroDelUsado)
     // Los usados, fuera de la web de momento (15/12/2026, ver USADOS_EN_LA_WEB)
-    .filter(p => USADOS_EN_LA_WEB || !esUsado(p))
+    // El open box sí (17/12/2026, ver esOpenBox): es nuevo, con la caja abierta
+    .filter(p => USADOS_EN_LA_WEB || !esUsado(p) || esOpenBox(p))
     /* La montura, primero la del SKU de ADVAPP y si no la del nombre (29/09),
        como la Sim y el teclado: el SKU es el dato y el nombre lo escribe el
        proveedor ("III NIKON" sin decir Z). */
@@ -6264,7 +6273,12 @@ function filtrar(){
   /* Los usados, siempre al final (13/10/2026, auditoría W3-10; regla del
      negocio): después de lo nuevo, también de lo nuevo agotado, en el rubro
      y en la búsqueda. Hoy ADVAPP no manda ninguno. */
-  const usado = p => esUsadoModelo(p) ? 1 : 0;
+  /* El open box con stock, primero de su rubro (Benja, 17/12/2026: «que
+     salga de los primeros a modo de oferta»), con el orden de siempre. En una
+     búsqueda manda el parecido, y si el cliente eligió otro orden ("Menor
+     precio", "A-Z"), lo que pidió él. Sin stock, como lo nuevo agotado. */
+  const primeroOB = !q && filtros.cat && filtros.orden === ORDEN_DEF;
+  const usado = p => esOpenBoxModelo(p) ? (V(p).stock && primeroOB ? -1 : 0) : esUsadoModelo(p) ? 1 : 0;
   return out.sort((a,b) => (usado(a) - usado(b)) || (V(b).stock - V(a).stock) || porParecido(a,b)
                         || porDestacada(a,b) || orden(a,b));
 }
@@ -6278,6 +6292,61 @@ function filtrar(){
 const RE_USADO = /\b(usad[oa]s?|semi ?nuev[oa]s?|reacondicionad[oa]s?|refurbished|refurb)\b/;
 const esUsado = p => !!p && RE_USADO.test(norm(p.condicion || ''));
 const esUsadoModelo = m => !!m && (m.variantes || [m]).some(esUsado);
+
+/* Open box (Benja, 17/12/2026: «necesito que eso esté publicado en la web y
+   habría que acomodarlo para que salga de los primeros a modo de oferta»).
+   Un open box es nuevo, con la caja abierta. ADVAPP lo carga como un usado de
+   vitrina —un equipo, con su ID y su SKU propios y Condición "Usado"— que lo
+   dice en el Estado (Detalle): "Open Box". Así el lector de listas y el
+   proponedor de SKU no lo confunden con el sellado. Acá:
+     · se muestra aunque los usados estén fuera de la web (USADOS_EN_LA_WEB);
+     · queda en su rubro (Lentes Inteligentes), no en el de Usados;
+     · el rótulo dice "Open box" y no "Usado", también en el WhatsApp;
+     · con stock, va primero en su rubro y primero en la vidriera de arriba.
+   El resto es lo de un usado: su tarjeta propia, sus fotos o la ilustrativa
+   del sellado del mismo color, su ID en el mensaje y UsedCondition para Google.
+   Si el Estado dice el precio del sellado ("Open Box. Sellado: USD 510"), se
+   muestra al lado y cuánto se ahorra. Es el precio que da Benja para el mismo
+   producto sellado, no un precio anterior de este equipo: por eso no va
+   tachado, va con la palabra "Sellado" adelante. */
+// "Open Box", "open box", "Open-Box", "openbox". "No es open box" o "sin open box", no.
+const RE_OPEN_BOX = /\bopen[\s_-]?box\b/;
+const RE_NO_OPEN_BOX = /\b(?:no|sin)\s+(?:es\s+)?(?:un\s+)?open[\s_-]?box\b/;
+const diceOpenBox = t => { const x = norm(t || ''); return RE_OPEN_BOX.test(x) && !RE_NO_OPEN_BOX.test(x); };
+const esOpenBox = p => !!p && esUsado(p) && diceOpenBox(`${p.condicion || ''} ${p.detalle || ''}`);
+const esOpenBoxModelo = m => {
+  const vs = (m && (m.variantes || [m])) || [];
+  return vs.length > 0 && vs.every(esOpenBox);
+};
+// "Sellado: USD 510", "sellado u$510", "Sellado USD 1.050". Con la moneda
+// adelante: "Sellado en 2025" no es un precio. Sin número claro, nada.
+const RE_SELLADO = /\bsellad[oa]s?\b[^\d%]{0,16}?(?:usd|u\$s?|us\$)\s*(\d{1,3}(?:[.,]\d{3})+|\d{2,5})(?![\d.,]*\s*%)/;
+/* Si hoy hay sellado del mismo modelo y color con stock (la madre sin el tramo
+   del equipo, como fotoIlustrativa), vale su precio de hoy y no el escrito:
+   el escrito puede quedar viejo y anunciar un ahorro que ya no existe. */
+function selladoDeHoy(v){
+  const madre = madreDelNuevo(v), color = norm(v.color || '');
+  if(!madre || madre === madreDelSku(v.skuVariante) || !color) return null;
+  const precios = PRODUCTOS.filter(x => !esUsado(x) && x.stock && Number(x.precio) > 0 &&
+    madreDelSku(x.skuVariante) === madre && norm(x.color || '') === color).map(x => Number(x.precio));
+  return precios.length ? Math.min(...precios) : null;
+}
+function selladoDe(m){
+  if(!esOpenBoxModelo(m)) return null;
+  const vs = m.variantes || [m];
+  if(vs.length !== 1) return null;
+  const hoy = selladoDeHoy(vs[0]);
+  if(hoy) return hoy;
+  const x = RE_SELLADO.exec(norm(vs[0].detalle || ''));
+  const n = x ? Number(x[1].replace(/[.,]/g, '')) : NaN;
+  return Number.isFinite(n) && n > 0 ? n : null;
+}
+// Lo que se ahorra frente al sellado. Sin stock, nada (como el tachado, D15 B).
+function ahorroSellado(m){
+  const sellado = selladoDe(m);
+  return sellado && m.precio !== null && m.stock !== false && sellado > m.precio
+    ? Math.round(sellado - m.precio) : 0;
+}
 
 /* La sección de usados (Benja, 13-14/10/2026): iPhone usados de un solo
    proveedor, cargados a mano en ADVAPP como productos del padrón con
@@ -6312,7 +6381,12 @@ const pareceUsado = (condicion, categoria) =>
 function rubroDelUsado(p){
   if(!limpio(p.condicion) && pareceUsado('', p.catPlanilla)) p.condicion = 'Usado';
   if(!esUsado(p)) return p;
-  p.cat = CAT_USADO;
+  /* El open box se queda en su rubro (17/12/2026, ver esOpenBox). Si la
+     categoría llegó con "Usado" ("Celular Usado", con la Condición vacía),
+     sin esa palabra: es la del nuevo. */
+  if(!esOpenBox(p)) p.cat = CAT_USADO;
+  else if(RE_USADO.test(norm(p.cat || '')))
+    p.cat = categoriaReal(String(p.cat).replace(new RegExp(RE_USADO.source, 'gi'), ' ').replace(/\s+/g, ' ').trim(), p.marca, p.desc);
   if(norm(p.marca) === 'iphone'){ p.marcaPlanilla = p.marca; p.marca = 'Apple'; }
   return p;
 }
@@ -6353,14 +6427,16 @@ function bateriaDe(m){
    Titanium", la cortaba), y la técnica (ponerTitulos). Sin batería es la de
    siempre. */
 function htmlTecnicaTarjeta(p){
-  const t = [bateriaDe(p), p.tecnica].filter(Boolean).join(' · ');
+  // En un open box, el precio del sellado si el Estado lo dice (17/12/2026)
+  const sellado = ahorroSellado(p) ? `Sellado USD ${plata(selladoDe(p))}` : '';
+  const t = [sellado, bateriaDe(p), p.tecnica].filter(Boolean).join(' · ');
   return t ? `<p class="tecnica" title="${esc(t)}">${esc(t)}</p>` : '';
 }
 // El rótulo de la tarjeta y de la ficha: lo que dice ADVAPP ("Usado")
 function htmlUsado(m){
   const v = m && (m.variantes || [m]).find(esUsado);
   if(!v) return '';
-  const t = String(v.condicion || '').trim();
+  const t = esOpenBox(v) ? 'Open box' : String(v.condicion || '').trim();
   return `<span class="usado-tag">${esc(t.charAt(0).toUpperCase() + t.slice(1))}</span>`;
 }
 
@@ -6980,7 +7056,9 @@ function buscableDe(p){
   if(b) return b;
   const vs = p.variantes || [p];
   const base = norm([p.desc, p.marca, p.modelo, p.cat, p.catPlanilla, ALIAS_CAT[p.cat],
-                     p.busq, p.color, p.id].filter(Boolean).join(' '));
+                     p.busq, p.color, p.id,
+                     // "open box" lo encuentra (17/12/2026, ver esOpenBox)
+                     vs.some(esOpenBox) ? 'open box' : ''].filter(Boolean).join(' '));
   const extra = [];
   if(/\bplay ?station ?5\b/.test(base)) extra.push('ps5');
   for(const m of base.matchAll(/\balfa ?(\d+[a-z]*)\b/g)) extra.push('alpha ' + m[1], 'a' + m[1]);
@@ -7421,7 +7499,10 @@ function partesMensaje(p, color){
   // El usado lo dice también en el mensaje, si el nombre no lo dice (W3-10, 13/10/2026)
   /* (14/10/2026) Antes del color entre paréntesis, si lo hay: "iPhone 15
      128GB Sim usado (Blue)" y no "(Blue) usado". */
-  if(vs.every(esUsado) && !RE_USADO.test(norm(nombre))) nombre = nombre.replace(/(\s*\([^)]*\))?$/, m => ' usado' + m);
+  /* El open box dice "open box" (17/12/2026): es nuevo, con la caja abierta. */
+  const cualUsado = vs.every(esOpenBox) ? 'open box' : 'usado';
+  if(vs.every(esUsado) && !RE_USADO.test(norm(nombre)) && !RE_OPEN_BOX.test(norm(nombre)))
+    nombre = nombre.replace(/(\s*\([^)]*\))?$/, m => ' ' + cualUsado + m);
   /* Y cuál es (Benja, 14/10/2026): dos usados iguales son dos equipos, y el
      que contesta tiene que saber por cuál le escriben. Va el ID de la fila,
      el mismo que lleva cada renglón del pedido y con el que se lo busca (y se
@@ -9721,6 +9802,7 @@ function dibujarTanda(){
 const OFERTAS_MAX = 8;
 const OFERTAS_MS = 3000;   // cada 3 segundos
 const POR_RUBRO_MAX = 2;   // para que no sean seis celulares seguidos
+const OFERTAS_OPEN_BOX = 2; // open box primeros en la vidriera (17/12/2026), como mucho
 
 /* Los que Pedro pide que estén sí o sí. Va el ID de la fila de la planilla,
    tal cual (el de la columna ID). Ejemplo:
@@ -9808,13 +9890,19 @@ function variados(lista, tope, yaPuestos = []){
 }
 
 function ofertas(){
-  const base = MODELOS.filter(m => m.stock && m.precio !== null && m.imagen && noEsUsado(m));
+  // El open box sí entra (17/12/2026, ver esOpenBox); los demás usados, no
+  const base = MODELOS.filter(m => m.stock && m.precio !== null && m.imagen && (noEsUsado(m) || esOpenBoxModelo(m)));
 
   // Los pedidos a mano: van primero y la regla de variedad no los toca
+  // Después, los open box (Benja, 17/12/2026: «que salga de los primeros»)
   const fijos = VIDRIERA_FIJOS
     .map(id => base.find(m => m.variantes.some(v => v.id === id)))
     .filter((m, i, a) => m && a.indexOf(m) === i)
     .slice(0, OFERTAS_MAX);
+  // Como mucho dos, y no dos del mismo rubro si hay de otro: no le sacan el
+  // lugar a las bajas de verdad
+  fijos.push(...variados(base.filter(m => esOpenBoxModelo(m) && !fijos.includes(m)), OFERTAS_OPEN_BOX)
+                .slice(0, Math.max(0, OFERTAS_MAX - fijos.length)));
 
   const enBaja = base.filter(m => enOferta(m) && !fijos.includes(m))
                      .sort((a, b) => descuento(b) - descuento(a));
@@ -9853,6 +9941,26 @@ let ofDespierta = null;
 function htmlOferta(m){
   const hay = enOferta(m);
   const ars = precioARS(m);
+  /* Open box (17/12/2026): su rótulo y, si el Estado dice el del sellado,
+     "Sellado USD 510" al lado del precio y cuánto se ahorra. */
+  const ob = esOpenBoxModelo(m), ahOB = ob ? ahorroSellado(m) : 0;
+  if(ob) return `
+    <article class="of-slide" data-key="${esc(clave(m.rep))}">
+      <div class="of-foto">${htmlFoto(m)}${htmlIlustrativa(m)}</div>
+      <div class="of-datos">
+        <span class="of-marca">${esc(m.marca)}</span>
+        <h3>${esc(m.titulo || m.desc)}</h3>
+        ${m.tecnica ? `<p class="of-tec">${esc(m.tecnica)}</p>` : ''}
+        <div class="of-tags"><span class="of-open">Open box · nuevo, con la caja abierta</span>${ahOB ? `<span class="of-off">Ahorrás USD ${plata(ahOB)}</span>`
+          : hay ? `<span class="of-off">Ahorrás USD ${plata(ahorro(m))}</span>` : m.incluye ? `<span class="of-regalo">${esc(textoIncluye(m.incluye))}</span>` : ''}</div>
+        <div class="of-precio">
+          ${ahOB ? `<span class="of-sellado">Sellado USD ${plata(selladoDe(m))}</span>` : hay ? `<s>USD ${plata(m.antes)}</s>` : ''}
+          <b>USD ${plata(m.precio)}</b>
+          ${ars ? `<i>${ars}</i>` : ''}
+        </div>
+        <button type="button" class="of-ver" tabindex="-1">Ver el producto</button>
+      </div>
+    </article>`;
   return `
     <article class="of-slide" data-key="${esc(clave(m.rep))}">
       <div class="of-foto">${htmlFoto(m)}</div>
@@ -9886,7 +9994,7 @@ function pintarOfertas(){
      lo este, el rotulo pasa a "Destacados": una vidriera que dice Ofertas y
      tiene cinco productos a precio de lista le miente al cliente. Los que si
      bajaron muestran su tachado igual. */
-  const todasEnBaja = OF.every(enOferta);
+  const todasEnBaja = OF.every(m => enOferta(m) || ahorroSellado(m) > 0);
   $('of-rotulo').textContent = todasEnBaja ? 'Ofertas' : 'Destacados';
   $('of-pista').innerHTML = OF.map(htmlOferta).join('');
   /* Los puntitos son botones comunes con aria-current (29/09). Decían ser
@@ -13957,7 +14065,8 @@ function htmlDatosFicha(m, v){
   // La garantía salió de la tabla: ahora va con el envío y el retiro, debajo
   // del botón, que es donde el cliente la busca antes de decidir.
   const filas = [
-    ['Condición',   v.condicion],
+    // El open box lo dice entero (17/12/2026): ADVAPP manda "Usado"
+    ['Condición',   esOpenBox(v) ? 'Open box (nuevo, con la caja abierta)' : v.condicion],
     // En una cámara el SKU dice el idioma del menú, no un teclado (auditoría
     // 19/10/2026, DP-10: el Z6 II y el Z7 II decían "Teclado · Inglés"). El mismo
     // criterio que el buscador y el mensaje (TECLADO_SI).

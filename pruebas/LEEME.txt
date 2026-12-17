@@ -248,6 +248,13 @@ si alguna falta).
                   ADVAPP desde el <head> (W3-17), las paginas para Google sin
                   precio fijo (W3-06) y las decisiones D13 a D17 de Benja
                   (cuotas, nuevos, agotados sin precio, Instagram, baterias).
+  open-box.js     El open box (Benja, 17/12/2026): un usado de vitrina de
+                  ADVAPP cuyo Estado dice "Open Box" entra aunque los usados
+                  esten apagados, en su rubro y no en Usados, con el rotulo
+                  "Open box", primero de su rubro y de la vidriera de arriba,
+                  con "Sellado USD 510" y lo que se ahorra si el Estado lo
+                  dice, el WhatsApp con "open box", la foto ilustrativa del
+                  sellado, y sin stock nada de eso.
   usados-web.js   La seccion de usados (Benja, 13-14/10/2026), con once
                   usados de ejemplo que se le agregan a la respuesta de
                   ADVAPP adentro de la pagina (el feed no se toca): sin

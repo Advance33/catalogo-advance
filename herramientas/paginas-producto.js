@@ -110,7 +110,10 @@ async function paginasDeProducto(){
        usado se llamaría como la del nuevo, o heredaría la dirección de un
        nuevo que ya no está (asignar_slugs). */
     const usado = typeof esUsadoModelo === 'function' && esUsadoModelo(m);
-    if(usado && !RE_USADO.test(norm(titulo))) titulo += ' usado';
+    // El open box dice "open box" (17/12/2026, ver esOpenBox en index.html)
+    const openBox = usado && typeof esOpenBoxModelo === 'function' && esOpenBoxModelo(m);
+    if(openBox && !RE_OPEN_BOX.test(norm(titulo))) titulo += ' open box';
+    else if(usado && !openBox && !RE_USADO.test(norm(titulo))) titulo += ' usado';
     const versiones = [];
     for(const v of vs){
       const colores = partirColores(v.color || '');
@@ -121,7 +124,8 @@ async function paginasDeProducto(){
       /* El teclado y la condición ("Caja blanca") también, si la versión no
          los dice: antes solo aparecían adentro del mensaje (auditoría 06/10) */
       const tec = v.teclado ? nombreTeclado(v.teclado) : '';
-      const cond = String(v.condicion || '').trim();
+      // El open box, "Open box" y no la "Usado" de ADVAPP (17/12/2026)
+      const cond = typeof esOpenBox === 'function' && esOpenBox(v) ? 'Open box' : String(v.condicion || '').trim();
       for(const extra of [tec, cond]){
         if(extra && !norm(version).includes(norm(extra.replace(/^Teclado\s+/i, '')))) version = [version, extra].filter(Boolean).join(' · ');
       }
@@ -151,7 +155,9 @@ async function paginasDeProducto(){
       familia: familia(rep),
       titulo,
       // El título grande también dice "usado" (14/10/2026)
-      nombre: ((t => usado && t && !RE_USADO.test(norm(t)) ? t + ' usado' : t)(String(m.titulo || m.desc || '').trim())) || titulo,
+      // y el open box, "open box" (17/12/2026)
+      nombre: ((t => openBox ? (t && !RE_OPEN_BOX.test(norm(t)) ? t + ' open box' : t)
+                    : usado && t && !RE_USADO.test(norm(t)) ? t + ' usado' : t)(String(m.titulo || m.desc || '').trim())) || titulo,
       marca: rep.marca || m.marca || '',
       categoria: m.cat || rep.cat || '',
       rubro: plural(m.cat || rep.cat || ''),

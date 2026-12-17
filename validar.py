@@ -469,6 +469,21 @@ def pagina_lo_toma_como_usado(f):
                 (not cond and RE_USADO_PAGINA.search(norm(limpio(f.get('Categoría')) or ''))))
 
 
+# El open box (Benja, 17/12/2026; esOpenBox en index.html): un usado de
+# vitrina cuyo Estado (Detalle) dice "Open Box". La página lo muestra aunque
+# los usados estén apagados, y en su categoría, no en el rubro Usado.
+RE_OPEN_BOX_PAGINA = re.compile(r'\bopen ?box\b')
+
+
+def pagina_lo_toma_como_open_box(f):
+    texto = '%s %s' % (limpio(f.get('Condición')) or '', limpio(f.get('Detalle')) or '')
+    return pagina_lo_toma_como_usado(f) and bool(RE_OPEN_BOX_PAGINA.search(norm(texto)))
+
+
+def va_al_rubro_usado(f):
+    return pagina_lo_toma_como_usado(f) and not pagina_lo_toma_como_open_box(f)
+
+
 def usados_en_la_web():
     """La llave USADOS_EN_LA_WEB de index.html (Benja, 15/12/2026: «quitá la
     sección de usados de momento»). En false la página no carga ningún usado,
@@ -487,7 +502,7 @@ def regla_categorias(filas, ctx):
     # usado vino con la Condición vacía y la categoría «Celular Usado», y el
     # aviso dio GRAVE «"Celular Usado" no está en CATS_PLURAL», un chip que la
     # página nunca arma.
-    cats = set(CAT_USADO if pagina_lo_toma_como_usado(f)
+    cats = set(CAT_USADO if va_al_rubro_usado(f)
                else renombre.get(norm(f['Categoría'].strip()), f['Categoría'].strip())
                for f in filas if limpio(f['Categoría']) or pagina_lo_toma_como_usado(f))
 
@@ -1453,10 +1468,11 @@ def main():
         return 2
     print('Filas: %d\n' % len(filas))
     if not usados_en_la_web():
-        usados = [f for f in filas if pagina_lo_toma_como_usado(f)]
+        # El open box sí se revisa: la página lo muestra (17/12/2026)
+        usados = [f for f in filas if va_al_rubro_usado(f)]
         if usados:
             print('Usados apagados en la web (USADOS_EN_LA_WEB = false): %d fila(s) de usados no se revisan\n' % len(usados))
-            filas = [f for f in filas if not pagina_lo_toma_como_usado(f)]
+            filas = [f for f in filas if not va_al_rubro_usado(f)]
 
     graves, avisos = [], []
     for nombre, regla, donde in REGLAS:

@@ -110,7 +110,10 @@ async function paginasDeProducto(){
        usado se llamaría como la del nuevo, o heredaría la dirección de un
        nuevo que ya no está (asignar_slugs). */
     const usado = typeof esUsadoModelo === 'function' && esUsadoModelo(m);
-    if(usado && !RE_USADO.test(norm(titulo))) titulo += ' usado';
+    // El open box dice "open box" (17/12/2026, ver esOpenBox en index.html)
+    const openBox = usado && typeof esOpenBoxModelo === 'function' && esOpenBoxModelo(m);
+    if(openBox && !RE_OPEN_BOX.test(norm(titulo))) titulo += ' open box';
+    else if(usado && !openBox && !RE_USADO.test(norm(titulo))) titulo += ' usado';
     const versiones = [];
     for(const v of vs){
       const colores = partirColores(v.color || '');

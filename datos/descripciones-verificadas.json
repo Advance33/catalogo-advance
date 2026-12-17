@@ -1498,15 +1498,15 @@
     "https://www.dell.com/en-us/shop/dell-laptops/dell-15-laptop/spd/dell-dc15250-laptop"
    ]
   },
-  "69c162bfcd671819231e9166b566bd2113d26cee0c3816bf5fd5d350789c51f5": {
-   "modelo": "Dell 15 (DC15250) con Intel Core i7-1355U, 8 GB y 512 GB, Carbon Black",
+  "471afb36d921c0acaf068caab4c58718e8ebc9ed203109907a7723acfdddb81b": {
+   "modelo": "Dell 15 (DC15250) con Intel Core i7-1355U, 8 GB y 512 GB",
    "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-V2-xiaomi-dell.json",
+   "informe": "informe-CR-dell.json",
    "fuentes": [
-    "https://dl.dell.com/content/manual23417902-dell-15-dc15250-manual-del-propietario.pdf?language=es-mx",
-    "https://www.dell.com/es-es/shop/port%C3%A1tiles-de-dell/port%C3%A1til-dell-15/spd/dell-dc15250-laptop",
-    "https://www.dell.com/en-us/shop/dell-laptops/dell-15-laptop/spd/dell-dc15250-laptop"
+    "https://dl.dell.com/content/manual23417902-dell-15-dc15250-manual-del-propietario.pdf?language=es-mx (copia bajada hoy, sha1 4a7675b0…, la misma de V2 y V7: tabla 3 medidas del chasis de plástico 358,50 x 235,56 x 16,96/18,99 mm; tabla 4 i7-1355U; tabla 6 memoria; tabla 10 «Micrófono integrado único (para computadoras enviadas con chasis de plástico)»; tabla 16 cámara HD en el chasis de plástico. El manual no nombra colores)",
+    "https://www.dell.com/es-es/shop/port%C3%A1tiles-de-dell/port%C3%A1til-dell-15/spd/dell-dc15250-laptop (copia bajada hoy por el verificador V7, trabajo-v-V7-dell/dell-es.html: «Elige entre las opciones de color Platinum Silver y Carbon Black», «Colores: Carbon Black (plástico)», «Cubierta: Metal Silver», «Reposamuñecas negro carbón»)",
+    "https://www.dell.com/en-us/shop/dell-laptops/dell-15-laptop/spd/dell-dc15250-laptop (copia bajada hoy por el verificador V2, trabajo-v-V2-xiaomi-dell/dell-us.html: «Choose from aluminum platinum silver and textured plastic carbon black color options»; la galería llama «black» (data-color-name=black) a la opción Carbon Black)"
    ]
   },
   "452c77bebfa661be85edfd594a0aeb8a6942489eb76e6bf9f81a5d0e9e8fbbe9": {

@@ -82453,13 +82453,13 @@
       "notas": "La fila dice «Tamron 12-20mm F/2.8 Nikon Z A084» y ADVAPP trae la montura Nikon Z. En tamron.com el Model A084 es el «12-20mm F2.8», zoom para mirrorless full frame, en Sony E (a la venta desde el 30/07/2026) y Nikon Z (desde el 27/08/2026): calza con la fila. Medidas y peso van los de Nikon Z (121,3 mm y 585 g; los 119,3 mm y 570 g de la presentación son de Sony E). El anillo de apertura y la traba del iris son solo de Sony E: no van. Una sola versión posible: no salió nada por la regla de Benja del 27/10/2026: sólo lo que es igual en todas las versiones posibles. El filtro sale de «Filter Size: - (Integrated rear filter holder)». Tamron ya no usa «Di III VXD» en el nombre de este modelo."
     },
     {
-      "modelo": "Dell 15 (DC15250) con Intel Core i7-1355U, 8 GB y 512 GB, Carbon Black",
+      "modelo": "Dell 15 (DC15250) con Intel Core i7-1355U, 8 GB y 512 GB",
       "codigos": [
         "AT-0655"
       ],
       "venta": [
         "Notebook de 15,6\" Full HD con Intel Core i7-1355U de 13.ª generación (10 núcleos, hasta 5 GHz), 8 GB de RAM y SSD de 512 GB.",
-        "Chasis de plástico texturado Carbon Black, con HDMI, USB-C, USB 3.2, USB 2.0 y lector de tarjetas SD."
+        "Chasis de plástico texturado negro, con HDMI, USB-C, USB 3.2, USB 2.0 y lector de tarjetas SD."
       ],
       "importante": [
         {
@@ -82577,7 +82577,7 @@
           "datos": [
             [
               "Chasis",
-              "Plástico texturado, Carbon Black"
+              "Plástico texturado, negro"
             ],
             [
               "Medidas",
@@ -82605,7 +82605,7 @@
         }
       ],
       "verificado": "2026-12-17",
-      "notas": "Entrada nueva para AT-0655, armada desde la publicada y verificada de la misma notebook con 16 GB (AT-0647, que no se toca). Solo cambia la RAM: «16 GB» pasó a «8 GB» y se sumó que los 8 GB vienen en un solo módulo (manual, tabla 6: todas las configuraciones de 8 GB son «1 de 8 GB»; tienda es-es: «8 GB: 1 x 8 GB»). La tienda es-es (17/12/2026) ofrece el DC15250 con 8 GB (1 x 8 GB), SSD de 512 GB y «Carbon Black (plástico)», con el Intel Core i7-1355U como opción disponible; el manual admite 8 GB (1 de 8 GB) con cualquiera de sus procesadores. Las dos filas dicen «Black» y «Carbon Black»: Dell vende el Dell 15 solo en «Carbon Black (plástico)» y «Cubierta: Metal Silver» (es-es; en-us: «aluminum platinum silver and textured plastic carbon black»), así que el único negro es el Carbon Black de plástico; de ahí salen el chasis, la cámara HD y el micrófono único, como en AT-0647. No va el idioma del teclado (la fila dice «en»).\nLa fila puede ser cualquier configuración de fábrica con i7-1355U, 8 GB, 512 GB y Carbon Black, y Dell la arma con teclado con o sin luz, Windows 11 Home o Pro (el manual suma Home en modo S, Pro National Academic y Ubuntu 22.04), batería de 3 celdas y 41 Wh o de 4 celdas y 54 Wh, memoria DDR4 (2666 MT/s) o DDR5 (4400, 5200 o 5600 MT/s), tres pantallas (120 Hz WVA, 60 Hz WVA táctil, 60 Hz IPS), dos módulos inalámbricos, USB-C solo de datos o con DisplayPort 1.4 y Power Delivery, lector de huellas opcional y distinto peso. Por la regla de Benja del 27/10/2026: sólo lo que es igual en todas las versiones posibles, todo eso quedó afuera, igual que en AT-0647. Gráficos: «integrados de Intel, con memoria compartida» (el manual da «Gráficos Intel Iris Xe/Gráficos Intel UHD» y la tienda es-es «Gráficos Intel UHD» con 1 x 8 GB). Medidas: las del manual para el chasis de plástico (la tienda es-es redondea a 358,56 x 235,60 mm). Sin otros datos nuevos."
+      "notas": "Entrada nueva para AT-0655, armada desde la publicada y verificada de la misma notebook con 16 GB (AT-0647, que no se toca). Solo cambia la RAM: «16 GB» pasó a «8 GB» y se sumó que los 8 GB vienen en un solo módulo (manual, tabla 6: todas las configuraciones de 8 GB son «1 de 8 GB»; tienda es-es: «8 GB: 1 x 8 GB»). La tienda es-es (17/12/2026) ofrece el DC15250 con 8 GB (1 x 8 GB), SSD de 512 GB y «Carbon Black (plástico)», con el Intel Core i7-1355U como opción disponible; el manual admite 8 GB (1 de 8 GB) con cualquiera de sus procesadores. Las dos filas dicen «Black» y «Carbon Black»: Dell vende el Dell 15 solo en «Carbon Black (plástico)» y «Cubierta: Metal Silver» (es-es; en-us: «aluminum platinum silver and textured plastic carbon black»), así que el único negro es el Carbon Black de plástico; de ahí salen el chasis, la cámara HD y el micrófono único, como en AT-0647. No va el idioma del teclado (la fila dice «en»).\nLa fila puede ser cualquier configuración de fábrica con i7-1355U, 8 GB, 512 GB y Carbon Black, y Dell la arma con teclado con o sin luz, Windows 11 Home o Pro (el manual suma Home en modo S, Pro National Academic y Ubuntu 22.04), batería de 3 celdas y 41 Wh o de 4 celdas y 54 Wh, memoria DDR4 (2666 MT/s) o DDR5 (4400, 5200 o 5600 MT/s), tres pantallas (120 Hz WVA, 60 Hz WVA táctil, 60 Hz IPS), dos módulos inalámbricos, USB-C solo de datos o con DisplayPort 1.4 y Power Delivery, lector de huellas opcional y distinto peso. Por la regla de Benja del 27/10/2026: sólo lo que es igual en todas las versiones posibles, todo eso quedó afuera, igual que en AT-0647. Gráficos: «integrados de Intel, con memoria compartida» (el manual da «Gráficos Intel Iris Xe/Gráficos Intel UHD» y la tienda es-es «Gráficos Intel UHD» con 1 x 8 GB). Medidas: las del manual para el chasis de plástico (la tienda es-es redondea a 358,56 x 235,60 mm). Sin otros datos nuevos.\n17/12/2026 (revisión del PR): una fila dice «Black» y otra «Carbon Black»; para que ninguna muestre un nombre de color que no es el suyo, el chasis va como «negro» (el único negro de Dell para el Dell 15 es Carbon Black de plástico)."
     },
     {
       "modelo": "motorola edge 60 pro (12 GB + 512 GB)",

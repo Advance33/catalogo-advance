@@ -8588,12 +8588,12 @@ function nombreGrupo(vs){
   };
   if(vs.length === 1) return sinLaMarca(vs[0].desc);
   const n = prefijoComun(vs.map(v => v.desc || ''));
-  if(n) return sinLaMarca(n);
+  if(n) return sinLaMarca(kitEsVersion(n, vs));
   /* Sin comienzo comun, se prueba sin la marca. Antes se rendia y ponia el
      nombre ENTERO de la primera fila: el Galaxy S26 salia titulado "Samsung
      Galaxy S26 12/256GB (Black)" con los 512GB y los otros colores adentro. */
   const sm = prefijoComun(vs.map(v => sinMarca(v.desc, v.marca)));
-  if(sm) return sinLaMarca(sm);
+  if(sm) return sinLaMarca(kitEsVersion(sm, vs));
   /* Y con una sola palabra en común, esa palabra, si no es la marca (01/10).
      Desde que la tarjeta es la madre del SKU, una palabra sí nombra al modelo:
      "EarPods Lightning" y "EarPods USB-C" son los EarPods, y los botones dicen
@@ -8616,6 +8616,26 @@ function nombreGrupo(vs){
   vs.forEach(v => { const n = sinColores(v.desc); veces.set(n, (veces.get(n) || 0) + 1); });
   const masVeces = [...veces.entries()].sort((a, b) => b[1] - a[1])[0][0];
   return sinLaMarca(masVeces || vs[0].desc);
+}
+
+/* El kit es la versión, no el modelo (17/12/2026). La tarjeta de la EOS R100
+   juntaba "Canon EOS R100 Kit 18-45" y "EOS R100 Kit 18-45 / 55-210" (la
+   misma madre de SKU): el comienzo común era "EOS R100 Kit 18-45" y los
+   botones decían "/ 55-210" y "Base". Si a alguna fila no le queda nada
+   después del nombre (sin la marca ni el paréntesis de colores) y el nombre
+   dice "Kit", el nombre corta antes del Kit: la tarjeta es "EOS R100" y los
+   botones "Kit 18-45" y "Kit 18-45 / 55-210". Si a todas les queda algo
+   ("Z50 II Kit 16-50" con "+ 50-250" y "+ SD"), el nombre no se toca. */
+function kitEsVersion(nombre, vs){
+  const corto = String(nombre || '').replace(/\s+kit\b.*$/i, '').replace(/[\s\-–/·(]+$/, '').trim();
+  if(corto === String(nombre || '').trim() || !corto) return nombre;
+  if(norm(corto) === norm(vs[0].marca)) return nombre;     // "Canon" solo no nombra nada
+  // Los dos lados limpios igual: sin paréntesis, sin la marca
+  const limpio = (s, marca) => norm(sinMarca(String(s || '').replace(RE_PAREN, ' ').replace(/\s+/g, ' ').trim(), marca));
+  const nada = vs.map(v => limpio(v.desc, v.marca) === limpio(nombre, v.marca));
+  // A alguna no le queda nada y a otra si: si a ninguna le queda nada, el kit
+  // es el mismo para todas (se distinguen por el color) y queda en el nombre
+  return nada.some(Boolean) && !nada.every(Boolean) ? corto : nombre;
 }
 
 /* El agregado que TODAS las filas dicen al final, después de lo que las

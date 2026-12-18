@@ -2,6 +2,67 @@
  "formato": "verificadas/1",
  "leeme": "Huellas de las descripciones que pasaron el verificador. Lo escribe herramientas/verificar-descripciones.py; no se edita a mano.",
  "verificadas": {
+  "79b616aed9b4dd05afb70cc1a2bd2668c34e11d079d108dd38f1e75b033078e8": {
+   "modelo": "ASUS TUF Gaming A16 (2025) FA608PM con AMD Ryzen 9, RTX 5060 y 1 TB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V10-r2.json",
+   "fuentes": [
+    "copia bajada hoy en trabajo-v-V10-asus/: https://www.asus.com/us/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-a16-2025/techspec/",
+    "copia bajada hoy en trabajo-v-V10-asus/: https://www.asus.com/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-a16-2025/techspec/"
+   ]
+  },
+  "c9c8bb900dec8f6704b9f01ff0be587f3448c0fab492d1e7df9121007a209e37": {
+   "modelo": "ASUS V16 (V3607VP) con Intel Core 7 240H, RTX 5070, 32 GB y 1 TB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V10-r2.json",
+   "fuentes": [
+    "copia bajada hoy en trabajo-v-V10-asus/: https://www.asus.com/laptops/for-gaming/all-series/asus-v16-v3607/techspec/"
+   ]
+  },
+  "8c9019b2f15f06856113ee8b6fe4fdd6e0b9ed80bb548e4366a473fa23b28b06": {
+   "modelo": "Acer Aspire 14 AI (A14-52MT-94H5) con Intel Core Ultra 9 288V, 32 GB y 1 TB, Iron",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V14-acer.json",
+   "fuentes": [
+    "https://www.acer.com/us-en/laptops/aspire/aspire-14-ai-intel/pdp/NX.JK7AA.003 (Chrome sin ventana, 17/12/2026: «Custom 404 Not Found»)",
+    "https://web.archive.org/cdx/search/cdx?url=acer.com/us-en/laptops/aspire/aspire-14-ai-intel/pdp/NX.JK7AA.003 (lista de capturas: 3)",
+    "https://web.archive.org/web/20260416024030id_/https://www.acer.com/us-en/laptops/aspire/aspire-14-ai-intel/pdp/NX.JK7AA.003",
+    "https://web.archive.org/web/20251127161509id_/https://www.acer.com/us-en/laptops/aspire/aspire-14-ai-intel/pdp/NX.JK7AA.003",
+    "https://web.archive.org/web/20251127000714id_/https://www.acer.com/us-en/laptops/aspire/aspire-14-ai-intel/pdp/NX.JK7AA.003"
+   ]
+  },
+  "297fe5b0ec036aa2d68768a5ec5fc5d9eb867b0c421a72750ec5a943e157821d": {
+   "modelo": "Acer Aspire 16 AI (A16-52MT-78LQ) con Intel Core Ultra 7 256V, 16 GB y 512 GB, Iron",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V14-acer.json",
+   "fuentes": [
+    "https://www.acer.com/us-en/laptops/aspire/aspire-14-16-ai-intel/pdp/NX.JNKAA.003 (Chrome sin ventana, 17/12/2026 11:41; idéntica a la que bajó el redactor a las 11:26)"
+   ]
+  },
+  "faeaf3496a879f90aebec50b98cffb1597adaed628870c0818516e573328f194": {
+   "modelo": "Acer Nitro V 15 (ANV15-52-74SD) con Intel Core i7-13620H, RTX 5060, 16 GB y 512 GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V14-r2.json",
+   "fuentes": [
+    "https://www.acer.com/us-en/laptops/nitro/nitro-v-15/pdp/NH.U1NAA.003 (Chrome sin ventana, perfil temporal en trabajo-v-V14-r2/, 17/12/2026 11:54, terminó solo en 7 s: tabla idéntica fila por fila a mis lecturas de 11:43, 11:43 y 11:48)",
+    "copia del redactor: https://www.acer.com/us-en/laptops/nitro/nitro-v-15/pdp/NH.U1NAA.003 (trabajo-NB4/anv1552-74SD-us-NHU1NAA003.html, bajada 17/12/2026 11:27; ficha anterior al cambio)",
+    "https://www.acer.com/us-en/laptops/nitro/nitro-v-15/pdp/NH.U1NAA.003 (mis lecturas de la primera vuelta: trabajo-v-V14-acer/74SD-us-NHU1NAA003.html, -b.html y -c.html, 11:43, 11:43 y 11:48)"
+   ]
+  },
+  "22a0eaf2acf3d9c8e045e65105dda78900707a4b27df78c5e574f9e6e8ff4b6e": {
+   "modelo": "Acer Nitro V 16S AI (ANV16S-41-R2AJ) con AMD Ryzen 7 260, RTX 5060, 32 GB y 1 TB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V14-acer.json",
+   "fuentes": [
+    "https://www.acer.com/ca-en/laptops/nitro/nitro-v-16s-ai-amd/pdp/NH.QZYAA.001 (Chrome sin ventana, 17/12/2026 11:45; idéntica a la que bajó el redactor a las 11:27)"
+   ]
+  },
   "2cbba24e95f86bedfaa17da0eec04de6c70c5fddcef2f932282d596f2993bc03": {
    "modelo": "Adaptador de corriente USB-C de 20 W",
    "fecha": "2026-10-21",
@@ -74,15 +135,28 @@
     "https://support.apple.com/es-la/148760"
    ]
   },
-  "428bb15674adbe3e50c4c0bd76dbbd050176717e2c75976ed8330126bd4e6aad": {
-   "modelo": "AirPods Max 2",
-   "fecha": "2026-10-01",
+  "36a85c3371ec57a6f8cbf983ed549a1081b8074de627c8735927d0708c9b6f14": {
+   "modelo": "AirPods Max (USB-C, 2024)",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-07.json",
+   "informe": "informe-V13-r2.json",
+   "fuentes": [
+    "https://support.apple.com/es-la/121205",
+    "https://support.apple.com/en-us/121205",
+    "https://support.apple.com/es-la/109525"
+   ]
+  },
+  "dcc22d8a363af15fbc65f2b43c7d65ee636bf009ae7ce1ce1c4344346f2773c5": {
+   "modelo": "AirPods Max 2 (chip H2)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V5-apple.json",
    "fuentes": [
     "https://www.apple.com/la/airpods-max/specs/",
     "https://www.apple.com/la/airpods-max/",
-    "https://support.apple.com/es-lamr/123185"
+    "https://www.apple.com/airpods-max/specs/",
+    "https://www.apple.com.cn/airpods-max/specs/",
+    "https://support.apple.com/es-lamr/109525"
    ]
   },
   "e60bbd2f30da3dce8120ad81a3af50b4444446599e8e9a995d283a140b891ebe": {
@@ -167,6 +241,20 @@
     "https://support.apple.com/es-lamr/108937"
    ]
   },
+  "19ba42cee04744210bc51d69314ceabe29577a4bf52edd10eefbc21012af1e4f": {
+   "modelo": "Apple TV 4K",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V1-apple.json",
+   "fuentes": [
+    "https://support.apple.com/es-la/101605",
+    "https://support.apple.com/en-us/101605",
+    "https://support.apple.com/es-la/149359",
+    "https://support.apple.com/es-la/111839",
+    "https://support.apple.com/es-la/111922",
+    "https://support.apple.com/es-la/111929"
+   ]
+  },
   "857a7496171f74e0906313186e211d1bae9f3a6db8e0dbf1ff93633b40a31e75": {
    "modelo": "Apple Watch SE (2.ª generación) GPS",
    "fecha": "2026-10-01",
@@ -225,6 +313,18 @@
     "https://support.apple.com/en-us/125095"
    ]
   },
+  "9f208628d7264c3b16f4eb18b12732b3332baff7f3c9428f064e16d1e3cc5c37": {
+   "modelo": "Apple Watch Ultra 4 49 mm",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V5-apple.json",
+   "fuentes": [
+    "https://www.apple.com/la/apple-watch-ultra-4/specs/",
+    "https://www.apple.com/apple-watch-ultra-4/specs/",
+    "https://www.apple.com.cn/apple-watch-ultra-4/specs/",
+    "https://support.apple.com/es-lamr/108056"
+   ]
+  },
   "29422a6d020b29a52f53e82e61a58f3c2c977f039ad5dec32baae28b961415e9": {
    "modelo": "Batería MagSafe para el iPhone Air",
    "fecha": "2026-10-21",
@@ -257,6 +357,16 @@
     "https://www.nikon.es/es_ES/product/accessories/camera-accessories/en-el20a-rechargeable-li-ion-battery-VFB11601",
     "https://www.nikonusa.com/p/en-el20a-rechargeable-li-ion-battery/3767/overview",
     "https://www.nikon.es/es_ES/product/cameras/compact/coolpix-p1100"
+   ]
+  },
+  "243f8b57ecac8e9bffd60f26ea46a27033b91b7a805a9233b6f5c44b397cf071": {
+   "modelo": "Cable Thunderbolt 3 (USB-C) de Apple (0,8 m)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V1-apple.json",
+   "fuentes": [
+    "https://support.apple.com/es-la/111750",
+    "https://support.apple.com/en-us/111750"
    ]
   },
   "725dd9f9c2489068affe143cc148bb67b2f18736adf7674d27632b275b270527": {
@@ -422,15 +532,15 @@
     "https://www.canon.es/lenses/rf-lenses/ (no está en fuentes; listado de objetivos, la página arma el resto con JavaScript)"
    ]
   },
-  "111470d0e0ace0f1345c30a59e2e9aa512b20195fe4a490a310290719dee4dba": {
-   "modelo": "Canon EOS R100 + RF-S 18-45mm F4.5-6.3 IS STM + RF-S 55-210mm F5-7.1 IS STM",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "7aaef3202ed0917e0430f21524c685001016ed462ed9b8cbbb0358293de4a727",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-02)",
+  "db163bfbbc6ad443a83d70c083a4aeededefe36aeefd2d939d877272d2fd109b": {
+   "modelo": "Canon EOS R100 (kit RF-S 18-45mm o kit RF-S 18-45mm + RF-S 55-210mm)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V16-r3b.json",
    "fuentes": [
-    "https://www.canon.es/cameras/eos-r100/specifications/",
-    "https://www.canon.co.uk/store/canon-eos-r100-mirrorless-camera-rf-s-18-45mm-is-stm-lens-rf-s-55-210mm-is-stm-lens/6052C035/"
+    "copia de la vuelta anterior bajada hoy (trabajo-v-V16-r3/asia-r100.html): https://asia.canon/en/consumer/eos-r100/body/product",
+    "https://www.canon.es/cameras/eos-r100/specifications/ (403 Access Denied hoy, trabajo-v-V16-r2/es-r100-spec.html: no legible)",
+    "https://www.canon.co.uk/store/canon-eos-r100-mirrorless-camera-rf-s-18-45mm-is-stm-lens-rf-s-55-210mm-is-stm-lens/6052C035/ (403 Access Denied hoy, trabajo-v-V16-r2/uk-r100-kit.html: no legible)"
    ]
   },
   "35089acc38569173cc1ef55aa332823596c9b97b6666602e36f144a405b4f31d": {
@@ -499,15 +609,16 @@
     "https://www.canon.co.uk/store/canon-eos-r50-v-mirrorless-camera-rf-s-14-30mm-f4-6-3-is-stm-pz-lens/6895C020/"
    ]
   },
-  "1fbdea8f1ff7c93d89f15faddd843924d8eb9ec2408605febd74f7def40fbcdb": {
-   "modelo": "Canon EOS R6 Mark II",
-   "fecha": "2026-10-21",
+  "8a73fe635c9ae20313dd81b8a7b9d9a443e1f3e1db8bbb779d3932470afc6fab": {
+   "modelo": "Canon EOS R6 Mark II (cuerpo y kit RF 24-105mm F4-7.1 IS STM)",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-D01b.json",
+   "informe": "informe-V16-r3.json",
    "fuentes": [
-    "https://www.canon.es/cameras/eos-r6-mark-ii/specifications/",
-    "https://www.canon.es/cameras/eos-r6-mark-ii/",
-    "https://www.canon.es/store/canon-cuerpo-de-la-camara-mirrorless-canon-eos-r6-mark-ii/5666C004/"
+    "https://asia.canon/en/consumer/eos-r6-mark-ii/body/product",
+    "https://www.canon.es/cameras/eos-r6-mark-ii/specifications/ (403 Access Denied hoy: no legible)",
+    "https://www.canon.es/cameras/eos-r6-mark-ii/ (mismo sitio bloqueado: no se intentó de nuevo)",
+    "https://www.canon.es/store/canon-cuerpo-de-la-camara-mirrorless-canon-eos-r6-mark-ii/5666C004/ (mismo sitio bloqueado: no se intentó de nuevo)"
    ]
   },
   "e72c1939398a08a73f6fadf0532de17c75bb0e3ad626e886e3555b98ac1fe070": {
@@ -544,15 +655,28 @@
     "https://www.canon.es/store/canon-cuerpo-de-la-camara-mirrorless-eos-r7-de-canon/5137C003/"
    ]
   },
-  "464131d585fd547b3e3129df0ef2a885604b743cd2e96aa4a6d3140a2b5f3e89": {
-   "modelo": "Canon EOS R8 + RF 24-50mm F4.5-6.3 IS STM",
-   "fecha": "2026-10-21",
+  "a6301ba3263771601a71863d9eadb87b0fb81910a23ae04195d04a69654a4a91": {
+   "modelo": "Canon EOS R8 (cuerpo y kit RF 24-50mm F4.5-6.3 IS STM)",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-D01b.json",
+   "informe": "informe-V16-r2.json",
    "fuentes": [
-    "https://www.canon.es/cameras/eos-r8/specifications/",
-    "https://www.canon.es/cameras/eos-r8/",
-    "https://www.canon.es/store/canon-camara-mirrorless-canon-eos-r8-objetivo-rf-24-50mm-f4-5-6-3-is-stm/5803C013/"
+    "https://asia.canon/media/document/2024/01/31/0760726d81924a228de4a1f19f0292fd_Canon+R8+Brochure_cr8.pdf (HEAD hoy: 200; texto leído de la copia trabajo-v-V16-r3/pdf/asia-r8-brochure.pdf, mismo tamaño)",
+    "copia de la primera vuelta (trabajo-v-V16-r3/asia-r8.html, bajada hoy): https://asia.canon/en/consumer/eos-r8/body/product",
+    "https://www.canon.es/cameras/eos-r8/specifications/ (403 Access Denied hoy: no legible)",
+    "https://www.canon.es/cameras/eos-r8/ (mismo sitio bloqueado: no se intentó)",
+    "https://www.canon.es/store/canon-camara-mirrorless-canon-eos-r8-objetivo-rf-24-50mm-f4-5-6-3-is-stm/5803C013/ (mismo sitio bloqueado: no se intentó)"
+   ]
+  },
+  "8b96e2a3a004fa62dfa8d3556c24fb4d58e8d52bebacceede8d7e9f80e61a3d2": {
+   "modelo": "Canon EOS R8 Mark II + RF 24-50mm F4.5-6.3 IS STM",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V6-r2.json",
+   "fuentes": [
+    "copia de la primera vuelta (HTML crudo): https://www.canon.es/cameras/eos-r8-mark-ii/specifications/",
+    "copia de la primera vuelta (HTML crudo): https://www.canon.es/cameras/eos-r8-mark-ii/",
+    "copia de la primera vuelta (HTML crudo): https://asia.canon/en/consumer/eos-r8-mark-ii/rf24-50mm-f-4-5-6-3-is-stm/product"
    ]
   },
   "b4d8959ec3e0a94cc999caf2bb99915b67e7c5050b8e567e0d8a4c59c3470b8f": {
@@ -660,6 +784,15 @@
    "fuentes": [
     "https://www.canon.es/lenses/rf-100-400-f5-6-8-is-usm/specifications/",
     "https://global.canon/en/c-museum/product/rf511.html"
+   ]
+  },
+  "42a4c3f54c1f5beaefd4b67da7489413b077e438edd7f5f664c3211226eaa3eb": {
+   "modelo": "Canon RF 100-500mm F4.5-7.1 L IS USM",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V6-r2.json",
+   "fuentes": [
+    "copia de la primera vuelta (HTML crudo): https://www.canon.es/lenses/rf-100-500mm-f-4-5-7-1-l-is-usm/specifications/"
    ]
   },
   "64fa13bfc2f727fc28e6e2d4452df50d75c46b30e4dd7f02a50e93a82bd08eaf": {
@@ -1344,6 +1477,16 @@
     "https://www.dji.com/mx/support/product/mavic-3"
    ]
   },
+  "381a6e0f750992df107d299d0d26d28bf60fa11837bcf89afc388cc8018de492": {
+   "modelo": "Dell 15 (DC15250) con Intel Core i5-1334U, 8 GB y 512 GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V7-dell.json",
+   "fuentes": [
+    "https://dl.dell.com/content/manual23417902-dell-15-dc15250-manual-del-propietario.pdf?language=es-mx (bajado hoy, rev. A07 de agosto de 2026; es el mismo archivo que la copia del redactor: sha1 4a7675b0…)",
+    "https://www.dell.com/es-es/shop/port%C3%A1tiles-de-dell/port%C3%A1til-dell-15/spd/dell-dc15250-laptop (bajada hoy con curl, 200: configurador con i5-1334U, «8 GB: 1 x 8 GB», 512 GB, «Carbon Black (plástico)» y «Cubierta: Metal Silver»)"
+   ]
+  },
   "99aae7f0af64d7a3de136f683c3118430ec9a0a90e2ad9eb290b967f78918928": {
    "modelo": "Dell 15 (DC15250) con Intel Core i7-1355U, 16 GB y 512 GB, Carbon Black",
    "fecha": "2026-10-27",
@@ -1353,6 +1496,17 @@
     "https://dl.dell.com/content/manual23417902-dell-15-dc15250-manual-del-propietario.pdf?language=es-mx",
     "https://www.dell.com/es-es/shop/port%C3%A1tiles-de-dell/port%C3%A1til-dell-15/spd/dell-dc15250-laptop",
     "https://www.dell.com/en-us/shop/dell-laptops/dell-15-laptop/spd/dell-dc15250-laptop"
+   ]
+  },
+  "471afb36d921c0acaf068caab4c58718e8ebc9ed203109907a7723acfdddb81b": {
+   "modelo": "Dell 15 (DC15250) con Intel Core i7-1355U, 8 GB y 512 GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-CR-dell.json",
+   "fuentes": [
+    "https://dl.dell.com/content/manual23417902-dell-15-dc15250-manual-del-propietario.pdf?language=es-mx (copia bajada hoy, sha1 4a7675b0…, la misma de V2 y V7: tabla 3 medidas del chasis de plástico 358,50 x 235,56 x 16,96/18,99 mm; tabla 4 i7-1355U; tabla 6 memoria; tabla 10 «Micrófono integrado único (para computadoras enviadas con chasis de plástico)»; tabla 16 cámara HD en el chasis de plástico. El manual no nombra colores)",
+    "https://www.dell.com/es-es/shop/port%C3%A1tiles-de-dell/port%C3%A1til-dell-15/spd/dell-dc15250-laptop (copia bajada hoy por el verificador V7, trabajo-v-V7-dell/dell-es.html: «Elige entre las opciones de color Platinum Silver y Carbon Black», «Colores: Carbon Black (plástico)», «Cubierta: Metal Silver», «Reposamuñecas negro carbón»)",
+    "https://www.dell.com/en-us/shop/dell-laptops/dell-15-laptop/spd/dell-dc15250-laptop (copia bajada hoy por el verificador V2, trabajo-v-V2-xiaomi-dell/dell-us.html: «Choose from aluminum platinum silver and textured plastic carbon black color options»; la galería llama «black» (data-color-name=black) a la opción Carbon Black)"
    ]
   },
   "452c77bebfa661be85edfd594a0aeb8a6942489eb76e6bf9f81a5d0e9e8fbbe9": {
@@ -1769,6 +1923,17 @@
     "https://www.samsung.com/ie/support/mobile-devices/what-are-the-features-of-the-galaxy-tab-s10-fe-plus-and-s10-fe/"
    ]
   },
+  "a9b83b2f495ffaea64cd56470e54a45c33a9a836785f4d7167fe1ac4d4fd701d": {
+   "modelo": "Galaxy Tab S10 FE+ 5G",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V18-r4.json",
+   "fuentes": [
+    "https://www.samsung.com/es/tablets/galaxy-tab-s/galaxy-tab-s10-fe-plus-gray-128gb-sm-x626bzareub/",
+    "https://searchapi.samsung.com/v6/front/b2c/product/spec/detail?siteCode=es&modelList=SM-X626BZAREUB&specAnnotationYN=Y",
+    "https://www.samsung.com/ie/support/mobile-devices/what-are-the-features-of-the-galaxy-tab-s10-fe-plus-and-s10-fe/"
+   ]
+  },
   "dbdeaefa64aafe4c92bb7aa6f755b1d57baf9e81a0198670f9b40787a8d3d8f8": {
    "modelo": "Galaxy Tab S10 FE+ Wi-Fi",
    "fecha": "2026-10-14",
@@ -1856,18 +2021,18 @@
     "https://searchapi.samsung.com/v6/front/b2c/product/finder/global?type=01010000&siteCode=mx / https://searchapi.samsung.com/v6/front/b2c/product/finder/global?type=01010000&siteCode=uk / https://searchapi.samsung.com/v6/front/b2c/product/finder/global?type=01010000&siteCode=br"
    ]
   },
-  "f153c2a3855cab102f2f508351abd9da1e1ba2674c4948158038aa596a7e8600": {
+  "e45882b732ebb28e1025a7bf9f86cf15daf309c17e72a406dc4b96cf859a25e5": {
    "modelo": "Galaxy Z Fold8 Ultra",
-   "fecha": "2026-10-21",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-D10a.json",
+   "informe": "informe-V18-r4.json",
    "fuentes": [
-    "https://www.samsung.com/mx/smartphones/galaxy-z-fold8-ultra/specs/ (pestañas: SM-F976BZVLLTM = «(256GB)», SM-F976BZVMLTM = «(512GB)», SM-F976BZVVLTM = «(1TB)»)",
-    "https://searchapi.samsung.com/v6/front/b2c/product/spec/detail?siteCode=mx&modelList=SM-F976BZVLLTM&specAnnotationYN=Y (256GB: Memoria 12, Almacenamiento 256)",
-    "https://searchapi.samsung.com/v6/front/b2c/product/spec/detail?siteCode=mx&modelList=SM-F976BZVMLTM&specAnnotationYN=Y (512GB: Memoria 12, Almacenamiento 512; comparada campo por campo con la de 256GB: sólo cambian «Almacenamiento» y «Almacenamiento disponible»)",
+    "https://www.samsung.com/mx/smartphones/galaxy-z-fold8-ultra/specs/",
+    "https://searchapi.samsung.com/v6/front/b2c/product/spec/detail?siteCode=mx&modelList=SM-F976BZVLLTM&specAnnotationYN=Y",
+    "https://searchapi.samsung.com/v6/front/b2c/product/spec/detail?siteCode=mx&modelList=SM-F976BZVMLTM&specAnnotationYN=Y",
+    "https://searchapi.samsung.com/v6/front/b2c/product/spec/detail?siteCode=mx&modelList=SM-F976BZVVLTM&specAnnotationYN=Y",
     "https://www.samsung.com/mx/smartphones/galaxy-z-fold8-ultra/",
-    "https://news.samsung.com/global/samsung-galaxy-z-fold8-ultra-fold8-and-flip8foldables-perfected-for-every-way-of-living («12 GB Memory with 512 GB internal storage»; «with 45W fast charging»)",
-    "https://searchapi.samsung.com/v6/front/b2c/product/finder/global?type=01010000&siteCode=mx y https://searchapi.samsung.com/v6/front/b2c/product/finder/global?type=01010000&siteCode=uk / https://searchapi.samsung.com/v6/front/b2c/product/finder/global?type=01010000&siteCode=br (sólo existe «Galaxy Z Fold8 Ultra» SM-F976B; colores Graphite, Cream, Violet Shadow, Green Shadow)"
+    "https://news.samsung.com/global/samsung-galaxy-z-fold8-ultra-fold8-and-flip8foldables-perfected-for-every-way-of-living"
    ]
   },
   "46db39ad7fe88e8a8318316584d51c0be7c6055f996bbe2f195e9e4884804acc": {
@@ -1948,6 +2113,36 @@
     "https://gopro.com/en/ps/shop/learn-cameras/mission-1",
     "https://gopro.com/en/us/shop/buy-cameras/mission-1-series?product-id=CHDHW-001-master",
     "https://gopro.com/en/us/shop/buy-cameras/mission-1-series?product-id=CHDHW-011-master"
+   ]
+  },
+  "c36cede6b754595af2599af7fda895b2282c803c9fc4d24f79e6a35c1bc59e1d": {
+   "modelo": "HP EliteBook X G1i 14\" con 32 GB y 1 TB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V11-r2.json",
+   "fuentes": [
+    "https://support.hp.com/mx-es/document/ish_11826528-11826573-16 (copia HTML bajada hoy con Chrome sin ventana en trabajo-v-V11-hp/doc-elitebookx-mx-es.html)",
+    "https://support.hp.com/us-en/document/ish_11826528-11826573-16 (copia HTML bajada hoy en trabajo-v-V11-hp/doc-elitebookx-us-en.html)",
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=2102696472 (API de la serie, copia de hoy)",
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=B66TQAT (copia de hoy)",
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=D72JBEA (copia de hoy)",
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=B66TVAT (copia de hoy)",
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=B85MRUT (copia de hoy)",
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=B85MSUT (copia de hoy)",
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=B85MNUT (copia de hoy)",
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=B85MWUT (copia de hoy)",
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=B85PGUT (copia de hoy)"
+   ]
+  },
+  "384b227b65c1c293d1653948d52a2bc443211bc6b2859c78b3af36dd517248d8": {
+   "modelo": "HP OMEN Slim 16 (16-an0075cl) con Intel Core Ultra 9 285H, RTX 5070, 32 GB y 1 TB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V11-r2.json",
+   "fuentes": [
+    "https://support.hp.com/wcc-services/pdp/specifications/us-en?sku=B94T1UA (API de la ficha del número de parte, copia de hoy: «Full-size, 4-zone RGB backlit, shadow black keyboard with numeric keypad and 26-Key Rollover Anti-Ghosting Key technology»)",
+    "https://support.hp.com/wcc-services/pdp/specifications/mx-es?sku=B94T1UA (bajada de nuevo ahora, trabajo-v-V11-r2/: mismo texto, en inglés; HP no da una versión en español)",
+    "https://support.hp.com/us-en/document/ish_12515572-12516081-16 (copia HTML de hoy, trabajo-v-V11-hp/doc-omen-serie.html: «Full-size keyboard with numeric keypad and 26-Key Rollover Anti-Ghosting Key technology | 4-zone RGB backlight»)"
    ]
   },
   "3dc6a76d0620c49862fd2bd6f64a429046c2a71441becdaadab3f98fbe552df1": {
@@ -2087,6 +2282,19 @@
     "https://www.amazon.com/-/es/dp/B0CFPJYX7P"
    ]
   },
+  "f5f83c5ff8c1f4e5e3b785df74e7c7dc6a4cc4c2f432f016cff291994894c012": {
+   "modelo": "Lenovo IdeaPad Duet 5 Chromebook 13,3\" (13Q7C6), 4 GB y 128 GB, Abyss Blue",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V8-r2.json",
+   "fuentes": [
+    "https://psref.lenovo.com/Product/IdeaPad/IP_Duet_5_Chromebook_13Q7C6 (cascarón JS, copia bajada hoy en trabajo-v-V8-lenovo/prod-page.html; su ficha vía API LoadSpecData)",
+    "https://psref.lenovo.com/api/product/Compare/LoadSpecData?ProductKey=IP_Duet_5_Chromebook_13Q7C6 (copia bajada hoy en trabajo-v-V8-lenovo/loadspec.json)",
+    "https://psref.lenovo.com/syspool/Sys/PDF/IdeaPad/IP_Duet_5_Chromebook_13Q7C6/IP_Duet_5_Chromebook_13Q7C6_Spec.PDF (copia bajada hoy en trabajo-v-V8-lenovo/spec.pdf; pie «July 08 2024»)",
+    "https://psref.lenovo.com/api/search/DefinitionFilterAndSearch/ShowModel?product_key=IP_Duet_5_Chromebook_13Q7C6&pageindex=1&pagesize=500&filter=[]&search_rule=1&vertical=true (copia bajada hoy en trabajo-v-V8-lenovo/models.json)",
+    "https://psref.lenovo.com/api/search/DefinitionFilterAndSearch/Suggest?kw=Duet&limit=60 (copia bajada hoy en trabajo-v-V8-lenovo/sug-duet.json)"
+   ]
+  },
   "8b9c95dd2ac2a1c115db9f12c50c952283a9402a022946bc4bb65993842d04bf": {
    "modelo": "Logitech G29 Driving Force (PS5, PS4 y PC)",
    "fecha": "2026-10-21",
@@ -2105,6 +2313,27 @@
    "fuentes": [
     "https://www.logitechg.com/es-ar/shop/p/g923-trueforce-sim-racing-wheel (variante 941-000157 'XBOX Series X|S /XBOX One/PC' con subtítulo '2.3 Nm con el Sistema TRUEFORCE Racing'; 'CONTROLES DE JUEGO EN EL VOLANTE: Todos los controles completos de Xbox Series X|S, Xbox One, PS5 o PS4'; bucle cerrado; pedal de freno progresivo y talón-puntera; G HUB; requisitos Xbox y PC (Windows 11 o 10, 150 MB, USB 2.0); especificaciones del volante y pedales; materiales; medidas y pesos sin cables; caja con fuente de alimentación y la aclaración de la ficha normalizada argentina)",
     "https://www.logitechg.com/en-us/shop/p/g923-trueforce-sim-racing-wheel ('Hall-effect steering sensor', 'Patented carpet grip system', 'Self-calibrating', mismas medidas y pesos, 'ON-WHEEL GAME CONTROLS')"
+   ]
+  },
+  "438761223a85e5e143fe7addf25abca8a4bd8631d9570d37bfd17f366cc54ce0": {
+   "modelo": "MSI Cyborg 17 B2RWFKG-074US con Intel Core 7 240H, 16 GB y 1 TB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V9-msi.json",
+   "fuentes": [
+    "https://us.msi.com/Laptop/Cyborg-17-B2RWX/Specification",
+    "https://storage-asset.msi.com/specSheet/us/nb/Cyborg%2017%20B2RWFKG-074US.pdf"
+   ]
+  },
+  "f2482126b1803daf860a457d3a05809dc525e21368dc9b56974555ef32771f02": {
+   "modelo": "MSI Cyborg A15 AI B2HWFKG-006US con AMD Ryzen 9 270, 16 GB y 1 TB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V9-msi.json",
+   "fuentes": [
+    "https://us.msi.com/Laptop/Cyborg-A15-B2HWX/Specification",
+    "https://storage-asset.msi.com/specSheet/us/nb/Cyborg%20A15%20AI%20B2HWFKG-006US.pdf",
+    "https://www.msi.com/Laptop/Cyborg-A15-B2HWX/Specification"
    ]
   },
   "613996b7accee0128dd2e82db09aaa48e4bfee934de3505dfb571b413ac02d93": {
@@ -2158,60 +2387,106 @@
     "https://www.msi.com/Business-Productivity-Monitor/PRO-MP225V/Specification"
    ]
   },
-  "d2921b7985c6ed51ef8bc537d65e9d9e2ab07673a20e4a21cc5fe7cf8c84fa58": {
-   "modelo": "Mac mini con chip M4 (2024), 16GB/256GB y 16GB/512GB",
-   "fecha": "2026-10-21",
+  "20947b036b0ed3e15b2dca104cef75558edc3d1c194893943749da17be86fb10": {
+   "modelo": "MSI Pulse 15 B13VFK con Intel Core i7-13700H, 16 GB y 1 TB",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-D06a-r2.json",
+   "informe": "informe-V9-msi.json",
    "fuentes": [
-    "https://support.apple.com/es-la/121555"
+    "https://www.msi.com/Laptop/Pulse-15-B13VX/Specification",
+    "https://storage-asset.msi.com/specSheet/us/nb/Pulse%2015%20B13VFK-280US.pdf",
+    "https://storage-asset.msi.com/excelSku/us/nb/Pulse%2015%20B13VFK-280US.pdf",
+    "https://uk.msi.com/Laptop/Pulse-15-B13VX/Specification",
+    "https://es.msi.com/Laptop/Pulse-15-B13VX/Specification",
+    "https://de.msi.com/Laptop/Pulse-15-B13VX/Specification",
+    "https://id.msi.com/Laptop/Pulse-15-B13VX/Specification",
+    "https://us.msi.com/Laptop/Pulse-15-B13VX/Specification (da «Not Found»)",
+    "https://storage-asset.msi.com/specSheet/us/nb/Pulse%2015%20B13VFK-2800US.pdf (no existe: 403 de S3)"
    ]
   },
-  "ccb695a14d25ae67b30d1c7743818a61f14f15f068320518e36561d5a46c4f56": {
-   "modelo": "Mac mini con chip M4 Pro (2024), 24GB/512GB",
-   "fecha": "2026-10-26",
+  "092f8d482f6f96820a0451c66e0428644f3e35f737f7fbfc0e1a3406f8bbdabb": {
+   "modelo": "MSI Thin 15 B13VE-3047US con Intel Core i7-13620H, 16 GB y 1 TB",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-L2.json",
+   "informe": "informe-V9-r2.json",
+   "fuentes": [
+    "copia bajada hoy en trabajo-v-V9-msi/: https://storage-asset.msi.com/specSheet/us/nb/Thin%2015%20B13VE-3047US.pdf"
+   ]
+  },
+  "54ef1a6627515fd2788c49f680306b77060c8c3f5e652a31e69f5582201550f2": {
+   "modelo": "MSI Thin A15 B7VE-214US con 16 GB y 512 GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V9-r2.json",
+   "fuentes": [
+    "copia bajada hoy en trabajo-v-V9-msi/: https://storage-asset.msi.com/specSheet/us/nb/Thin%20A15%20B7VE-214US.pdf",
+    "copia bajada hoy en trabajo-v-V9-msi/: https://storage-asset.msi.com/excelSku/us/nb/Thin%20A15%20B7VE-214US.pdf",
+    "copia bajada hoy en trabajo-v-V9-msi/: https://www.msi.com/Laptop/Thin-A15-B7VX/Specification"
+   ]
+  },
+  "7b9a0c9539fdec927b7de6d53c5503e007f21992b33df89f9200015e20d59a04": {
+   "modelo": "MSI Vector 16 HX AI A2XWHG-061US con Intel Core Ultra 7 255HX, 16 GB y 512 GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V9-msi.json",
+   "fuentes": [
+    "https://us.msi.com/Laptop/Vector-16-HX-AI-A2XWX/Specification",
+    "https://storage-asset.msi.com/specSheet/us/nb/Vector%2016%20HX%20AI%20A2XWHG-061US.pdf",
+    "https://www.msi.com/Laptop/Vector-16-HX-AI-A2XWX/Specification"
+   ]
+  },
+  "7ea2c6273e5410d852638799e442701412456240acaeff2278b3d3923db31246": {
+   "modelo": "Mac mini con chip M4 (2024), 16GB/256GB y 16GB/512GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V17-r5.json",
    "fuentes": [
     "https://support.apple.com/es-la/121555",
-    "https://support.apple.com/es-la/102852",
-    "https://support.apple.com/en-us/102852",
-    "https://www.apple.com/shop/product/fcx44ll/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-12-Core-CPU-and-16-Core-GPU-Gigabit-Ethernet-",
-    "https://www.apple.com/shop/refurbished/mac/mac-mini",
-    "https://www.apple.com/shop/product/MDAP4LL/A (404; también MDAQ4LL/A y MDAY4LL/A)"
+    "https://support.apple.com/en-us/121555"
    ]
   },
-  "3a8a43da76985c85668a0a90a72a05b9fecc937cc45e59388103c08d27150a4a": {
-   "modelo": "Mac mini con chip M5 Pro (2026), 24GB/512GB",
-   "fecha": "2026-10-26",
+  "fae0b9451519f9c057a337c80233d92336430622ba240d871f1071cd55c3847f": {
+   "modelo": "Mac mini con chip M4 Pro (2024), 24GB/512GB",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-L2.json",
+   "informe": "informe-V17-r5.json",
+   "fuentes": [
+    "https://support.apple.com/es-la/121555",
+    "https://support.apple.com/en-us/121555",
+    "https://support.apple.com/en-us/102852"
+   ]
+  },
+  "53405749057d96f9daa83ffb589ff8c108bd4bf3a88dd6140d17548f7db680ec": {
+   "modelo": "Mac mini con chip M5 Pro (2026), 24GB/512GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V17-r5.json",
    "fuentes": [
     "https://support.apple.com/es-la/128108",
     "https://support.apple.com/en-us/128108",
     "https://www.apple.com/la/mac-mini/specs/",
-    "https://support.apple.com/es-la/102852",
-    "https://support.apple.com/en-us/102852",
-    "https://www.apple.com/shop/buy-mac/mac-mini/m5-pro-chip-15-core-cpu-16-core-gpu-24gb-memory-512gb-storage"
+    "https://support.apple.com/en-us/102852"
    ]
   },
-  "ac04ee4a5f4a99336099a6c2b886c4d4d845a80f45f6da86732c05dde9e228fe": {
-   "modelo": "Mac mini con chip M6 (2026), 16GB/256GB y 16GB/512GB",
-   "fecha": "2026-10-21",
+  "f0bdb5388160407228241c7bf9e4aebd8d995afb1641f29d89025295dc5e75ba": {
+   "modelo": "Mac mini con chip M6 (2026)",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-D06a-r2.json",
+   "informe": "informe-V12-r1.json",
    "fuentes": [
     "https://support.apple.com/es-la/128108",
-    "https://www.apple.com/la/mac-mini/specs/"
+    "https://www.apple.com/la/mac-mini/specs/",
+    "https://support.apple.com/en-us/102852"
    ]
   },
-  "01a594a6bef36b344dbb875755ddaada1c533053a8fd354a60438dda3ac74b39": {
+  "791aae62966ef4486c8306995ee191d5e935d857617d6094e2b9c20b80de7baa": {
    "modelo": "MacBook Air 13\" con chip M5 (13,6\")",
-   "fecha": "2026-10-21",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-D06b.json",
+   "informe": "informe-V12-r1.json",
    "fuentes": [
     "https://support.apple.com/es-la/126320",
+    "https://support.apple.com/en-us/102869",
     "https://www.apple.com/la/macbook-air/specs/"
    ]
   },
@@ -2234,50 +2509,74 @@
     "https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/"
    ]
   },
-  "9b1eb6daa9ddd8bc0d12a150bf63eb0858164d7c712a3ce2bc957a59882baa8c": {
+  "56c0b0cb369d315e4b839bdcf6740459a2a3afd748a14e648f317da331850fb2": {
    "modelo": "MacBook Pro 14\" con chip M4 Pro (2024)",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "aedd6b953a0069e703fff593be1d7afe9a48927e28ec88b178ebddf6858c9b94",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-01)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V17-r5.json",
    "fuentes": [
     "https://support.apple.com/es-la/121553",
     "https://support.apple.com/en-us/121553",
-    "https://support.apple.com/es-es/121553",
-    "https://support.apple.com/en-gb/121553",
-    "https://support.apple.com/fr-fr/121553",
-    "https://support.apple.com/de-de/121553"
+    "https://support.apple.com/es-es/121553 (la caja trae adaptador también en España: 70 W o 96 W y cable de 2 m)"
    ]
   },
-  "057b6293021694c5fd8f83359dc7de158d63b24003429b6fd288f39cc62df795": {
+  "7e2d4c3e071df977c0caf772df2b4fc94b784b9845b1fb05e4a69c65a9d7161b": {
    "modelo": "MacBook Pro 14\" con chip M5 (incluye la fila «16GB/1TB Esp»)",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "57063e117295f6d26caa05892c770a5c72b707b79fc2f69d4b46ea55d7dc0822",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-01)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V12-r1.json",
    "fuentes": [
-    "https://support.apple.com/es-la/125405"
+    "https://support.apple.com/es-la/125405",
+    "https://support.apple.com/en-us/108052",
+    "https://support.apple.com/es-la/108052",
+    "https://www.apple.com/la/macbook-pro/specs/",
+    "https://www.apple.com/macbook-pro/"
    ]
   },
-  "fcb2d7e21919f7558b53f977ed126b7d2388f4217a41879a5f76c7cd217cde2e": {
-   "modelo": "MacBook Pro 14\" con chip M5 Max (36GB/2TB)",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "9ed137f1f19d5694d82f32acb7b234d574ccf1cada7d7a0d0adb98f533516a72",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-01)",
-   "fuentes": [
-    "https://support.apple.com/es-la/126318"
-   ]
-  },
-  "b8349c10a1edcc71f413c04e449c7c919675c8a0573433f566a2b614951aff8c": {
-   "modelo": "MacBook Pro 14\" con chip M5 Pro",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "3f3f2ff830ccacc81e345b08b21797e7ede4b21efd2fd93140a40cbc2b1d63cc",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-01)",
+  "a1546fded75f8fb8ede799e42a4a0b78c33dfa18492e12e253fad9186feda276": {
+   "modelo": "MacBook Pro 14\" con chip M5 Max",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V12-r1.json",
    "fuentes": [
     "https://support.apple.com/es-la/126318",
-    "https://www.apple.com/la/macbook-pro/specs/"
+    "https://support.apple.com/es-la/148301",
+    "https://support.apple.com/en-us/148301",
+    "https://support.apple.com/en-us/108052",
+    "https://support.apple.com/es-la/108052 (no lista todavía la PROLED ni la M6: por eso vale la en-us)",
+    "https://www.apple.com/la/macbook-pro/specs/",
+    "https://www.apple.com/macbook-pro/",
+    "https://www.apple.com/macbook-pro/proled-xdr-display/specs/",
+    "https://www.apple.com/macbook-pro/specs/ (redirige a /liquid-retina-xdr-display/specs/)"
+   ]
+  },
+  "d99427431130d0d645165c6a045f4fd3e4093f41791d6dad77767552ebae1d73": {
+   "modelo": "MacBook Pro 14\" con chip M5 Pro",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V12-r1.json",
+   "fuentes": [
+    "https://support.apple.com/es-la/126318",
+    "https://support.apple.com/es-la/148301",
+    "https://support.apple.com/en-us/148301",
+    "https://support.apple.com/en-us/108052",
+    "https://support.apple.com/es-la/108052 (no lista todavía la PROLED ni la M6: por eso vale la en-us)",
+    "https://www.apple.com/la/macbook-pro/specs/",
+    "https://www.apple.com/macbook-pro/",
+    "https://www.apple.com/macbook-pro/proled-xdr-display/specs/",
+    "https://www.apple.com/macbook-pro/specs/ (redirige a /liquid-retina-xdr-display/specs/)"
+   ]
+  },
+  "e283a8ff882560929a27d504ff9b67a4db51eb41fd73bc8bdbd73c4cc426074f": {
+   "modelo": "MacBook Pro 14\" con chip M6 (2026), 16GB/1TB y 32GB/1TB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V5-apple.json",
+   "fuentes": [
+    "https://support.apple.com/es-la/148300",
+    "https://support.apple.com/en-us/148300",
+    "https://support.apple.com/es-es/148300",
+    "https://www.apple.com/macbook-pro/liquid-retina-xdr-display/specs/"
    ]
   },
   "387c84195f1ad3eaf9924b7befa7996f8641c4852f7ea143cb1dd7bb67a43101": {
@@ -2295,26 +2594,34 @@
     "https://support.apple.com/en-us/121554 (control: adaptador de 140 W incluido)"
    ]
   },
-  "f816b40ca334f06f40ba0f253e51bc9929eec4b31a676f959cedc55cb6154748": {
+  "6ccdbe9af71f53067bc217f9b2dd14e8b2ea49ef39c622cc4600a861957b5ecd": {
    "modelo": "MacBook Pro 16\" con chip M5 Max",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "a80d54f5701e71f5c32b0d5ddc39a6cd776906773a569932c050172612701149",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-01)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V17-r5.json",
    "fuentes": [
     "https://support.apple.com/es-la/126319",
-    "https://support.apple.com/es-es/126319 (adaptador que se vende aparte y carga rápida con 140 W o más)"
+    "https://support.apple.com/es-es/126319",
+    "https://support.apple.com/en-us/126319",
+    "https://support.apple.com/es-la/148302",
+    "https://support.apple.com/en-us/148302",
+    "https://support.apple.com/en-us/108052",
+    "https://www.apple.com/macbook-pro/proled-xdr-display/specs/"
    ]
   },
-  "16254d2a80247b7a2f79b064bedc41b0b14a9a35a3912035211db9929b1d0f18": {
+  "e32c8b879c7682ab94b581f97f2a589a11afc1f17632fcb7c425cda775dbd0b2": {
    "modelo": "MacBook Pro 16\" con chip M5 Pro",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "b64c6a867f23c5a58aed625c37b31c2406f6496c1aca4ecf35cd79e867817bde",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-01)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V17-r5.json",
    "fuentes": [
     "https://support.apple.com/es-la/126319",
-    "https://support.apple.com/es-es/126319"
+    "https://support.apple.com/es-es/126319",
+    "https://support.apple.com/en-us/126319",
+    "https://support.apple.com/es-la/148302",
+    "https://support.apple.com/en-us/148302",
+    "https://support.apple.com/en-us/108052",
+    "https://www.apple.com/macbook-pro/proled-xdr-display/specs/"
    ]
   },
   "125c3fba49d649e21293b6a797142e46713003cfba687956b60d9e72ca6bb4d2": {
@@ -2328,6 +2635,20 @@
     "https://support.apple.com/en-us/docs/ipad/300900",
     "https://support.apple.com/en-us/docs/ipad",
     "https://www.apple.com/mx/shop/product/MQDP3LA/A (redirige a «Magic Keyboard Folio para el iPad (A16) - Español (Latinoamérica)», compatibilidad iPad (A16) e iPad (10.ª generación))"
+   ]
+  },
+  "a3c84044ec199a12d93ed2045bde621ff208b10314e2e3b2472062d162acb999": {
+   "modelo": "Magic Keyboard con Touch ID (USB-C)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V5-apple.json",
+   "fuentes": [
+    "https://support.apple.com/es-la/121954",
+    "https://support.apple.com/en-us/121954",
+    "https://support.apple.com/es-lamr/guide/mac-help/mchl16fbf90a/mac",
+    "https://support.apple.com/es-lamr/guide/security/secf60513daa/web",
+    "https://support.apple.com/es-lamr/102292",
+    "https://support.apple.com/es-lamr/119917"
    ]
   },
   "2ed6d2c4cf9e3858ebfe2f15ff7c318e6c233ac1db0b51fec116e6c1e3517699": {
@@ -2420,6 +2741,18 @@
     "https://support.apple.com/es-la/102743",
     "https://support.apple.com/en-us/102743",
     "https://support.apple.com/es-la/111936"
+   ]
+  },
+  "4b65fa973268a8a4f5207b94ecc86f39cec392e72cc47cc18b88aa14706774dd": {
+   "modelo": "Magic Keyboard para iPad Pro 12,9\" (negro)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V13-r2b.json",
+   "fuentes": [
+    "https://support.apple.com/es-la/111937 (copia de hoy en trabajo-v-V13-r2/: «Incluye un puerto USB-C para cargar tu iPad» y «Puerto USB-C para cargar el iPad Pro y dejar el puerto del iPad libre para otros accesorios»)",
+    "https://support.apple.com/en-us/111937 (copia de hoy: «USB-C port for charging iPad Pro, freeing up the port on the iPad for other accessories»)",
+    "https://support.apple.com/es-la/111936 (copia de hoy: «USB-C port for charging iPad Pro and iPad Air (4th generation), freeing up the port on the iPad for other accessories»)",
+    "https://support.apple.com/en-us/111936 (copia de hoy, mismo texto)"
    ]
   },
   "36e3ecb5c344b5996ea49d1d8c7f0eac43fb47d60fd49384bd7b6dd8a2c64abb": {
@@ -2525,6 +2858,17 @@
     "https://imaging.nikon.com/imaging/lineup/lens/f-mount/ (lista: AF-S 50mm f/1.8G y f/1.4G)"
    ]
   },
+  "0549a42a1362945f435ba5ddf1cd2f81ee4fa3984897750e9388b5d2461bd84f": {
+   "modelo": "Nikon Coolpix P1100",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V4-r2.json",
+   "fuentes": [
+    "copia bajada hoy en la primera vuelta (trabajo-v-V4-nikon/gl-p1100.html): https://imaging.nikon.com/imaging/lineup/coolpix/p/p1100/",
+    "copia bajada hoy en la primera vuelta (trabajo-v-V4-nikon/mx-p1100.html): https://www.nikon.com.mx/p/coolpix-p1100/26541/overview",
+    "copia bajada hoy en la primera vuelta (trabajo-v-V4-nikon/us-p1100.html): https://www.nikonusa.com/p/coolpix-p1100/26541/overview"
+   ]
+  },
   "b8e3a703109af92ddfdd1c3963f464aec4864014e359c4e1e63ec4269f53a152": {
    "modelo": "Nikon D7500 Kit 18-140 (con AF-S DX NIKKOR 18-140mm f/3.5-5.6G ED VR)",
    "fecha": "2026-10-14",
@@ -2534,6 +2878,16 @@
    "fuentes": [
     "https://www.nikon.com.mx/p/d7500/1581/overview (JSON __NEXT_DATA__: tabla completa de specs, textos de presentación y variante 1582 «Kit de lente 18-140mm VR» con el AF-S DX NIKKOR 18-140mm f/3.5-5.6G ED VR)",
     "https://imaging.nikon.com/imaging/lineup/dslr/d7500/"
+   ]
+  },
+  "49b3b9ac85f923a2ebd166e98544844622a7ede6b0cad03a2875b748be0c8c44": {
+   "modelo": "Nikon NIKKOR Z 100-400mm f/4.5-5.6 VR S",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V4-r2.json",
+   "fuentes": [
+    "copia bajada hoy en la primera vuelta (trabajo-v-V4-nikon/gl-z100400.html): https://imaging.nikon.com/imaging/lineup/lens/z-mount/z_100-400mmf45-56_vr_s/",
+    "copia bajada hoy en la primera vuelta (trabajo-v-V4-nikon/es-z100400.html): https://www.nikon.es/es_ES/product/lenses/mirrorless/nikkor-z-100-400mm-f4.5-5.6-vr-s"
    ]
   },
   "ba4e56847c78c2195e2f0827d14749c0111227e9483b13867729f775ba929213": {
@@ -2919,27 +3273,53 @@
     "https://www.nikon.co.uk/en_GB/product/cameras/mirrorless/z-30-16-50-50-250-vr-kit-VOA110K002"
    ]
   },
-  "79c0e097763ca64d8785c699f503da8c68f395601eaf3a0e68b18ea8146556bf": {
-   "modelo": "Nikon Z6II (sólo cuerpo)",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "b6e4ee59a1aea70a0c4926eb4cdbbf1087e16df7dcbb8da7a9814d93969aa827",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-02)",
+  "298caa8475d7a7f94140281a965c85b054d6eb2c3bbce220e55e557e27e3d966": {
+   "modelo": "Nikon Z50II (solo cuerpo)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V4-nikon.json",
    "fuentes": [
-    "https://www.nikon.com.mx/p/z-6ii/1659/overview (texto de presentación y JSON __NEXT_DATA__ con la tabla de specs)",
-    "https://imaging.nikon.com/imaging/lineup/mirrorless/z_6_2/"
+    "https://www.nikon.es/es_ES/product/cameras/mirrorless/z50ii-VOA150AE",
+    "https://www.nikon.es/es_ES/product/cameras/mirrorless/z50ii",
+    "https://imaging.nikon.com/imaging/lineup/mirrorless/z50_2/",
+    "https://www.nikon.com.mx/p/z50ii/1784/overview",
+    "https://www.nikonusa.com/p/z50ii/1784/overview"
    ]
   },
-  "4e6e8592acf5360e94a7a3df165ca578bf4fc8feea145dc2eebd35a3701c366f": {
-   "modelo": "Nikon Z6III (cuerpo o kit 24-120)",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "b7c7cd57bf73e9f176007b911d39cbc4ddecfcca1ff11d337e1ffb534c2c58c4",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-02)",
+  "bb6aa52f0ec10ed25619ab3de507a6d4d95d4b937943283b9eab8ae938ae5a46": {
+   "modelo": "Nikon Z5II (cuerpo o kit 24-70)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V4-r2.json",
    "fuentes": [
-    "https://www.nikon.com.mx/p/z6iii/1890/overview (JSON __NEXT_DATA__: tabla completa, textos y nota CIPA de los 8 pasos)",
-    "https://imaging.nikon.com/imaging/lineup/mirrorless/z6_3/",
-    "https://www.nikonusa.com/p/z6iii/1890/overview (variante 1896 «24-120mm Kit» con NIKKOR Z 24-120mm f/4 S)"
+    "copia bajada hoy en la primera vuelta (trabajo-v-V4-nikon/gl-z5ii.html): https://imaging.nikon.com/imaging/lineup/mirrorless/z5_2/",
+    "copia bajada hoy en la primera vuelta (trabajo-v-V4-nikon/es-z5ii-body.html): https://www.nikon.es/es_ES/product/cameras/mirrorless/z5ii-body-only-VOA170AE",
+    "copia bajada hoy en la primera vuelta (trabajo-v-V4-nikon/mx-z5ii.html): https://www.nikon.com.mx/p/z5ii/1680/overview",
+    "copia bajada hoy en la primera vuelta (trabajo-v-V4-nikon/us-z5ii.html): https://www.nikonusa.com/p/z5ii/1680/overview"
+   ]
+  },
+  "d3bb41cce8e0335166253efe9650219e538062e40f81c8df9cbfc463c4370ea2": {
+   "modelo": "Nikon Z6II (cuerpo o kit 24-70)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V16-r3.json",
+   "fuentes": [
+    "https://www.nikonusa.com/p/z-6ii/1659/overview",
+    "https://www.nikon.com.mx/p/z-6ii/1659/overview",
+    "https://imaging.nikon.com/imaging/lineup/mirrorless/z_6_2/",
+    "https://www.nikon.es/es_ES/product/cameras/mirrorless/z-6ii",
+    "https://www.nikon.es/es_ES/product/cameras/mirrorless/z-6ii-24-70-kit-VOA060K001"
+   ]
+  },
+  "45e5e0e327b5ecff855acf2652937ba3b6cdefd71da0c0d161fb83dfb782e80a": {
+   "modelo": "Nikon Z6III (cuerpo o kit 24-120)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V16-r2.json",
+   "fuentes": [
+    "copia de la primera vuelta (trabajo-v-V16-r3/mx-z6iii.html, bajada hoy): https://www.nikon.com.mx/p/z6iii/1890/overview",
+    "copia de la primera vuelta (trabajo-v-V16-r3/us-z6iii.html, bajada hoy): https://www.nikonusa.com/p/z6iii/1890/overview",
+    "copia de la primera vuelta (trabajo-v-V16-r3/gl-z6iii.html, bajada hoy): https://imaging.nikon.com/imaging/lineup/mirrorless/z6_3/"
    ]
   },
   "c6394b10f5148e6aec9994aa624b92b017d005058a548e7add941d9bc4f3b4b7": {
@@ -3066,6 +3446,32 @@
     "https://www.mi.com/in/product/poco-c85-5g/ (404)"
    ]
   },
+  "d7f504cbd64d1882cd3c19c295e8752543a022c7ffbe5ff66b290cc26714a6cb": {
+   "modelo": "POCO C95 Pro",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V15-xiaomi-moto.json",
+   "fuentes": [
+    "https://www.po.co/global/product/poco-c95-pro/specs/",
+    "https://www.mi.com/global/product/poco-c95-pro/specs/",
+    "https://www.mi.com/mx/product/poco-c95-pro/specs/",
+    "https://www.mi.com/es/product/poco-c95-pro/specs/",
+    "https://www.mi.com/fr/product/poco-c95-pro/specs/",
+    "https://www.mi.com/de/product/poco-c95-pro/specs/",
+    "https://www.mi.com/it/product/poco-c95-pro/specs/",
+    "https://www.mi.com/pl/product/poco-c95-pro/specs/",
+    "https://www.mi.com/nl/product/poco-c95-pro/specs/",
+    "https://www.mi.com/my/product/poco-c95-pro/specs/",
+    "https://www.mi.co.id/id/product/poco-c95-pro/specs/",
+    "https://www.mi.com/ph/product/poco-c95-pro/specs/",
+    "https://www.mi.com/th/product/poco-c95-pro/specs/",
+    "https://www.mi.com/tw/product/poco-c95-pro/specs/",
+    "https://www.mi.com/vn/product/poco-c95-pro/specs/",
+    "https://www.mi.com/sg/product/poco-c95-pro/specs/",
+    "https://www.mi.com/sa-ar/product/poco-c95-pro/specs/",
+    "https://www.poco.in/ (y su JS index-CDE9nBZ7.js: no hay C95)"
+   ]
+  },
   "29c54bf3f789fe26a8cfd32f8436c84a4ffac6424c85bb535f6cdc20f643ee15": {
    "modelo": "POCO F6 8/256GB",
    "fecha": "2026-10-01",
@@ -3167,6 +3573,20 @@
     "https://www.mi.com/global/support/faq/details/KA-522489/",
     "https://www.mi.com/in/product/poco-x7-pro/specs/ (404)",
     "https://www.po.co/in/product/poco-x7-pro/specs/ (404)"
+   ]
+  },
+  "e4d0329fa5257585b8baa0e7f597c3bd8b9d31f1aaef783b6e45ae4eefef22ce": {
+   "modelo": "POCO X8 12/256GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V15-r2.json",
+   "fuentes": [
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/poco-global-x8.html): https://www.po.co/global/product/poco-x8/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-global-x8.html): https://www.mi.com/global/product/poco-x8/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-mx-x8.html): https://www.mi.com/mx/product/poco-x8/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-es-x8.html): https://www.mi.com/es/product/poco-x8/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-tw-x8.html): https://www.mi.com/tw/product/poco-x8/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-ph-x8.html): https://www.mi.com/ph/product/poco-x8/specs/"
    ]
   },
   "4631ee1cfbcc1a9b19e456d07e23df826be78383d1e537c8fa76a15f948a2b72": {
@@ -3345,15 +3765,17 @@
     "https://www.mi.com/global/product/redmi-note-15-pro/specs/ (el 4G no viene en 8/512)"
    ]
   },
-  "4820e8506d69e58011469fc33c133bb1c87977652906b0ea771a17ad7f98234e": {
-   "modelo": "REDMI Note 15 Pro+ 5G",
-   "fecha": "2026-10-01",
+  "492e876c93f5a4222c8fc95fab25339cb09fef62f7483faa2ac61b653b7c45f6": {
+   "modelo": "REDMI Note 15 Pro+ 5G (8 GB + 256 GB)",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-01.json",
+   "informe": "informe-R6-partir-r2.json",
    "fuentes": [
-    "https://www.mi.com/mx/product/redmi-note-15-pro-plus-5g/specs/",
-    "https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/specs/",
-    "https://www.mi.com/es/product/redmi-note-15-pro-plus-5g/specs/ (control: versión europea IP66 e IP68, IP68 también hasta 2 m durante 30 minutos; 8+256 y 12+512 LPDDR4X + UFS 2.2)"
+    "https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/specs/ (bajada en la vuelta 1, trabajo-v-R6-partir)",
+    "https://www.mi.com/es/product/redmi-note-15-pro-plus-5g/specs/ (ídem)",
+    "https://www.mi.com/in/product/redmi-note-15-pro-plus-5g/specs/ (ídem)",
+    "https://www.mi.com/in/product/redmi-note-15-pro-plus-5g/ (ídem)",
+    "https://www.mi.com/{tr,sg,uk,fr,de,it,pl,nl,cl}/product/redmi-note-15-pro-plus-5g/specs/ (ídem, trabajo-v-R6-partir/paises)"
    ]
   },
   "bc7130f63fa261a84a45455cff8a73e85368417b74a84723ebca82a2e3468f01": {
@@ -3370,6 +3792,39 @@
     "https://www.mi.com/prod/redmi-note-17/specs (Chrome headless)"
    ]
   },
+  "2eb068c37ec3e6a2027aa9f0dee7908809469e3d49284277c6d54e24a3ee6374": {
+   "modelo": "REDMI Note 17 Pro 5G",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V15-r2.json",
+   "fuentes": [
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-global-n17p.html): https://www.mi.com/global/product/redmi-note-17-pro-5g/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-es-n17p.html): https://www.mi.com/es/product/redmi-note-17-pro-5g/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-in-n17p-specs.html): https://www.mi.com/in/product/redmi-note-17-pro-5g/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-in-n17p.html): https://www.mi.com/in/product/redmi-note-17-pro-5g/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-cn-n17p.html): https://www.mi.com/prod/redmi-note-17-pro/specs",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-cn-n17p-new.html): https://www.mi.com/prod/redmi-note-17-pro-new/specs",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-tw-n17p.html): https://www.mi.com/tw/product/redmi-note-17-pro-5g/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-tr-n17p.html): https://www.mi.com/tr/product/redmi-note-17-pro-5g/specs/",
+    "copias de la vuelta 1 de mi.com ar, br, cl, de, fr, id, it, mx, my, nl, ph, pl, sa, sg, th, uk y vn (redmi-note-17-pro-5g/specs): IP68 en todas"
+   ]
+  },
+  "be4d6624dabb8c98ea80de3c608f0b722cf33f6a7173da438cc9cbf25f469ebc": {
+   "modelo": "REDMI Note 17 Pro Max 5G",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V15-r2.json",
+   "fuentes": [
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-global-n17pm.html): https://www.mi.com/global/product/redmi-note-17-pro-max-5g/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-in-n17pm-specs.html): https://www.mi.com/in/product/redmi-note-17-pro-max-5g/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-in-n17pm.html): https://www.mi.com/in/product/redmi-note-17-pro-max-5g/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-es-n17pm.html): https://www.mi.com/es/product/redmi-note-17-pro-max-5g/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-ar-n17pm.html): https://www.mi.com/ar/product/redmi-note-17-pro-max-5g/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-mx-n17pm.html): https://www.mi.com/mx/product/redmi-note-17-pro-max-5g/specs/",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/mi-tw-n17pm.html): https://www.mi.com/tw/product/redmi-note-17-pro-max-5g/specs/",
+    "copias de la vuelta 1 de mi.com br, cl, de, fr, id, it, my, nl, ph, pl, sa, sg, th, tr, uk y vn (redmi-note-17-pro-max-5g/specs): IP68 en todas"
+   ]
+  },
   "79d229a72512505b3cacf8ec185961ca857fe51aadca274f99a2f885b1fa29cc": {
    "modelo": "REDMI Pad 2 (Wi-Fi)",
    "fecha": "2026-10-27",
@@ -3382,6 +3837,15 @@
     "https://www.mi.com/mx/product/redmi-pad-2/specs/",
     "https://www.mi.com/in/product/redmi-pad-2/specs/",
     "https://www.mi.com/prod/redmi-pad-2/specs (Chrome headless)"
+   ]
+  },
+  "0e49d81f502801c0be262a7fa22ff76dfce3e27cc8f70c62e1f9ec94fc1aee5e": {
+   "modelo": "ROG Strix G16 (2025) G615JPR-AS96 con Intel Core i9-14900HX, RTX 5070 y 1 TB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V10-r2.json",
+   "fuentes": [
+    "copia bajada hoy en trabajo-v-V10-asus/: https://rog.asus.com/us/laptops/rog-strix/rog-strix-g16-2025/spec/"
    ]
   },
   "18ce9c638765ec8dc13d82ad0dd061a61052853316f6f7cc9e569627d5875fad": {
@@ -3686,6 +4150,16 @@
     "https://www.sigmaphoto.com/18-35mm-f1-8-dc-hsm-a (403 a curl dos veces; no es fuente de la entrada, sólo la busqué para contrastar)"
    ]
   },
+  "e6882347d55c2aeca9b0ab24c370328de78744212d712c731ec773c8db8fe13e": {
+   "modelo": "Sigma 18-50mm F2.8 DC DN | Contemporary",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V6-canon-sony-sigma.json",
+   "fuentes": [
+    "https://www.sigma-global.com/en/lenses/c021_18_50_28/",
+    "https://www.sigma-global.com/en/lenses/"
+   ]
+  },
   "9c93efe8bba0123170c9e8700e79a834cf9582b19c0665217e40c3a9e0fffac8": {
    "modelo": "Sigma 20-200mm F3.5-6.3 DG | Contemporary (Sony E)",
    "fecha": "2026-10-02",
@@ -3693,6 +4167,17 @@
    "informe": "informe-r1-T05-1.json",
    "fuentes": [
     "https://www.sigma-global.com/en/lenses/c025_20_200_35_63/"
+   ]
+  },
+  "ffcf0fde0aea562ac4e33cf04cb61ebc8eb2909592dd008cc41bccc547a4d770": {
+   "modelo": "Sigma 24-70mm F2.8 DG DN II | Art (Sony E)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V3-r2.json",
+   "fuentes": [
+    "https://www.sigma-global.com/en/lenses/a024_24_70_28_ii/",
+    "descarga de la primera vuelta del verificador: https://www.sigma-global.com/jp/lenses/a024_24_70_28_ii/",
+    "descarga de la primera vuelta del verificador: https://www.sigmaphoto.com/24-70mm-f2-8-dg-dn-ii-a"
    ]
   },
   "5b6498d3ab19a12008bc0fa9516d4d1a862bab474663642f54e340d277def3f2": {
@@ -4405,6 +4890,15 @@
     "https://www.sony.es/interchangeable-lens-cameras/products/ilme-fx30 (bajada hoy con Chrome headless, trabajo-r10-T11-1/)"
    ]
   },
+  "0d6e532c8e7694d6e9d32e9a110c70d15867a3e423118e78cff742bfcf56cf31": {
+   "modelo": "Sony FX5, cuerpo",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V6-r2.json",
+   "fuentes": [
+    "copia de la primera vuelta (HTML crudo): https://www.sony.com.ar/electronics/camaras-lentes-intercambiables/ilme-fx5/specifications"
+   ]
+  },
   "8a6e8e63305f47227c46863a6b32da128b1dd5fbe6cd130692d0a30bbf7f6027": {
    "modelo": "Sony FX6 (ILME-FX6V), cuerpo",
    "fecha": "2026-10-14",
@@ -4533,15 +5027,16 @@
     "https://www.sony.com.ar/electronics/camaras-lentes-intercambiables/ilce-1m2"
    ]
   },
-  "a581033440d8303833c93349f2fb8f75db51cdb9cbe9098d8874360dc329bfa7": {
-   "modelo": "Sony α6400 con lente E PZ 16-50 mm II (kit ILCE-6400K)",
-   "fecha": "2026-10-02",
+  "bf55f6c9d9e0f86e7380adcffe5a69c990614dcd92c0e0fce3a4ac8b8b04ea53": {
+   "modelo": "Sony α6400 (ILCE-6400): cuerpo y kit 16-50 II (ILCE-6400K)",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-r6-T11-2.json",
+   "informe": "informe-V16-r3.json",
    "fuentes": [
-    "copia bajada hoy por el verificador d-T11-2 (trabajo-d-T11-2/): https://www.sony.com.ar/interchangeable-lens-cameras/products/ilce-6400/spec?sku=ilce-6400k-e38",
-    "copia bajada hoy por el verificador d-T11-2 (trabajo-d-T11-2/): https://www.sony.com.ar/interchangeable-lens-cameras/products/ilce-6400/feature6",
-    "copia bajada hoy por el verificador d-T11-2 (trabajo-d-T11-2/): https://www.sony.com.ar/electronics/lentes-camara/selp16502"
+    "https://store.sony.com.ar/ilce-6400/p",
+    "https://www.sony.com.ar/interchangeable-lens-cameras/products/ilce-6400/spec?sku=ilce-6400k-e38 (403 Access Denied hoy: no legible)",
+    "https://www.sony.com.ar/interchangeable-lens-cameras/products/ilce-6400/feature6 (mismo sitio bloqueado)",
+    "https://www.sony.com.ar/electronics/lentes-camara/selp16502 (mismo sitio bloqueado)"
    ]
   },
   "914265f351c47066e04fd9cdc8cc7c52d0ccae275880b059d93d4da412e60a1b": {
@@ -4710,11 +5205,21 @@
     "https://www.tamron.com/global/consumer/lenses/sony_e/ · /canon_rf/ · /discontinued/ (identidad: un solo 11-20)"
    ]
   },
-  "8a78d3abda708dba1a38b49e76a31cfcebc1ed38cd11bd083cf06ebfcaf6a7ee": {
-   "modelo": "Tamron 150-500mm F5-6.7 Di III VC VXD (A057) Sony E",
-   "fecha": "2026-10-13",
+  "f814f1d94728d7b38ea4384cde962887aaaff19f10c5358b39342eb5f5488be0": {
+   "modelo": "Tamron 12-20mm F2.8 (A084) Nikon Z",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-03.json",
+   "informe": "informe-V3-sigma-tamron.json",
+   "fuentes": [
+    "https://www.tamron.com/global/consumer/lenses/a084/",
+    "https://www.tamron.com/global/consumer/lenses/a084/spec.html"
+   ]
+  },
+  "716c98ffc3ddefc36d51f51dc30d3dbf4b65f7da4ec84b08980eb6238169d370": {
+   "modelo": "Tamron 150-500mm F5-6.7 Di III VC VXD (A057)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V16-r3.json",
    "fuentes": [
     "https://www.tamron.com/global/consumer/lenses/a057/",
     "https://www.tamron.com/global/consumer/lenses/a057/spec.html"
@@ -4964,6 +5469,35 @@
     "https://nij.nikon.com/products/accessory/discontinue_camera_other (lista de XQD de Nikon)"
    ]
   },
+  "eb8e10320cdab2c9a5b39c5dc459a484c1a5d59cd657a0cd185532412966ce73": {
+   "modelo": "Vivobook 15 (F1504MA-SS51) con Intel Core 5 320, 8 GB y 256 GB, Quiet Blue",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V10-r2.json",
+   "fuentes": [
+    "copia bajada hoy en trabajo-v-V10-asus/: https://eshop.asus.com/us/90nb17i1-m01z90-vivobook-15-f1504.html",
+    "copia bajada hoy en trabajo-v-V10-asus/: https://www.asus.com/us/laptops/for-home/vivobook/vivobook-15-f1504/techspec/"
+   ]
+  },
+  "5f23d1951325c524d184b30507d687a833cb346e20226dc7eaa22ffdf55dffc8": {
+   "modelo": "Vivobook 15 (F1504VAP) con Intel Core 7 150U, 8 GB y 512 GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V10-r2.json",
+   "fuentes": [
+    "copia bajada hoy en trabajo-v-V10-asus/: https://www.asus.com/us/laptops/for-home/vivobook/vivobook-15-f1504/techspec/"
+   ]
+  },
+  "f42f683e7f80fd5f424927584ba4cc1e08782b67207586102719d77bdecc68d4": {
+   "modelo": "Vivobook 15 (M1502XA) con AMD Ryzen 7 7840HS, 8 GB y 512 GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V10-asus.json",
+   "fuentes": [
+    "https://www.asus.com/es/laptops/for-home/vivobook/vivobook-15-m1502/techspec/",
+    "https://www.asus.com/laptops/for-home/vivobook/vivobook-15-m1502/techspec/"
+   ]
+  },
   "6641af56697195d64338d50fb1dfb881edbea1fd58026d5737f4afc3283c8c63": {
    "modelo": "Xbox Series S",
    "fecha": "2026-10-01",
@@ -4991,6 +5525,52 @@
    "fuentes": [
     "https://www.xbox.com/es-MX/consoles/xbox-series-x",
     "https://www.xbox.com/es-AR/consoles/xbox-series-x"
+   ]
+  },
+  "7577575e4a7e29847c0072e04c87eb96be85b405c49b8f5ec9b467a1e5987f52": {
+   "modelo": "Xiaomi 15T 12/512GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V15-xiaomi-moto.json",
+   "fuentes": [
+    "https://www.mi.com/global/product/xiaomi-15t/specs/",
+    "https://www.mi.com/mx/product/xiaomi-15t/specs/",
+    "https://www.mi.com/es/product/xiaomi-15t/specs/",
+    "https://www.mi.com/jp/product/xiaomi-15t/specs/",
+    "https://www.mi.com/uk/product/xiaomi-15t/specs/",
+    "https://www.mi.com/fr/product/xiaomi-15t/specs/",
+    "https://www.mi.com/de/product/xiaomi-15t/specs/",
+    "https://www.mi.com/it/product/xiaomi-15t/specs/",
+    "https://www.mi.com/pl/product/xiaomi-15t/specs/",
+    "https://www.mi.com/nl/product/xiaomi-15t/specs/",
+    "https://www.mi.com/tr/product/xiaomi-15t/specs/",
+    "https://www.mi.com/my/product/xiaomi-15t/specs/",
+    "https://www.mi.co.id/id/product/xiaomi-15t/specs/",
+    "https://www.mi.com/ph/product/xiaomi-15t/specs/",
+    "https://www.mi.com/th/product/xiaomi-15t/specs/",
+    "https://www.mi.com/tw/product/xiaomi-15t/specs/",
+    "https://www.mi.com/vn/product/xiaomi-15t/specs/",
+    "https://www.mi.com/sg/product/xiaomi-15t/specs/",
+    "https://www.mi.com/sa-ar/product/xiaomi-15t/specs/",
+    "https://www.mi.com/br/product/xiaomi-15t/specs/",
+    "https://www.mi.com/cl/product/xiaomi-15t/specs/"
+   ]
+  },
+  "c81b528e34dc39ede7cdc2a86d210fe426e634fcad34358e68172fc8fdda068e": {
+   "modelo": "Xiaomi 15T Pro 12/512GB",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V2-xiaomi-dell.json",
+   "fuentes": [
+    "https://www.mi.com/global/product/xiaomi-15t-pro/specs/",
+    "https://www.mi.com/mx/product/xiaomi-15t-pro/specs/",
+    "https://www.mi.com/es/product/xiaomi-15t-pro/specs/",
+    "https://www.mi.com/jp/product/xiaomi-15t-pro/specs/",
+    "https://www.mi.com/uk/product/xiaomi-15t-pro/specs/ (control: igual que la global)",
+    "https://www.mi.com/tw/product/xiaomi-15t-pro/specs/ (control: mismos datos)",
+    "https://www.mi.com/in/product/xiaomi-15t-pro/specs/ (404: no hay versión India)",
+    "https://www.mi.com/ar/product/xiaomi-15t-pro/specs/ (404)",
+    "https://www.mi.com/prod/xiaomi-15t-pro (China: redirige, no hay página; control https://www.mi.com/prod/xiaomi-17t sí responde)"
    ]
   },
   "a98a7803826ffaf8ec94a9a178b39db72d8bf1af27c80c7b0dface6b29dc978e": {
@@ -5055,11 +5635,11 @@
     "https://www.mi.com/prod/xiaomi-17t-pro/ (Chrome headless, descarga de hoy en trabajo-v-L1)"
    ]
   },
-  "2d022fcb1f867e79dcdad1c752f20e9df45889bc6137d29c5a684e6536d0d6f4": {
-   "modelo": "iMac de 24\" con chip M4 (2024), 16GB/256GB",
-   "fecha": "2026-10-27",
+  "a4f1c4ab45e9a68f35d6243d9fcfe37eb7fc022e10fa5d37cf53d771c8f1823a": {
+   "modelo": "iMac de 24\" con chip M4 (2024)",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-L5.json",
+   "informe": "informe-V12-r1.json",
    "fuentes": [
     "https://support.apple.com/es-la/121556",
     "https://support.apple.com/es-la/121557",
@@ -5096,11 +5676,11 @@
     "https://support.apple.com/es-la/122242"
    ]
   },
-  "d704c14eab1f42612cd230fe710820a8f1a9a11f1dd707dbc2202198c389779a": {
+  "18bf3f9efd5db26f87910e9265e87592d4067c0b1a44cc1d780b64464d7f6ae0": {
    "modelo": "iPad Air 13\" (M4)",
-   "fecha": "2026-10-01",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-05.json",
+   "informe": "informe-V13-r2.json",
    "fuentes": [
     "https://support.apple.com/es-la/126472"
    ]
@@ -5136,11 +5716,11 @@
     "https://support.apple.com/es-la/119891"
    ]
   },
-  "4d52f105fb110f03e7733fd0ed8289b3a0354d6b48ce1b05f30cdff92b025c76": {
+  "952f1575640d6d60554149db3991a83893664846512645ec0bcd68c5400e820b": {
    "modelo": "iPad Pro 13\" (M5)",
-   "fecha": "2026-10-26",
+   "fecha": "2026-12-17",
    "por": "verificador-descripciones",
-   "informe": "informe-L3.json",
+   "informe": "informe-V13-r2.json",
    "fuentes": [
     "https://support.apple.com/es-la/125407",
     "https://www.apple.com/la/ipad-pro/specs/"
@@ -5228,14 +5808,18 @@
     "https://support.apple.com/en-us/122208"
    ]
   },
-  "6ff60717a4e32622d3507bd4a984dbf6df0f7a7bd602a4b0ca046402058a20f8": {
+  "34748ca4a1d5870af458704bdbfb0a5c51c23edaff433bfc989953785dccfce2": {
    "modelo": "iPhone 17",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "ebaa9bd49b1aa7a4909b4def366a65876187c298ce198a026bc52d479ae31ab3",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-01)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V13-r2.json",
    "fuentes": [
-    "https://support.apple.com/es-la/125089"
+    "https://support.apple.com/es-la/125089",
+    "https://support.apple.com/es-es/125089",
+    "https://support.apple.com/en-gb/125089",
+    "https://support.apple.com/zh-cn/125089",
+    "https://support.apple.com/en-us/125089",
+    "https://support.apple.com/es-la/108044"
    ]
   },
   "bebefab7490c0f2a15af4cd593746753be79127e9992405c0e90ffb4426d04c9": {
@@ -5270,16 +5854,14 @@
     "https://support.apple.com/es-la/126470"
    ]
   },
-  "428dd5e52765e1d7667c084f5bc161157b19f3a644c263b9060d7c0629df7ac9": {
+  "29668f185a3f3ec45f57cd38a551050b5831350c4bb1a667a3469c253b711aba": {
    "modelo": "iPhone 18 Pro",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "74dc744b05920ce4506e6d83e1b7859c953e00741d65da671554e91aefed325b",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-07)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V13-r2.json",
    "fuentes": [
-    "https://www.apple.com/iphone-18-pro/specs/ (HTML entero con curl, 07/10/2026, HTTP 200). «Capacity: iPhone 18 Pro 256GB 512GB 1TB 2TB»: el 1TB existe. Ningún dato de la ficha depende de la capacidad: peso (211 g), medidas, batería (36 h de video, 33 h en streaming), chip, cámaras, SIM (Dual eSIM, not compatible with physical SIM cards) y conectividad se dan por modelo, no por capacidad (la única mención es la nota genérica «Size and weight vary by configuration and manufacturing process»). Revisé de nuevo dato por dato: colores, materiales, 150,0 x 71,9 x 8,75 mm, 6,3\" 2622x1206 a 460 ppi, 1000/1600/3000 nits, ProMotion 120 Hz, Always-On, Dynamic Island, A20 Pro (6 núcleos: 2 super cores + 4 de eficiencia), GPU de 7 núcleos con Neural Accelerators, Dual 16-core Neural Engine, cámaras 48 MP (24 mm con ƒ/1.48–ƒ/4.0, 13 mm ƒ/2.2 120°, 100 mm 4x ƒ/2.8), zoom 8x/2x/40x, frontal 18 MP ƒ/1.9, carga 50% en around 15 minutes con 60 W y AVS, MagSafe y Qi2 de 25 W, IP68 a 6 m durante 30 min, Wi-Fi 7 (nota de país), Bluetooth 6, UWB de 2.ª generación (nota de región), NFC, USB 3 hasta 10 Gb/s, iOS 27. Todo coincide.",
-    "control (no fuente): diferencia contra la entrada ya verificada (verificar/lote-01.json, huella e4ab5439…): sólo cambian codigos y versiones[0].codigos (se suma AT-0547). Huella 74dc744b… recalculada con herramientas/verificar-descripciones.py: coincide con el lote y con datos/descripciones.json del worktree.",
-    "control (no fuente): herramientas/catalogo-maestro.csv: AT-0547 = «iPhone 18 Pro 1TB E-Sim», SKU CEL-APL-IPHONE18PRO-1TB-SLV-000, nota «eSIM por la regla de Benja (si el proveedor no dice SIM, es eSIM)»; CORRECCIONES-07-10-B.json lo pasa a «Apple iPhone 18 Pro 1TB E-Sim (Silver)» con SKU -ESIM."
+    "https://www.apple.com/iphone-18-pro/specs/",
+    "https://support.apple.com/es-la/108044"
    ]
   },
   "9b6e824664bd730d36e49093191315d14e63a4054e709b4426df737772836c54": {
@@ -5294,14 +5876,27 @@
     "control de códigos (no es fuente): ~/catalogo-advance-trabajo/wt-iphone18/herramientas/catalogo-maestro.csv — AT-0544 = 512GB, AT-0545 = 1TB y AT-0546 = 2TB, todos iPhone 18 Pro Max E-Sim, con los SKU de las filas de hoy (-512-BLK-ESIM, -1TB-BLK-ESIM, -2TB-BLK-ESIM). La huella 91bdd03e… se recalculó: es la entrada del lote con sólo codigos y versiones[0].codigos cambiados a AT-0543..AT-0546. Ningún dato de la ficha depende de la capacidad (Apple da peso y autonomía por modelo, no por capacidad)."
    ]
   },
-  "1b2fc46bb17b77d0b847673514e44fc245501006c505af279f3312bb7f449e66": {
+  "0b339a967428d0fce7a13f7b6bcf13a28ccf6b702795e7da9f9e7234d6bf33fb": {
    "modelo": "iPhone Air",
-   "fecha": "2026-10-14",
-   "por": "prueba-mecanica",
-   "desde": "8cb187881ec0c2cd816cf3210809c7df4cbef3c9775064f5b4e8e11c5c28d870",
-   "informe": "solo formato desde la verificada en origin/main (2026-10-01)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V13-r2.json",
    "fuentes": [
-    "https://support.apple.com/es-la/125092"
+    "https://support.apple.com/es-la/125092",
+    "https://support.apple.com/es-la/108044"
+   ]
+  },
+  "b3f7c190a3a1013386d080f557895b14fe3e42208ce05b58fa119347fca88c36": {
+   "modelo": "iPhone Duo",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V5-apple.json",
+   "fuentes": [
+    "https://www.apple.com/la/iphone-duo/specs/",
+    "https://www.apple.com/iphone-duo/specs/",
+    "https://www.apple.com/mx/iphone-duo/specs/",
+    "https://www.apple.com.cn/iphone-duo/specs/",
+    "https://support.apple.com/es-lamr/108044"
    ]
   },
   "bc9b9ebe90f50dec3df2ef71137bf26ccd30742ce7c3cd47d973966794f528d2": {
@@ -5394,6 +5989,21 @@
    "fuentes": [
     "https://www.motorola.com/ve/es/p/phones/moto-g/86-power-5g/pmipmhs42m7 (HTML con la ficha embebida y renderizada)",
     "https://www.motorola.com/es/es/p/phones/moto-g/moto-g-power-5g/2025/pmipmhs42m7 (HTML con la ficha embebida y renderizada)"
+   ]
+  },
+  "a39255573b79a2db003da15b5f3bbb209d61f83e980d6201bc53283b57c7649d": {
+   "modelo": "motorola edge 60 pro (12 GB + 512 GB)",
+   "fecha": "2026-12-17",
+   "por": "verificador-descripciones",
+   "informe": "informe-V15-r2.json",
+   "fuentes": [
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/moto-ar.html): https://www.motorola.com.ar/motorola-edge-60-pro/p",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/moto-ar-api.json): https://www.motorola.com.ar/api/catalog_system/pub/products/search/motorola-edge-60-pro/p",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/moto-mx.html): https://www.motorola.com/mx/es/p/phones/motorola-edge/60-pro/pmipmht41mf",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/moto-es.html): https://www.motorola.com/es/es/p/phones/motorola-edge/60-pro/pmipmht41mf",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/moto-au.html): https://www.motorola.com/au/en/p/phones/motorola-edge/60-pro/pmipmht41mf",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/moto-nz.html): https://www.motorola.com/nz/en/p/phones/motorola-edge/60-pro/pmipmht41mf",
+    "copia de la vuelta 1 bajada hoy (trabajo-v-V15/moto-de.html): https://www.motorola.com/de/de/p/phones/motorola-edge/60-pro/pmipmht41mf"
    ]
   },
   "5fa7a1ebcb0a02b6fc46c2cef21ae4e81735227a2250241240d9ec1b90c50497": {

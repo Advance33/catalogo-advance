@@ -1,6 +1,6 @@
 {
   "formato": "usados/1",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-21",
   "vigente_desde": "2026-12-03T11:17:00-03:00",
   "equipos": [
     {
@@ -36,7 +36,7 @@
           { "id": "iphone-16-pro", "nombre": "iPhone 16 Pro", "opciones": [
             { "nombre": "128GB", "usd": 530 }, { "nombre": "256GB", "usd": 560 }, { "nombre": "512GB", "usd": 580 }, { "nombre": "1TB", "usd": 620 } ] },
           { "id": "iphone-16-pro-max", "nombre": "iPhone 16 Pro Max", "opciones": [
-            { "nombre": "256GB", "usd": 600, "caja_no_suma": true }, { "nombre": "512GB", "usd": 680 }, { "nombre": "1TB", "usd": 710 } ] }
+            { "nombre": "256GB", "usd": 600, "caja_no_suma": true }, { "nombre": "512GB", "usd": 640 }, { "nombre": "1TB", "usd": 710 } ] }
         ] },
         { "nombre": "iPhone 15", "modelos": [
           { "id": "iphone-15", "nombre": "iPhone 15", "opciones": [

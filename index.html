@@ -2430,6 +2430,9 @@ window.ADVAPP_TEMPRANO = (() => {
   /* Los precios del viernes, también en la ficha (21/11/2026) */
   .fi-congelados{margin:-4px 0 0;font:400 12px/1.45 var(--sans);color:var(--ink)}
   .fi-congelados b{font-weight:700}
+  /* Entregas en pausa por las fiestas (22/12/2026): el mismo tono que el aviso de precios */
+  .fi-pausa{margin:-4px 0 0;font:600 12px/1.45 var(--sans);color:var(--ink)}
+  .pausa-entrega{margin:6px 0 0;font:600 11px/1.35 var(--sans);color:var(--ink)}
   /* Adelantar una parte (Benja, 26/10/2026, la A de "Adelanto + cuotas"):
      adentro de la etiqueta, debajo de los planes y con sus colores */
   .fi-adelanto{display:grid;gap:10px}
@@ -5644,7 +5647,8 @@ async function bajarAdvapp(){
     fuente: 'advapp',
     manifiesto: { contrato: d.contrato, fuente: d.fuente, generado_en: d.generado_en,
                   filas: Number(d.filas) || 0, verificado_hoy: d.verificado_hoy === true,
-                  congelados: congeladosDe(d.precios_congelados) },
+                  congelados: congeladosDe(d.precios_congelados),
+                  pausa: pausaDe(d.entregas_en_pausa) },
     filas: [[...columnas, 'SKUS'],
             ...productos.map(p => [...columnas.map(c => texto(p[c])),
                                    JSON.stringify(Array.isArray(p.SKUS) ? p.SKUS : [])])]
@@ -9672,6 +9676,7 @@ function tarjeta(p){
         ${CON_FOTOS ? '' : acciones}
       </div>
       ${htmlCuotasTarjeta(p)}
+      ${htmlPausaTarjeta(p)}
       ${abajo ? acciones : ''}
     </div>`;
   return el;
@@ -13390,9 +13395,47 @@ function ponerCongeladosEnFicha(){
   if(ya) ya.remove();
   if(html) (d.querySelector('.fi-cuotas-nota') || precio).insertAdjacentHTML('afterend', html);
 }
+/* ---------- Entregas en pausa por las fiestas (Benja, 22/12/2026) ----------
+   ADVAPP manda en el sobre entregas_en_pausa: { categorias, texto, vuelve }
+   mientras una categoría no se entrega (del 24/12 a las 13:30 al 5/1: cámaras,
+   lentes, accesorios de cámara y filmadoras), o null. Los productos no se
+   esconden: la tarjeta y la ficha dicen el texto de ADVAPP («Por las fiestas,
+   la entrega y el precio se confirman el martes 5/1»). Como los precios
+   congelados, sólo si vino de ADVAPP; y desde `vuelve` no se muestra aunque
+   el dato haya quedado guardado. */
+function pausaDe(x){
+  if(!x || !Array.isArray(x.categorias) || !x.categorias.length || !String(x.texto || '').trim()
+     || !FECHA_ISO.test(String(x.vuelve || ''))) return null;
+  return { categorias: x.categorias.map(c => norm(String(c))), texto: String(x.texto).trim(), vuelve: String(x.vuelve) };
+}
+// Hoy en la Argentina como 'AAAA-MM-DD' (diaAR da '24/09/2026', que no se compara bien)
+const isoHoyAR = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Argentina/Buenos_Aires' }).format(new Date());
+function pausaVigente(){
+  const p = FUENTE && FUENTE.fuente === 'advapp' && FUENTE.manifiesto && FUENTE.manifiesto.pausa;
+  return p && isoHoyAR() < p.vuelve ? p : null;
+}
+// El texto, si este producto (o modelo) es de una categoría en pausa y tiene stock
+function textoPausa(p){
+  const z = pausaVigente();
+  return z && p && p.stock && z.categorias.includes(norm(String(p.cat || ''))) ? z.texto : '';
+}
+const htmlPausaTarjeta = p => { const t = textoPausa(p); return t ? `<p class="pausa-entrega" role="note">🎄 ${esc(t)}</p>` : ''; };
+const htmlPausaFicha = v => { const t = textoPausa(v); return t ? `<p class="fi-pausa" role="note">🎄 ${esc(t)}</p>` : ''; };
+/* La ficha abierta sigue al dato, como el aviso de precios (ponerCongeladosEnFicha). */
+function ponerPausaEnFicha(){
+  const d = document.getElementById('ficha');
+  if(!d || !FICHA) return;
+  const precio = d.querySelector('.fi-precio'), p = buscarProducto(FICHA);
+  const html = p && precio && precio.style.display !== 'none' ? htmlPausaFicha(p) : '';
+  const ya = d.querySelector('.fi-pausa');
+  if(ya && ya.outerHTML === html) return;
+  if(ya) ya.remove();
+  if(html) (d.querySelector('.fi-congelados') || d.querySelector('.fi-cuotas-nota') || precio).insertAdjacentHTML('afterend', html);
+}
 function pintarCongelados(){
   const c = congeladosVigentes();
   ponerCongeladosEnFicha();
+  ponerPausaEnFicha();
   const el = $('aviso-congelados');
   if(el){
     el.hidden = !c;
@@ -13717,6 +13760,7 @@ function refrescarFichaAbierta(){
     const precio = d.querySelector('.fi-precio');
     if(precio) precio.style.display = 'none';      // es el de antes: mejor ninguno
     d.querySelector('.fi-congelados')?.remove();     // y su aviso de precios, tampoco
+    d.querySelector('.fi-pausa')?.remove();          // ni el de la entrega en pausa
     // También los renglones de "Ver las N versiones" y Compartir (29/09):
     // mandar el link de algo que ya no está lleva a "Ya no está"
     d.querySelectorAll('.fi-tono, .fi-op, .fi-fila, .fi-compartir').forEach(b => { b.disabled = true; });
@@ -14115,6 +14159,7 @@ function htmlDatosFicha(m, v){
     </div>
     ${conCuotas(v) ? `<p class="fi-cuotas-nota">${esc(LETRA_CHICA_CUOTAS)}</p>` : ''}
     ${htmlCongeladosFicha(v)}
+    ${htmlPausaFicha(v)}
     ${htmlPromosFicha(v)}
     ${ejes}
     ${htmlTodasFicha(m, v)}

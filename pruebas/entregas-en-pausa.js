@@ -40,10 +40,18 @@ function unidadEP(){
     ok(textoPausa({ cat: 'Cámara', stock: true }) === TEXTO_EP, 'una cámara con stock: el texto');
     ok(['Lente', 'Accesorio Cámara', 'Filmadora'].every(c => textoPausa({ cat: c, stock: true }) === TEXTO_EP), 'lentes, accesorios de cámara y filmadoras: también');
     ok(['Drone', 'Cámara de Acción', 'Celular'].every(c => textoPausa({ cat: c, stock: true }) === ''), 'drones, cámaras de acción y celulares: no');
+    ok(textoPausa({ cat: 'Objetivo', catPlanilla: 'Lente', stock: true }) === TEXTO_EP, 'un lente, que la web muestra como «Objetivo»: sí (mira la categoría de ADVAPP)');
     ok(textoPausa({ cat: 'Cámara', stock: false }) === '', 'una cámara sin stock: no (no hay nada que entregar)');
     conPausa({ ...PAUSA_EP, excepto: ['CAM-CAN-002'] });
     ok(textoPausa({ id: 'CAM-CAN-002', cat: 'Cámara', stock: true }) === '' && textoPausa({ id: 'CAM-SON-001', cat: 'Cámara', stock: true }) === TEXTO_EP,
        'una cámara del local (en `excepto`): no; otra cámara: sí');
+    const modelo = (...vs) => ({ id: vs[0].id, cat: 'Cámara', stock: true, variantes: vs });
+    const A = { id: 'CAM-CAN-002', cat: 'Cámara', stock: true }, B = { id: 'CAM-CAN-003', cat: 'Cámara', stock: true };
+    ok(textoPausa(modelo(A, B)) === TEXTO_EP, '[modelo] la de adelante está en el local y otra no: la tarjeta avisa');
+    ok(textoPausa(modelo(B, A)) === TEXTO_EP, '[modelo] al revés, también');
+    ok(textoPausa(modelo(A, { ...B, stock: false })) === '', '[modelo] la única con stock está en el local: sin aviso');
+    conPausa({ ...PAUSA_EP, excepto: ['CAM-CAN-002', 'CAM-CAN-003'] });
+    ok(textoPausa(modelo(A, B)) === '', '[modelo] todas en el local: sin aviso');
     conPausa({ ...PAUSA_EP, vuelve: '2000-01-05' });
     ok(textoPausa({ cat: 'Cámara', stock: true }) === '', 'desde el día en que vuelve, no, aunque el dato haya quedado guardado');
     conPausa(PAUSA_EP, 'copia');
@@ -65,6 +73,9 @@ function pantallaEP(){
     const nota = tc.querySelector('.pausa-entrega');
     ok(nota && nota.textContent === '🎄 ' + TEXTO_EP && nota.getAttribute('role') === 'note', '[tarjeta] la cámara lo dice abajo del precio', nota && nota.textContent);
     ok(!tl.querySelector('.pausa-entrega'), '[tarjeta] el celular, no');
+    const len = MODELOS.find(m => m.stock && norm(String(m.catPlanilla || '')) === 'lente');
+    ok(!len || !!tarjeta(len).querySelector('.pausa-entrega'), '[tarjeta] un objetivo de verdad (Lente en ADVAPP) lo dice', len ? len.cat + ' / ' + len.catPlanilla : 'hoy no hay');
+    ok(tc.querySelector('.pausa-entrega').nextElementSibling === tc.querySelector('.pie'), '[tarjeta] va arriba del precio (el precio sigue abajo de todo)');
     ok(!!tc.querySelector('.wa') || !!tc.querySelector('.mas'), '[tarjeta] la cámara se sigue pudiendo consultar o agregar');
     conPausa(null);
     ok(!tarjeta(cam).querySelector('.pausa-entrega'), '[tarjeta] un día común, la cámara sale como siempre');

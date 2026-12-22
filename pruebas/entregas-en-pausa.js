@@ -30,6 +30,7 @@ function unidadEP(){
   const p = pausaDe(PAUSA_EP);
   ok(p && p.texto === TEXTO_EP && p.vuelve === '2099-01-05', 'pausaDe lee { categorias, texto, vuelve }', JSON.stringify(p));
   ok(p && p.categorias.includes('camara') && p.categorias.includes('accesorio camara'), 'y guarda las categorías sin tildes ni mayúsculas', p && p.categorias.join('|'));
+  ok(p && p.excepto instanceof Set && p.excepto.size === 0, 'sin `excepto`: ninguno', p && p.excepto && p.excepto.size);
   ok(pausaDe(null) === null && pausaDe({}) === null && pausaDe({ ...PAUSA_EP, categorias: [] }) === null
      && pausaDe({ ...PAUSA_EP, texto: ' ' }) === null && pausaDe({ ...PAUSA_EP, vuelve: '5/1' }) === null,
      'sin dato o con un dato roto: null (no se muestra nada)');
@@ -40,6 +41,9 @@ function unidadEP(){
     ok(['Lente', 'Accesorio Cámara', 'Filmadora'].every(c => textoPausa({ cat: c, stock: true }) === TEXTO_EP), 'lentes, accesorios de cámara y filmadoras: también');
     ok(['Drone', 'Cámara de Acción', 'Celular'].every(c => textoPausa({ cat: c, stock: true }) === ''), 'drones, cámaras de acción y celulares: no');
     ok(textoPausa({ cat: 'Cámara', stock: false }) === '', 'una cámara sin stock: no (no hay nada que entregar)');
+    conPausa({ ...PAUSA_EP, excepto: ['CAM-CAN-002'] });
+    ok(textoPausa({ id: 'CAM-CAN-002', cat: 'Cámara', stock: true }) === '' && textoPausa({ id: 'CAM-SON-001', cat: 'Cámara', stock: true }) === TEXTO_EP,
+       'una cámara del local (en `excepto`): no; otra cámara: sí');
     conPausa({ ...PAUSA_EP, vuelve: '2000-01-05' });
     ok(textoPausa({ cat: 'Cámara', stock: true }) === '', 'desde el día en que vuelve, no, aunque el dato haya quedado guardado');
     conPausa(PAUSA_EP, 'copia');

@@ -13396,17 +13396,19 @@ function ponerCongeladosEnFicha(){
   if(html) (d.querySelector('.fi-cuotas-nota') || precio).insertAdjacentHTML('afterend', html);
 }
 /* ---------- Entregas en pausa por las fiestas (Benja, 22/12/2026) ----------
-   ADVAPP manda en el sobre entregas_en_pausa: { categorias, texto, vuelve }
-   mientras una categoría no se entrega (del 24/12 a las 13:30 al 5/1: cámaras,
-   lentes, accesorios de cámara y filmadoras), o null. Los productos no se
-   esconden: la tarjeta y la ficha dicen el texto de ADVAPP («Por las fiestas,
-   la entrega y el precio se confirman el martes 5/1»). Como los precios
-   congelados, sólo si vino de ADVAPP; y desde `vuelve` no se muestra aunque
-   el dato haya quedado guardado. */
+   ADVAPP manda en el sobre entregas_en_pausa: { categorias, texto, vuelve,
+   excepto } mientras una categoría no se entrega (del 24/12 a las 13:30 al
+   5/1: cámaras, lentes, accesorios de cámara y filmadoras), o null. Los
+   productos no se esconden: la tarjeta y la ficha dicen el texto de ADVAPP
+   («Por las fiestas, la entrega y el precio se confirman el martes 5/1»),
+   menos los ID de `excepto`, que están en el local y se entregan como
+   siempre. Como los precios congelados, sólo si vino de ADVAPP; y desde
+   `vuelve` no se muestra aunque el dato haya quedado guardado. */
 function pausaDe(x){
   if(!x || !Array.isArray(x.categorias) || !x.categorias.length || !String(x.texto || '').trim()
      || !FECHA_ISO.test(String(x.vuelve || ''))) return null;
-  return { categorias: x.categorias.map(c => norm(String(c))), texto: String(x.texto).trim(), vuelve: String(x.vuelve) };
+  return { categorias: x.categorias.map(c => norm(String(c))), texto: String(x.texto).trim(), vuelve: String(x.vuelve),
+           excepto: new Set(Array.isArray(x.excepto) ? x.excepto.map(String) : []) };
 }
 // Hoy en la Argentina como 'AAAA-MM-DD' (diaAR da '24/09/2026', que no se compara bien)
 const isoHoyAR = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Argentina/Buenos_Aires' }).format(new Date());
@@ -13414,10 +13416,11 @@ function pausaVigente(){
   const p = FUENTE && FUENTE.fuente === 'advapp' && FUENTE.manifiesto && FUENTE.manifiesto.pausa;
   return p && isoHoyAR() < p.vuelve ? p : null;
 }
-// El texto, si este producto (o modelo) es de una categoría en pausa y tiene stock
+// El texto, si este producto (o modelo) es de una categoría en pausa, tiene
+// stock y no está en el local
 function textoPausa(p){
   const z = pausaVigente();
-  return z && p && p.stock && z.categorias.includes(norm(String(p.cat || ''))) ? z.texto : '';
+  return z && p && p.stock && z.categorias.includes(norm(String(p.cat || ''))) && !z.excepto.has(String(p.id)) ? z.texto : '';
 }
 const htmlPausaTarjeta = p => { const t = textoPausa(p); return t ? `<p class="pausa-entrega" role="note">🎄 ${esc(t)}</p>` : ''; };
 const htmlPausaFicha = v => { const t = textoPausa(v); return t ? `<p class="fi-pausa" role="note">🎄 ${esc(t)}</p>` : ''; };
